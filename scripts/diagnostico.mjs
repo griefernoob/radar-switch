@@ -78,6 +78,28 @@ log(`Itens achados pela busca que a varredura não coletou: ${missingFromCrawl.l
 const missingNoPrice = missingFromCrawl.filter((h) => !h.price || typeof h.price.regPrice !== 'number').length;
 log(`  desses, sem price.regPrice numérico: ${missingNoPrice}`);
 
+// Relatório compacto no log (o artefato nem sempre pode ser baixado)
+const price = (h) => {
+  const p = h.price || {};
+  const e = h.eshopDetails || {};
+  return `reg=${p.regPrice ?? '∅'} fin=${p.finalPrice ?? '∅'} esh=${e.regularPrice ?? '∅'} compra=${e.isPurchasable ?? '∅'} pre=${e.isPreorderable ?? '∅'} tipo=${e.productType ?? '∅'}`;
+};
+console.log('=== ITENS FORA DA VARREDURA ===');
+for (const h of missingFromCrawl)
+  console.log(`MISS | ${h.title} | ${h.platformCode} | ${price(h)} | cat=${h.topLevelCategory} | tl=${(h.topLevelFilters || []).join('/')} | disp=${(h.availability || []).join('/')} | lanc=${String(h.releaseDate || '').slice(0, 10)} | kind=${h.kind} | vis=${h.visibleInSearch}`);
+console.log('=== JOGOS DO METACRITIC SEM PRODUTO ===');
+for (const r of results) {
+  if (!r || r.error) continue;
+  const hs = r.hits
+    .slice(0, 3)
+    .map((h) => `${h.title} {${h.kind},p${h.plat},${h.crawled ? 'varrido' : 'NÃO-VARRIDO'},${h.inCatalog ? 'catálogo' : 'fora'},reg=${h.price?.regPrice ?? '∅'}}`)
+    .join(' ; ');
+  console.log(`MC | ${r.t} [on=${r.on}, ${r.gmc} críticas] → ${hs || '(nenhum resultado)'}`);
+}
+console.log('=== FACETAS ===');
+if (facets && typeof facets === 'object')
+  for (const [k, v] of Object.entries(facets)) console.log(`FACET | ${k} | ${Object.entries(v).slice(0, 25).map(([a, b]) => `${a}:${b}`).join(', ')}`);
+
 fs.writeFileSync(
   'diagnostico.json',
   JSON.stringify({ at: new Date().toISOString(), counts, facets, crawled: crawled.length, unmatched: results, missingFromCrawl, notHitsSample: notHits.slice(0, 50).map(slim) })
