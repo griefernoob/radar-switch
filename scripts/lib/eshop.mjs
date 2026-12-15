@@ -163,12 +163,12 @@ function rawImage(hit) {
   return null;
 }
 
-/** Compacta a imagem: "~dir/resto" quando segue o padrão ncom/software/<dir>/<nsuid>/<resto>. */
+/** Compacta a imagem: "~s:dir/resto" para store/software/<dir>/<nsuid>/<resto> ("~n:" para ncom/). */
 export function compactImage(img, nsuid) {
   if (!img) return '';
   let s = img.replace(/^https?:\/\/assets\.nintendo\.com\/image\/upload\/(?:[^/]*[,_:][^/]*\/)*(?:v\d+\/)?/, '');
-  const m = s.match(/^ncom\/software\/([^/]+)\/(\d{14})\/(.+)$/);
-  if (m && nsuid && m[2] === nsuid) return `~${m[1]}/${m[3]}`;
+  const m = s.match(/^(ncom|store)\/software\/([^/]+)\/(\d{14})\/(.+)$/);
+  if (m && nsuid && m[3] === nsuid) return `~${m[1][0]}:${m[2]}/${m[4]}`;
   if (/^https?:\/\//.test(s)) return s;
   if (s.startsWith('/')) return 'https://www.nintendo.com' + s;
   return s;
@@ -182,7 +182,7 @@ function compactUrl(url) {
 }
 
 const DLC_TITLE = /\b(dlc|season pass|passe de temporada|expansion pass|passe de expans[aã]o|pacote de expans[aã]o|soundtrack|trilha sonora|moedas|coins|gems|gemas|currency|costume|skin|outfit|traje)\b/i;
-const UPGRADE_TITLE = /(pacote de melhoria|upgrade pack|nintendo switch 2 edition upgrade)/i;
+const UPGRADE_TITLE = /(pacote de melhoria|pacote de upgrade|upgrade pack|nintendo switch 2 edition upgrade)/i;
 
 export function classify(hit) {
   const tl = (hit.topLevelFilters || []).map(String);

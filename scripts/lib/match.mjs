@@ -13,7 +13,14 @@ export function norm(s) {
     .trim();
 }
 
+// Algarismos romanos comuns em sequências (II–IX). "V" e "X" ficam de fora:
+// geram confusão (ex.: "Mega Man X" ≠ "Mega Man 10").
+const ROMAN = { ii: '2', iii: '3', iv: '4', vi: '6', vii: '7', viii: '8', ix: '9' };
+const romanToArabic = (s) => s.replace(/\b(ii|iii|iv|vi|vii|viii|ix)\b/g, (m) => ROMAN[m]);
+
 const PT_EDITIONS = [
+  [/\bedicao nintendo switch 2\b/g, 'nintendo switch 2 edition'],
+  [/\bedicao digital\b/g, 'digital edition'],
   [/\bedicao (de luxo|deluxe)\b/g, 'deluxe edition'],
   [/\bedicao digital deluxe\b/g, 'digital deluxe edition'],
   [/\bedicao definitiva\b/g, 'definitive edition'],
@@ -28,7 +35,10 @@ const PT_EDITIONS = [
 ];
 
 const EDITION_SUFFIX =
-  /\s(digital deluxe|deluxe|complete|definitive|game of the year|goty|ultimate|standard|special|gold|premium|anniversary|collectors|enhanced|launch|day one|legendary)( edition)?$/;
+  /\s(digital deluxe|digital|deluxe|complete|definitive|game of the year|goty|ultimate|standard|special|gold|premium|anniversary|collectors|enhanced|launch|day one|legendary)( edition)?$/;
+
+const NS2 = /nintendo switch 2 edition|edicao nintendo switch 2/;
+const UPGRADE_WORDS = /\b(pacote de (melhoria|upgrade)( do| da| de)?|upgrade pack)\b/g;
 
 function variants(title) {
   const out = [];
@@ -36,20 +46,29 @@ function variants(title) {
     s = s.replace(/\s+/g, ' ').trim();
     if (s && !out.includes(s)) out.push(s);
   };
-  let n = norm(title);
-  push(n);
-  // Pacotes de melhoria apontam para a "Nintendo Switch 2 Edition" do jogo.
-  push(n.replace(/\b(pacote de melhoria( do| da| de)?|upgrade pack)\b/g, ' '));
-  let pt = n;
-  for (const [re, rep] of PT_EDITIONS) pt = pt.replace(re, rep);
-  push(pt);
-  const noPlat = pt
-    .replace(/\s(for )?nintendo switch( edition)?$/, '')
-    .replace(/\s(para )?nintendo switch$/, '')
-    .replace(/\sswitch edition$/, '');
-  push(noPlat);
-  push(noPlat.replace(EDITION_SUFFIX, ''));
-  push(noPlat.replace(/^the /, ''));
+  // "Jogo – Nintendo Switch 2 Edition + Expansão": o nome da expansão muda entre a loja (em português)
+  // e o Metacritic, então também vale sem o "+ ...". Só nesse caso: em pacotes ("Jogo A + Jogo B") não.
+  const bases = [title];
+  const cut = String(title || '').split(/\s\+\s/)[0];
+  if (cut !== title && NS2.test(norm(cut))) bases.push(cut);
+  for (const base of bases) {
+    const n = norm(base);
+    push(n);
+    // Pacotes de melhoria apontam para a "Nintendo Switch 2 Edition" do jogo.
+    const noUp = n.replace(UPGRADE_WORDS, ' ');
+    push(noUp);
+    let pt = noUp;
+    for (const [re, rep] of PT_EDITIONS) pt = pt.replace(re, rep);
+    push(pt);
+    const noPlat = pt
+      .replace(/\s(for )?nintendo switch( edition)?$/, '')
+      .replace(/\s(para )?nintendo switch$/, '')
+      .replace(/\sswitch edition$/, '');
+    push(noPlat);
+    push(noPlat.replace(EDITION_SUFFIX, ''));
+    push(noPlat.replace(/^the /, ''));
+  }
+  for (const v of [...out]) push(romanToArabic(v));
   return out;
 }
 
@@ -80,9 +99,13 @@ export function buildMatcher(entries) {
     const n = norm(e.t);
     e._n = n;
     e._tok = tokens(n);
-    add(n, e);
-    add(norm(e.slug.replace(/-/g, ' ')), e);
-    add(n.replace(EDITION_SUFFIX, ''), e);
+    const base = norm(String(e.t).split(/\s\+\s/)[0]);
+    const keys = [n, norm(e.slug.replace(/-/g, ' ')), n.replace(EDITION_SUFFIX, '')];
+    if (base !== n && NS2.test(base)) keys.push(base);
+    for (const k of keys) {
+      add(k, e);
+      add(romanToArabic(k), e);
+    }
     for (const t of e._tok.slice(0, 2)) {
       if (!byTok.has(t)) byTok.set(t, []);
       byTok.get(t).push(e);

@@ -109,8 +109,15 @@
     let id = game && game.i;
     if (!id) return '';
     if (id[0] === '~') {
-      const cut = id.indexOf('/');
-      id = `ncom/software/${id.slice(1, cut)}/${game.n}/${id.slice(cut + 1)}`;
+      // "~s:switch/hash" → store/software/switch/<nsuid>/hash ("~n:" = ncom; sem prefixo = formato antigo ncom)
+      let root = 'ncom';
+      let rest = id.slice(1);
+      if (rest[1] === ':') {
+        root = rest[0] === 's' ? 'store' : 'ncom';
+        rest = rest.slice(2);
+      }
+      const cut = rest.indexOf('/');
+      id = `${root}/software/${rest.slice(0, cut)}/${game.n}/${rest.slice(cut + 1)}`;
     }
     if (/^https?:/.test(id)) return id;
     return `https://assets.nintendo.com/image/upload/c_fill,w_${w},h_${h},q_auto,f_auto/${id}`;

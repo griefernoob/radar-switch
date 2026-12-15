@@ -1,6 +1,6 @@
 /* Radar Switch — app (ES module). Depende de js/shared.js (window.RS). */
 const RS = window.RS;
-const APP_VERSION = '1.0.0';
+const APP_VERSION = '1.0.1';
 
 // ------------------------------------------------------------------ utilidades
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -60,7 +60,7 @@ const userCls = (v) => (v === null || v === undefined ? 'none' : v >= 7.5 ? 'goo
 const DEFAULT_FILTERS = {
   criticos: { plat: 'ambos', base: 'versao', min: 10, ajuste: false, eshop: false, promo: false, q: '' },
   usuarios: { plat: 'ambos', base: 'versao', min: 50, ajuste: false, eshop: false, promo: false, q: '' },
-  promocoes: { plat: 'ambos', ordem: 'desconto', minMeta: 0, max: 0, nota: false, melhoria: true, q: '' },
+  promocoes: { plat: 'ambos', ordem: 'desconto', minMeta: 0, max: 0, nota: true, melhoria: true, q: '' },
   desejos: { ordem: 'promo', q: '' },
   buscar: { q: '' },
 };
