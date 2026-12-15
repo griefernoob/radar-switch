@@ -1,0 +1,463 @@
+#!/usr/bin/env node
+// Coleta eShop Brasil + Metacritic e gera os arquivos que o app lê (site/data).
+// Roda no GitHub Actions a cada 2 horas. Não precisa de dependências.
+import path from 'node:path';
+import os from 'node:os';
+import fs from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { log, warn, readJSON, writeJSON, hash, pool, deadlineIn, diag } from './lib/util.mjs';
+import * as eshop from './lib/eshop.mjs';
+import * as mc from './lib/metacritic.mjs';
+import { buildMatcher, guessSlug } from './lib/match.mjs';
+import { parsePushConfig } from './lib/webpush.mjs';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const DATA = path.join(ROOT, 'site', 'data');
+const STATE = path.join(ROOT, 'state');
+const OUTBOX = process.env.OUTBOX || path.join(process.env.RUNNER_TEMP || os.tmpdir(), 'radar-outbox.json');
+
+const MODE = (process.env.MODE || 'auto').toLowerCase(); // auto | completo
+const FULL = MODE === 'completo' || MODE === 'full';
+const now = new Date();
+const nowISO = now.toISOString();
+const today = nowISO.slice(0, 10);
+const HOUR = 3600e3;
+const DAY = 24 * HOUR;
+
+const state = readJSON(path.join(STATE, 'state.json'), {});
+const cache = readJSON(path.join(STATE, 'mc-cache.json'), {});
+const prevCatalog = readJSON(path.join(DATA, 'catalog.json'), null);
+const prevPrices = readJSON(path.join(DATA, 'prices.json'), {})?.p || {};
+const prevMeta = readJSON(path.join(DATA, 'meta.json'), {});
+for (const k of ['prev', 'seen', 'low', 'pending', 'tried']) state[k] ||= {};
+state.runs = (state.runs || 0) + 1;
+state.since ||= nowISO.slice(0, 10); // início do histórico de preços
+const firstRun = !Object.keys(state.prev).length;
+const sources = {};
+
+// Orçamento de tempo para detalhes do Metacritic (primeira execução é curta
+// para o app ficar no ar rápido; as seguintes completam o restante).
+const hasCache = Object.keys(cache).length > 0;
+const MC_BUDGET = Number(process.env.MC_BUDGET_MIN) || (hasCache ? 25 : 6);
+
+// ------------------------------------------------------------------ eShop
+let items = [];
+try {
+  const hits = await eshop.crawlCatalog();
+  if (hits[0]) log('Amostra de campos (Algolia):', Object.keys(hits[0]).sort().join(', '));
+  items = hits.map(eshop.normalizeHit).filter((x) => x.title);
+  const byKind = items.reduce((a, x) => ((a[x.kind] = (a[x.kind] || 0) + 1), a), {});
+  log(`eShop: tipos → jogos ${byKind.g || 0}, pacotes ${byKind.b || 0}, melhorias ${byKind.u || 0}, DLC ${byKind.d || 0}`);
+  log('Amostra normalizada:', JSON.stringify(items.find((x) => x.kind === 'g') || items[0]));
+  items = items.filter((x) => x.kind !== 'd');
+  // Remove duplicatas pelo nsuid (o índice às vezes repete o mesmo produto).
+  const byId = new Map();
+  for (const it of items) {
+    const id = it.nsuid || it.oid;
+    if (!byId.has(id)) byId.set(id, it);
+  }
+  items = [...byId.values()];
+  sources.eshop = items.length ? 'ok' : 'vazio';
+  if (!items.length) throw new Error('nenhum item');
+} catch (e) {
+  warn(`eShop indisponível: ${e.message}. Usando o catálogo anterior.`);
+  sources.eshop = 'erro: ' + e.message.slice(0, 120);
+  items = (prevCatalog?.games || []).map((g) => ({
+    oid: g.n,
+    nsuid: /^\d{14}$/.test(g.n) ? g.n : null,
+    title: g.t,
+    url: g.u,
+    plat: g.p,
+    img: g.i,
+    rd: g.r,
+    kind: g.k || 'g',
+    reg: prevPrices[g.n]?.[0] ?? null,
+    sale: prevPrices[g.n]?.length > 3 ? prevPrices[g.n][3] : null,
+    dealFlag: !!state.seen[g.n],
+  }));
+}
+
+// ------------------------------------------------------------------ Preços oficiais
+const fullPriceSync = FULL || !state.priceSyncAt || now - Date.parse(state.priceSyncAt) > 20 * HOUR;
+const needApi = items.filter(
+  (x) => x.nsuid && (fullPriceSync || x.dealFlag || x.reg === null || state.seen[x.nsuid])
+);
+let api = new Map();
+try {
+  api = await eshop.fetchPrices(needApi.map((x) => x.nsuid));
+  sources.precos = api.size ? 'ok' : 'vazio';
+  if (fullPriceSync && api.size > needApi.length * 0.5) state.priceSyncAt = nowISO;
+} catch (e) {
+  warn(`API de preços falhou: ${e.message}`);
+  sources.precos = 'erro';
+}
+
+const prices = {};
+const events = [];
+for (const it of items) {
+  const id = it.nsuid || it.oid;
+  let a = it.nsuid ? api.get(it.nsuid) : null;
+  if (a && a.reg === null) a = null; // produto sem preço na API: usa o do catálogo
+  const pe = prevPrices[id];
+  let reg = a?.reg ?? it.reg ?? pe?.[0] ?? null;
+  let sale = a ? a.sale : it.sale;
+  let end = a?.end || (sale !== null && pe?.length > 3 && pe[3] === sale ? pe[4] : '');
+  if (reg === null || reg === undefined) continue;
+  if (sale !== null && (sale >= reg || (end && Date.parse(end) < now))) {
+    sale = null;
+    end = '';
+  }
+  const fin = sale ?? reg;
+  const prevFin = state.prev[id];
+  if (sale !== null) {
+    if (!state.seen[id]) {
+      state.seen[id] = a?.start || nowISO;
+      if (!firstRun && prevFin !== undefined) events.push([id, 'n', prevFin, fin, reg]);
+    } else if (prevFin !== undefined && fin < prevFin - 0.001) {
+      events.push([id, 'd', prevFin, fin, reg]);
+    }
+  } else {
+    delete state.seen[id];
+    if (!firstRun && prevFin !== undefined && fin < prevFin - 0.001) events.push([id, 'd', prevFin, fin, reg]);
+  }
+  const low = state.low[id];
+  if (!low || fin < low[0] - 0.001) state.low[id] = [fin, today];
+  state.prev[id] = fin;
+  // [preço normal, menor preço visto, data do menor preço, (preço promocional, fim da promoção, início)]
+  const entry = [reg, state.low[id][0], state.low[id][1]];
+  if (sale !== null) entry.push(sale, end || '', state.seen[id]);
+  prices[id] = entry;
+}
+const onSale = (id) => (prices[id]?.length || 0) > 3;
+log(`Preços: ${Object.keys(prices).length} itens, ${Object.keys(prices).filter(onSale).length} em promoção, ${events.length} novidades`);
+
+// ------------------------------------------------------------------ Metacritic
+const blockedMsg = () => (mc.isBlocked() ? ' (Metacritic bloqueou ou está fora do ar; tentará de novo na próxima execução)' : '');
+const finderDue = FULL || !state.finderAt || now - Date.parse(state.finderAt) > 20 * HOUR || !hasCache;
+let finderErrors = 0;
+try {
+  if (!state.mcIds || !state.mcIds[2] || now - Date.parse(state.mcIdsAt || 0) > 7 * DAY) {
+    state.mcIds = await mc.discoverPlatformIds(state.mcIds || {});
+    state.mcIdsAt = nowISO;
+  }
+  if (finderDue) {
+    let n = 0;
+    const upsert = (bit, fromUserList) => (x) => {
+      if (!x.slug) return;
+      const c = (cache[x.slug] ||= {});
+      c.t = x.t || c.t;
+      if (fromUserList) c.us = 1; // apareceu na lista por nota de usuários
+      if (x.r) c.r = x.r;
+      if (x.i) c.i = x.i;
+      c.on = (c.on || 0) | bit;
+      if (x.fm !== null && x.fm !== undefined) [c[`f${bit}m`], c[`f${bit}mc`]] = [x.fm, x.fmc ?? c[`f${bit}mc`]];
+      if (x.fu !== null && x.fu !== undefined) [c[`f${bit}u`], c[`f${bit}uc`]] = [x.fu, x.fuc ?? c[`f${bit}uc`]];
+      n++;
+    };
+    let first = true;
+    for (const bit of [2, 1]) {
+      const id = state.mcIds?.[bit];
+      if (!id) {
+        warn(`Sem ID da plataforma ${mc.PNAME[bit]} no Metacritic; pulando a lista dessa plataforma.`);
+        continue;
+      }
+      for (const [sortBy, maxPages] of [['-metaScore', 400], ['-userScore', bit === 2 ? 20 : 40]]) {
+        try {
+          const r = await mc.finderAll({
+            platformId: id,
+            sortBy,
+            maxPages,
+            onItem: (x) => {
+              if (first) {
+                first = false;
+                log('Amostra (finder):', JSON.stringify(x));
+              }
+              upsert(bit, sortBy === '-userScore')(x);
+            },
+          });
+          log(`Metacritic ${mc.PNAME[bit]} ${sortBy}: ${r.pages} páginas, total ${r.total ?? '?'}`);
+        } catch (e) {
+          finderErrors++;
+          warn(`finder ${mc.PNAME[bit]} ${sortBy}: ${e.message}`);
+        }
+        if (mc.isBlocked()) break;
+      }
+    }
+    if (n) state.finderAt = nowISO;
+    log(`Metacritic: ${Object.keys(cache).length} jogos conhecidos`);
+  }
+  sources.metacritic = mc.isBlocked() ? 'indisponível' : finderErrors ? `parcial (${finderErrors} listas falharam)` : 'ok';
+} catch (e) {
+  warn(`Metacritic (listas): ${e.message}`);
+  sources.metacritic = 'erro: ' + e.message.slice(0, 120);
+}
+
+// Cruzamento inicial eShop ↔ Metacritic
+const hasScore = (c) =>
+  [c.f1m, c.f2m, c.f1u, c.f2u].some((v) => v !== null && v !== undefined) ||
+  (c.us && !c.d) ||
+  (c.d && [c.d.gm, c.d.gu, c.d.s1m, c.d.s2m, c.d.s1u, c.d.s2u].some((v) => v !== null && v !== undefined));
+const entriesFor = () =>
+  Object.entries(cache)
+    .filter(([, c]) => c.t && !c.miss)
+    .map(([slug, c]) => ({ slug, t: c.d?.t || c.t, r: c.d?.s2r || c.d?.s1r || c.r, on: c.d?.on ?? c.on ?? 0, weight: c.d?.gmc ?? c.f1mc ?? c.f2mc ?? 0 }));
+let matcher = buildMatcher(entriesFor());
+const matchAll = () => {
+  let m = 0;
+  for (const it of items) {
+    it.slug = matcher(it);
+    if (it.slug) m++;
+  }
+  return m;
+};
+let matched = matchAll();
+log(`Cruzamento: ${matched}/${items.length} itens da eShop ligados ao Metacritic`);
+
+// Detalhes por jogo (notas por plataforma e de usuários), dentro do orçamento de tempo.
+const budget = deadlineIn(MC_BUDGET);
+const onSaleSlugs = new Set(items.filter((x) => x.slug && onSale(x.nsuid || x.oid)).map((x) => x.slug));
+const matchedSlugs = new Set(items.filter((x) => x.slug).map((x) => x.slug));
+function ttlFor(c) {
+  const rd = c.d?.s2r || c.d?.s1r || c.d?.r || c.r;
+  const age = rd && /^\d{4}/.test(rd) ? now - Date.parse(rd.length === 4 ? `${rd}-01-01` : rd) : Infinity;
+  if (age < 45 * DAY) return 1 * DAY;
+  if (age < 365 * DAY) return 7 * DAY;
+  return onSaleSlugs.has(c._slug) ? 10 * DAY : 30 * DAY;
+}
+const queue = Object.entries(cache)
+  .filter(([slug, c]) => {
+    c._slug = slug;
+    if (c.miss && now - Date.parse(c.f || 0) < 14 * DAY) return false;
+    if (!hasScore(c) && !matchedSlugs.has(slug)) return false;
+    return !c.f || now - Date.parse(c.f) > ttlFor(c);
+  })
+  .map(([slug, c]) => ({
+    slug,
+    pri: (c.f ? 0 : 4) + (onSaleSlugs.has(slug) ? 2 : 0) + (matchedSlugs.has(slug) ? 1 : 0),
+    pop: c.d?.gmc ?? Math.max(c.f1mc || 0, c.f2mc || 0),
+  }))
+  .sort((a, b) => b.pri - a.pri || b.pop - a.pop);
+log(`Metacritic: ${queue.length} jogos precisam de detalhes; orçamento ${MC_BUDGET} min`);
+let done = 0;
+let firstDetail = true;
+await pool(
+  queue,
+  3,
+  async ({ slug }) => {
+    try {
+      const d = await mc.gameDetail(slug);
+      const c = cache[slug];
+      c.f = nowISO;
+      if (!d) {
+        c.miss = true;
+        return;
+      }
+      delete c.miss;
+      c.d = d;
+      c.on = (c.on || 0) | d.on;
+      done++;
+      if (firstDetail) {
+        firstDetail = false;
+        log('Amostra (detalhe):', JSON.stringify(d).slice(0, 600));
+      }
+    } catch (e) {
+      if (!mc.isBlocked()) warn(`detalhe ${slug}: ${e.message}`);
+    }
+  },
+  { delay: 250, shouldStop: () => budget.over() || mc.isBlocked() }
+);
+log(`Metacritic: ${done} detalhes atualizados nesta execução${blockedMsg()}`);
+
+// Itens em promoção sem correspondência: tenta o slug provável (limitado por execução).
+// Sem a lista de Switch 2 do Metacritic, os jogos de Switch 2 da eShop também entram nos palpites.
+const s2ListMissing = !state.mcIds?.[2];
+const guessList = items
+  .filter((x) => !x.slug && x.kind !== 'u' && (onSale(x.nsuid || x.oid) || (s2ListMissing && x.plat & 2)))
+  .sort((a, b) => Number(onSale(b.nsuid || b.oid)) - Number(onSale(a.nsuid || a.oid)) || (b.plat & 2) - (a.plat & 2))
+  .map((x) => ({ it: x, slug: guessSlug(x.title) }))
+  .filter(({ slug }) => slug && !cache[slug] && (!state.tried[slug] || now - Date.parse(state.tried[slug]) > 30 * DAY))
+  .slice(0, budget.over() || mc.isBlocked() ? 0 : s2ListMissing ? 100 : 60);
+let guessed = 0;
+await pool(
+  guessList,
+  3,
+  async ({ slug }) => {
+    let d;
+    try {
+      d = await mc.gameDetail(slug);
+    } catch {
+      return; // falha de rede: tenta de novo numa próxima execução
+    }
+    if (d && d.on) {
+      cache[slug] = { t: d.t, r: d.r, i: d.i, on: d.on, d, f: nowISO };
+      delete state.tried[slug];
+      guessed++;
+    } else state.tried[slug] = nowISO;
+  },
+  { delay: 250, shouldStop: () => budget.left() < -5 * 60e3 || mc.isBlocked() }
+);
+if (guessed) {
+  matcher = buildMatcher(entriesFor());
+  matched = matchAll();
+  log(`Palpites de slug: +${guessed} jogos; cruzamento agora ${matched}/${items.length}`);
+}
+// Limpa tentativas antigas para o estado não crescer sem limite.
+for (const [k, v] of Object.entries(state.tried)) if (now - Date.parse(v) > 45 * DAY) delete state.tried[k];
+
+// ------------------------------------------------------------------ Saída
+const prune = (o) => {
+  for (const k of Object.keys(o)) if (o[k] === null || o[k] === undefined || o[k] === '' || (Array.isArray(o[k]) && !o[k].length)) delete o[k];
+  return o;
+};
+function mcOut(c) {
+  const d = c.d;
+  if (d) {
+    // Com detalhes, vale a lista real de plataformas do jogo.
+    const o = { t: d.t || c.t, l: d.l, gm: d.gm, gmc: d.gmc, gu: d.gu, guc: d.guc, r: d.r || c.r, i: d.i || c.i, on: d.on || 0 };
+    for (const b of [1, 2]) {
+      if (!(d.on & b)) continue;
+      for (const f of ['m', 'mc', 'u', 'uc', 'r']) if (d[`s${b}${f}`] !== undefined) o[`s${b}${f}`] = d[`s${b}${f}`];
+    }
+    if (d.pl?.length > 1) o.pl = d.pl;
+    if (d.g?.length) o.g = d.g;
+    return prune(o);
+  }
+  const o = { t: c.t, r: c.r, i: c.i, on: c.on, x: 1 };
+  for (const b of [1, 2]) {
+    if (!(c.on & b)) continue;
+    o[`s${b}m`] = c[`f${b}m`];
+    o[`s${b}mc`] = c[`f${b}mc`];
+    o[`s${b}u`] = c[`f${b}u`];
+    o[`s${b}uc`] = c[`f${b}uc`];
+  }
+  const best = [2, 1].find((b) => o[`s${b}m`] !== undefined && o[`s${b}m`] !== null);
+  if (best) [o.gm, o.gmc] = [o[`s${best}m`], o[`s${best}mc`]];
+  const bestU = [2, 1].find((b) => o[`s${b}u`] !== undefined && o[`s${b}u`] !== null);
+  if (bestU) [o.gu, o.guc] = [o[`s${bestU}u`], o[`s${bestU}uc`]];
+  return prune(o);
+}
+const mcData = {};
+for (const [slug, c] of Object.entries(cache)) {
+  if (c.miss || !c.t) continue;
+  const o = mcOut(c);
+  if (!o.on) continue; // não está em Switch/Switch 2
+  if (['gm', 'gu', 's1m', 's2m', 's1u', 's2u'].some((k) => o[k] !== undefined)) mcData[slug] = o;
+}
+const games = items
+  .map((it) =>
+    prune({
+      n: it.nsuid || it.oid,
+      t: it.title,
+      p: it.plat,
+      u: it.url,
+      i: it.img,
+      r: it.rd,
+      k: it.kind === 'g' ? undefined : it.kind,
+      s: it.slug && mcData[it.slug] ? it.slug : undefined,
+    })
+  )
+  .sort((a, b) => (a.t < b.t ? -1 : a.t > b.t ? 1 : 0));
+
+if (!Object.keys(prices).length && Object.keys(prevPrices).length) {
+  warn('Nenhum preço obtido; mantendo o arquivo de preços anterior.');
+  Object.assign(prices, prevPrices);
+}
+const catalogBody = { games, mc: mcData };
+const pricesBody = { p: prices };
+const cv = hash(JSON.stringify(catalogBody));
+const pv = hash(JSON.stringify(pricesBody));
+if (cv !== prevMeta.cv || !fs.existsSync(path.join(DATA, 'catalog.json'))) {
+  const size = writeJSON(path.join(DATA, 'catalog.json'), { v: cv, gen: nowISO, ...catalogBody });
+  log(`catalog.json: ${(size / 1024).toFixed(0)} KB (${games.length} itens eShop, ${Object.keys(mcData).length} jogos com nota)`);
+}
+if (pv !== prevMeta.pv || !fs.existsSync(path.join(DATA, 'prices.json'))) {
+  const size = writeJSON(path.join(DATA, 'prices.json'), { v: pv, gen: nowISO, ...pricesBody });
+  log(`prices.json: ${(size / 1024).toFixed(0)} KB`);
+}
+
+if (mc.isBlocked()) sources.metacritic = 'indisponível (mantidos os dados anteriores)';
+const withDetail = Object.values(cache).filter((c) => c.d && !c.miss).length;
+const scored = Object.keys(mcData).length;
+const meta = {
+  status: 'ok',
+  cv,
+  pv,
+  updatedAt: nowISO,
+  pricesAt: sources.eshop === 'ok' || sources.precos === 'ok' ? nowISO : prevMeta.pricesAt || null,
+  catalogAt: cv !== prevMeta.cv ? nowISO : prevMeta.catalogAt || nowISO,
+  mcListsAt: state.finderAt || null,
+  counts: {
+    eshop: games.length,
+    deals: Object.keys(prices).filter(onSale).length,
+    scored,
+    matched: games.filter((g) => g.s).length,
+    detailed: withDetail,
+  },
+  sources,
+  since: state.since,
+  run: state.runs,
+};
+writeJSON(path.join(DATA, 'meta.json'), meta, { pretty: true });
+
+// ------------------------------------------------------------------ Notificações push
+const pushCfgs = parsePushConfig(process.env.PUSH_CONFIG);
+const titleOf = new Map(items.map((x) => [x.nsuid || x.oid, x]));
+const bestScore = (it) => {
+  const m = it?.slug && mcData[it.slug];
+  if (!m) return null;
+  const b = it.plat & 2 && m.s2m != null ? 2 : 1;
+  return m[`s${b}m`] ?? m.gm ?? null;
+};
+for (const [id, type, from, to, reg] of events) state.pending[id] = [type, from, to, reg, nowISO];
+for (const [id, p] of Object.entries(state.pending)) if (now - Date.parse(p[4]) > 3 * DAY) delete state.pending[id];
+let pendingIds = Object.keys(state.pending);
+if (pendingIds.length > 400) {
+  pendingIds.sort((a, b) => (bestScore(titleOf.get(b)) || 0) - (bestScore(titleOf.get(a)) || 0));
+  for (const id of pendingIds.slice(400)) delete state.pending[id];
+  pendingIds = pendingIds.slice(0, 400);
+}
+let outbox = null;
+if (process.env.TEST_PUSH === 'true') {
+  outbox = { type: 'test', at: nowISO };
+} else if (pushCfgs.length && pendingIds.length) {
+  const minHours = Math.min(...pushCfgs.map((c) => Number(c.prefs?.minHours) || 4));
+  if (!state.lastPushAt || now - Date.parse(state.lastPushAt) >= minHours * HOUR - 10 * 60e3) {
+    const top = pendingIds
+      .map((id) => {
+        const [, , to, reg] = state.pending[id];
+        const it = titleOf.get(id);
+        const pct = reg ? Math.round((1 - to / reg) * 100) : 0;
+        const sc = bestScore(it);
+        return { id, t: it?.title || id, to, pct, sc, rel: (sc ?? 60) * (pct || 1) };
+      })
+      .sort((a, b) => b.rel - a.rel)
+      .slice(0, 5)
+      .map((x) => [x.id, x.t.slice(0, 60), x.to, x.pct, x.sc]);
+    outbox = { type: 'deals', at: nowISO, pv, cv, n: pendingIds.length, ids: pendingIds.slice(0, 80), top };
+    state.lastPushAt = nowISO;
+    state.pending = {};
+  }
+}
+if (outbox) {
+  writeJSON(OUTBOX, outbox);
+  log(`Notificação preparada (${outbox.type}) em ${OUTBOX}`);
+} else if (fs.existsSync(OUTBOX)) fs.rmSync(OUTBOX);
+
+// ------------------------------------------------------------------ Estado
+for (const c of Object.values(cache)) delete c._slug;
+const ids = new Set(Object.keys(prices));
+for (const k of ['prev', 'low']) for (const id of Object.keys(state[k])) if (!ids.has(id) && sources.eshop === 'ok') delete state[k][id];
+writeJSON(path.join(STATE, 'state.json'), state);
+writeJSON(path.join(STATE, 'mc-cache.json'), sortKeys(cache));
+writeJSON(
+  path.join(STATE, 'diagnostico.json'),
+  { at: nowISO, segundos: Math.round((Date.now() - now) / 1000), contagens: meta.counts, fontes: sources, ...eshop.stats(), ...mc.stats(), ...diag },
+  { pretty: true }
+);
+log('Resumo:', JSON.stringify({ ...meta.counts, ...eshop.stats(), ...mc.stats(), fontes: sources }));
+
+function sortKeys(o) {
+  const out = {};
+  for (const k of Object.keys(o).sort()) out[k] = o[k];
+  return out;
+}

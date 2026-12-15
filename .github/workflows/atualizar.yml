@@ -1,0 +1,86 @@
+name: Atualizar dados e publicar
+
+on:
+  schedule:
+    - cron: '23 */2 * * *' # a cada 2 horas (horário UTC)
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'auto = normal | completo = recarrega as listas do Metacritic agora'
+        type: choice
+        options: [auto, completo]
+        default: auto
+      teste_push:
+        description: 'Enviar uma notificação push de teste'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths-ignore: ['site/data/**', 'state/**', '**.md']
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  actions: read
+
+concurrency:
+  group: atualizar-dados
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Coletar eShop Brasil + Metacritic
+        id: coleta
+        continue-on-error: true
+        run: node scripts/update.mjs
+        env:
+          MODE: ${{ inputs.modo || 'auto' }}
+          TEST_PUSH: ${{ inputs.teste_push && 'true' || 'false' }}
+          PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
+
+      - name: Salvar dados no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data state
+          if git diff --cached --quiet; then
+            echo "Sem mudanças nos dados."
+          else
+            git commit -q -m "Dados atualizados $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git pull -q --rebase --autostash || true
+            git push -q
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+      - name: Publicar no GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: Enviar notificações push
+        run: node scripts/notify.mjs
+        env:
+          PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
+
+      - name: Sinalizar erro na coleta
+        if: steps.coleta.outcome == 'failure'
+        run: |
+          echo "A coleta falhou; o app continua com os dados anteriores. Veja o passo 'Coletar eShop Brasil + Metacritic'."
+          exit 1
