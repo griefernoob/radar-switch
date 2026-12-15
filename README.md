@@ -14,9 +14,15 @@ lê o Metacritic (notas por plataforma)      + o app (site/)                 (fu
 compara preços e envia push         ─────────────── push ──────────────►   notificação
 ```
 
-- **Listas**: Metascore e User Score, cada uma com a nota da versão Switch 2 (ou Switch, se não houver versão de Switch 2), a nota global do jogo e o número de críticas/notas. Dá para filtrar por mínimo de avaliações e ordenar por uma nota ajustada pela quantidade.
-- **Promoções**: ordenadas por maior desconto ou menor preço (também por nota e por data de término), sempre com as duas notas do Metacritic.
+- **Abas**: **Metascore**, **User Score**, **Promoções**, **Desejos** e **Carrinho**. Busca e Ajustes ficam no topo.
+- **Versão Switch 2 × nota global**: um seletor no topo das listas escolhe qual nota ordena e filtra: a da versão de Nintendo Switch 2 (ou de Switch, quando não há versão de Switch 2) ou a nota global do jogo. Cada cartão mostra as duas lado a lado, com o número exato de críticas e de notas de usuários e o **selo de consistência**.
+- **Promoções**: ordenáveis por maior desconto %, menor preço R$, maior Metascore, maior User Score e término mais próximo.
+- **Detalhes** (toque em qualquer cartão): comparação das notas por versão com o selo, distribuição das avaliações (positivas, mistas e negativas) de críticos e usuários, gráfico da evolução do preço, botões para a Nintendo eShop BR e o Metacritic e o botão **Compartilhar** (abre o menu do Android para mandar preço, desconto e notas pelo WhatsApp).
+- **Já possuo**: marque com ✓ os jogos que você tem; eles ficam esmaecidos ou ocultos nas listas (você escolhe) e saem dos alertas.
+- **Carrinho**: separado da lista de desejos, soma quanto custaria comprar agora, quanto você economiza com as promoções e compara com um orçamento opcional.
 - **Lista de desejos**: fica salva no celular. Você pode definir um preço-alvo por jogo.
+- **Backup em JSON**: exporta e importa desejos, carrinho, jogos que você possui, preferências e o histórico de preços desses jogos (Ajustes → Backup).
+- **Temas**: automático, claro, escuro e **OLED** (preto absoluto em tudo, ideal para telas AMOLED).
 - **Atualização**: o servidor coleta a cada 2 horas; o app busca dados novos quando você abre e em segundo plano.
 - **Notificações**: jogo da lista de desejos em promoção, queda de preço, preço-alvo atingido e promoções novas bem avaliadas.
 
@@ -56,18 +62,19 @@ No app, em **Ajustes**:
 
 | Termo | Significado |
 |---|---|
-| **Crítica (Metascore)** | Média das críticas profissionais, 0 a 100. Verde ≥ 75, amarelo 50 a 74, vermelho < 50. |
-| **Usuários (User Score)** | Média das notas dos jogadores, 0 a 10. Verde ≥ 7,5. |
-| **S2 / S1** | Nota da versão de Nintendo Switch 2 / Nintendo Switch. |
-| **Global** | Nota principal que o Metacritic mostra na página do jogo (vem da plataforma com mais críticas). Nos detalhes aparecem todas as plataformas e a média entre elas. |
-| **⚠** | Poucas avaliações (menos de 7 críticas ou 30 notas de usuários). |
+| **Metascore** | Média das críticas profissionais, 0 a 100. Verde ≥ 75, amarelo 50 a 74, vermelho < 50. |
+| **User Score** | Média das notas dos jogadores, 0 a 10. Verde ≥ 7,5. |
+| **Versão Switch 2 / Switch** | Nota da versão de Nintendo Switch 2 / Nintendo Switch. |
+| **Global** | Nota principal que o Metacritic mostra na página do jogo (vem da plataforma com mais críticas, a "líder"). Nos detalhes aparecem todas as plataformas e a média entre elas. |
+| **Selo de consistência** | Margem de erro de 95% da média, calculada pelo número de avaliações e pela divergência entre elas (positivas, mistas e negativas). 🟢 alta: até ±3 no Metascore ou ±0,3 no User Score · 🟡 média: até ±6 ou ±0,6 · 🔴 baixa: acima disso. |
 | **Ajustar pela quantidade** | Média bayesiana: (n × nota + k × média) ÷ (n + k), com k = 10 críticas ou 50 notas. Notas com poucas avaliações ficam mais perto da média. |
+| **Histórico de preços** | Começa no dia em que esta versão passou a coletar (a eShop não divulga preços antigos) e ganha um ponto a cada mudança de preço. |
 
 ## Ajustes avançados
 
 - **Frequência da coleta**: no arquivo `.github/workflows/atualizar.yml`, linha `cron: '23 */2 * * *'` (a cada 2 horas). Para a cada hora: `'23 * * * *'`.
 - **Recarregar o Metacritic agora**: **Run workflow** com o modo `completo`.
-- Os dados ficam em `site/data/` (o que o app lê) e `state/` (histórico de preços e cache do Metacritic). Não apague `state/`: é ele que guarda o menor preço já visto.
+- Os dados ficam em `site/data/` (o que o app lê; o histórico de preços fica em `site/data/hist/`, dividido em 100 arquivos) e `state/` (histórico completo, menor preço já visto e cache do Metacritic). Não apague `state/`.
 
 ## Problemas comuns
 

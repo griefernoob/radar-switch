@@ -1,6 +1,6 @@
 /* Radar Switch — app (ES module). Depende de js/shared.js (window.RS). */
 const RS = window.RS;
-const APP_VERSION = '1.0.2';
+const APP_VERSION = '1.1.0';
 
 // ------------------------------------------------------------------ utilidades
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -8,6 +8,7 @@ const $$ = (sel, el = document) => [...el.querySelectorAll(sel)];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const view = $('#view');
 const yearOf = (d) => (d && /^\d{4}/.test(d) ? d.slice(0, 4) : '');
+const fmtN = (n) => (n === null || n === undefined ? '0' : Number(n).toLocaleString('pt-BR'));
 const debounce = (fn, ms) => {
   let t;
   return (...a) => {
@@ -15,17 +16,25 @@ const debounce = (fn, ms) => {
     t = setTimeout(() => fn(...a), ms);
   };
 };
+const localDate = () => {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+};
 
 const ICON = {
   heart:
     '<svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-9.2-9.3C1.6 7.4 3.8 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.4 0 5.6 3.4 4.4 6.7C19.5 15.4 12 20 12 20Z"/></svg>',
+  check: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16 9.6"/></svg>',
+  cart: '<svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a1 1 0 0 0 1 .8h9.8a1 1 0 0 0 1-.8L21 7H6"/></svg>',
+  share: '<svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4M8.2 13.2l7.6 4.4"/></svg>',
   search: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
   close: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>',
   ext: '<svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
   bell: '<svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg>',
   copy: '<svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>',
-  cart: '<svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a1 1 0 0 0 1 .8h9.8a1 1 0 0 0 1-.8L21 7H6"/></svg>',
   download: '<svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>',
+  upload: '<svg viewBox="0 0 24 24"><path d="M12 21V9M7 14l5-5 5 5M5 3h14"/></svg>',
+  trash: '<svg viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>',
 };
 
 const fmtDate = (iso, time = false) => {
@@ -57,32 +66,44 @@ const metaCls = (v) => (v === null || v === undefined ? 'none' : v >= 75 ? 'good
 const userCls = (v) => (v === null || v === undefined ? 'none' : v >= 7.5 ? 'good' : v >= 5 ? 'mixed' : 'bad');
 
 // ------------------------------------------------------------------ estado
+const TABS = ['metascore', 'userscore', 'promocoes', 'desejos', 'carrinho', 'ajustes', 'buscar'];
+const ALIAS = { criticos: 'metascore', usuarios: 'userscore' };
 const DEFAULT_FILTERS = {
-  criticos: { plat: 'ambos', base: 'versao', min: 10, ajuste: false, eshop: false, promo: false, q: '' },
-  usuarios: { plat: 'ambos', base: 'versao', min: 50, ajuste: false, eshop: false, promo: false, q: '' },
+  metascore: { plat: 'ambos', min: 10, ajuste: false, eshop: false, promo: false, q: '' },
+  userscore: { plat: 'ambos', min: 50, ajuste: false, eshop: false, promo: false, q: '' },
   promocoes: { plat: 'ambos', ordem: 'desconto', minMeta: 0, max: 0, nota: true, melhoria: true, q: '' },
   desejos: { ordem: 'promo', q: '' },
+  carrinho: { q: '' },
   buscar: { q: '' },
 };
-function loadFilters() {
-  let saved = {};
+const DEFAULT_PREFS = { base: 'versao', ownedMode: 'dim' };
+
+function readLS(key, fallback) {
   try {
-    saved = JSON.parse(localStorage.getItem('rs-filters') || '{}');
+    const v = JSON.parse(localStorage.getItem(key) || 'null');
+    return v ?? fallback;
   } catch {
-    saved = {};
+    return fallback;
   }
+}
+function writeLS(key, value) {
+  try {
+    localStorage.setItem(key, JSON.stringify(value));
+  } catch {
+    /* sem espaço */
+  }
+}
+function loadFilters() {
+  const saved = readLS('rs-filters', {});
+  const old = { metascore: saved.criticos, userscore: saved.usuarios };
   const out = {};
-  for (const k of Object.keys(DEFAULT_FILTERS)) out[k] = { ...DEFAULT_FILTERS[k], ...(saved[k] || {}), q: '' };
+  for (const k of Object.keys(DEFAULT_FILTERS)) out[k] = { ...DEFAULT_FILTERS[k], ...(old[k] || {}), ...(saved[k] || {}), q: '' };
   return out;
 }
 function saveFilters() {
   const copy = {};
   for (const [k, v] of Object.entries(state.filters)) copy[k] = { ...v, q: '' };
-  try {
-    localStorage.setItem('rs-filters', JSON.stringify(copy));
-  } catch {
-    /* sem espaço */
-  }
+  writeLS('rs-filters', copy);
 }
 
 const state = {
@@ -91,9 +112,18 @@ const state = {
   prices: null,
   idx: null,
   settings: { ...RS.DEFAULT_SETTINGS },
+  prefs: { ...DEFAULT_PREFS, ...readLS('rs-prefs', {}) },
   wishlist: {},
+  cart: {},
+  owned: {},
+  ownN: new Set(),
+  ownS: new Set(),
+  budget: null,
   notified: {},
-  tab: 'criticos',
+  localHist: {},
+  histCache: new Map(),
+  chartCache: new Map(),
+  tab: 'metascore',
   filters: loadFilters(),
   rows: [],
   toVM: null,
@@ -101,9 +131,11 @@ const state = {
   installEvt: null,
   swReg: null,
   sheetOpen: false,
+  sheetKey: null,
   loading: false,
   pushCfg: null,
 };
+const savePrefs = () => writeLS('rs-prefs', state.prefs);
 
 // ------------------------------------------------------------------ índices de dados
 function buildIndex() {
@@ -147,9 +179,46 @@ function productFor(m, bit, preferSale = false) {
   })[0];
 }
 
+/** Resolve uma chave "n:<nsuid>" ou "m:<slug>" para produto e jogo do Metacritic. */
+function resolve(key) {
+  if (!state.idx || !key) return { g: null, m: null };
+  if (key.startsWith('n:')) {
+    const g = state.idx.byN.get(key.slice(2)) || null;
+    return { g, m: g && g.s ? state.idx.mc[g.s] || null : null };
+  }
+  const m = state.idx.mc[key.slice(2)] || null;
+  return { g: m ? productFor(m, m.on & 2 ? 2 : 1) : null, m };
+}
+
+// ---------- "já possuo"
+function refreshOwnedSets() {
+  state.ownN = new Set();
+  state.ownS = new Set();
+  for (const o of Object.values(state.owned)) {
+    if (o.n) state.ownN.add(o.n);
+    if (o.s) state.ownS.add(o.s);
+  }
+}
+function isOwned(g, m) {
+  if (g && state.ownN.has(g.n)) return true;
+  if (g && g.k === 'u') return false; // pacote de melhoria: só conta se o próprio pacote foi marcado
+  const slug = (m && m.slug) || (g && g.s);
+  return !!(slug && state.ownS.has(slug));
+}
+const hideOwned = () => state.prefs.ownedMode === 'hide';
+
+// ------------------------------------------------------------------ notas conforme a base escolhida
+function baseScore(m, bit, kind, strict = false) {
+  if (!m) return { score: null, n: 0 };
+  if (state.prefs.base === 'global') return kind === 'm' ? { score: m.gm ?? null, n: m.gmc || 0 } : { score: m.gu ?? null, n: m.guc || 0 };
+  const v = RS.versionScores(m, bit);
+  if (strict && v.bit !== bit) return { score: null, n: 0 }; // "Só Switch 2" + versão: sem cair na nota do Switch
+  return kind === 'm' ? { score: v.meta, n: v.metaN } : { score: v.user, n: v.userN };
+}
+
 // ------------------------------------------------------------------ listas
 function scoreRows(tab) {
-  const kind = tab === 'criticos' ? 'm' : 'u';
+  const kind = tab === 'metascore' ? 'm' : 'u';
   const f = state.filters[tab];
   const q = RS.norm(f.q);
   const rows = [];
@@ -159,21 +228,13 @@ function scoreRows(tab) {
     else if (f.plat === 's1') bit = 1;
     else bit = m.on & 2 && (m.s2m !== undefined || m.s2u !== undefined) ? 2 : m.on & 1 ? 1 : 2;
     if (f.plat !== 'ambos' && !(m.on & bit)) continue;
-    let score;
-    let n;
-    if (f.base === 'global') {
-      score = kind === 'm' ? m.gm : m.gu;
-      n = kind === 'm' ? m.gmc : m.guc;
-    } else {
-      score = m[`s${bit}${kind}`];
-      n = m[`s${bit}${kind}c`];
-    }
+    const { score, n } = baseScore(m, bit, kind, f.plat !== 'ambos');
     if (score === undefined || score === null) continue;
-    n = n || 0;
     if (n < f.min) continue;
     const prod = productFor(m, bit, f.promo);
     if (f.eshop && !prod) continue;
     if (f.promo && !(prod && prod.pr && prod.pr.sale !== null)) continue;
+    if (hideOwned() && isOwned(prod, m)) continue;
     if (q && !m._n.includes(q) && !(prod && prod._n.includes(q))) continue;
     rows.push({ m, bit, score, n, prod });
   }
@@ -196,11 +257,12 @@ function dealRows() {
     if (f.plat === 's1' && !(g.p & 1)) continue;
     if (f.max && p.final > f.max) continue;
     const m = g.s ? state.idx.mc[g.s] : null;
-    const v = m ? RS.versionScores(m, g.p & 2 ? 2 : 1) : null;
-    const meta = v ? v.meta ?? v.gMeta : null;
-    const user = v ? v.user ?? v.gUser : null;
+    const bit = g.p & 2 ? 2 : 1;
+    const meta = baseScore(m, bit, 'm').score;
+    const user = baseScore(m, bit, 'u').score;
     if (f.nota && meta === null && user === null) continue;
     if (f.minMeta && !(meta !== null && meta >= f.minMeta)) continue;
+    if (hideOwned() && isOwned(g, m)) continue;
     if (q && !g._n.includes(q)) continue;
     rows.push({ g, meta, user, p });
   }
@@ -215,17 +277,21 @@ function dealRows() {
   return rows;
 }
 
-function wishRows() {
-  const f = state.filters.desejos;
+function entryRows(store, f) {
   const q = RS.norm(f.q);
   const rows = [];
-  for (const w of Object.values(state.wishlist)) {
+  for (const w of Object.values(store)) {
     let g = w.n ? state.idx.byN.get(w.n) : null;
     const m = (g && g.s && state.idx.mc[g.s]) || (w.s && state.idx.mc[w.s]) || null;
     if (!g && m) g = productFor(m, m.on & 2 ? 2 : 1, true);
     if (q && !RS.norm(w.t).includes(q)) continue;
     rows.push({ w, g, m });
   }
+  return rows;
+}
+function wishRows() {
+  const f = state.filters.desejos;
+  const rows = entryRows(state.wishlist, f);
   const onSale = (r) => (r.g && r.g.pr && r.g.pr.sale !== null ? r.g.pr.pct : -1);
   const sorters = {
     promo: (a, b) => onSale(b) - onSale(a) || a.w.t.localeCompare(b.w.t, 'pt-BR'),
@@ -236,6 +302,7 @@ function wishRows() {
   rows.sort(sorters[f.ordem] || sorters.promo);
   return rows;
 }
+const cartRows = () => entryRows(state.cart, state.filters.carrinho).sort((a, b) => (a.w.at || '').localeCompare(b.w.at || ''));
 
 function searchRows() {
   const q = RS.norm(state.filters.buscar.q);
@@ -257,8 +324,7 @@ function searchRows() {
 }
 
 // ------------------------------------------------------------------ cartões
-const wkeyOf = (g, m) => (g ? `n:${g.n}` : `m:${m.slug}`);
-const inWish = (k) => !!state.wishlist[k];
+const keyOf = (g, m) => (g ? `n:${g.n}` : `m:${m.slug}`);
 
 function platBadges(bits) {
   let s = '';
@@ -267,32 +333,28 @@ function platBadges(bits) {
   return s;
 }
 
-function scoreChip(kind, v, mode = 'versao') {
-  const isMeta = kind === 'meta';
-  const unit = (n) => (isMeta ? (n === 1 ? 'crítica' : 'críticas') : n === 1 ? 'nota' : 'notas');
-  const fmt = (x) => (x === null || x === undefined ? null : isMeta ? String(x) : RS.user(x));
-  let val, n, sv, sn, label;
-  const vv = v ? (isMeta ? v.meta : v.user) : null;
-  const vn = v ? (isMeta ? v.metaN : v.userN) : 0;
-  const gv = v ? (isMeta ? v.gMeta : v.gUser) : null;
-  const gn = v ? (isMeta ? v.gMetaN : v.gUserN) : 0;
-  const platTag = v && v.bit === 2 ? 'S2' : v && v.bit === 1 ? 'S1' : '';
-  if (mode === 'global') {
-    [val, n, sv, sn] = [gv, gn, vv, vn];
-    label = isMeta ? 'Crítica' : 'Usuários';
-  } else {
-    [val, n, sv, sn] = [vv, vn, gv, gn];
-    label = `${isMeta ? 'Crítica' : 'Usuários'}${platTag ? ` · ${platTag}` : ''}`;
-  }
-  const cls = isMeta ? metaCls(val) : userCls(val);
-  const low = val !== null && val !== undefined && n < (isMeta ? 7 : 30);
-  const nTxt = val === null || val === undefined ? 'sem nota' : `${v && v.approx ? '≈ ' : ''}${RS.count(n)} ${unit(n)}`;
-  let small = '';
-  if (sv !== null && sv !== undefined) {
-    if (sv === val && sn === n) small = mode === 'global' ? `= ${platTag || 'versão'}` : '= global';
-    else small = `${mode === 'global' ? platTag || 'Versão' : 'Global'} ${fmt(sv)} · ${RS.count(sn)}`;
-  }
-  return `<div class="sc ${isMeta ? 'crit' : 'user'} ${cls}${low ? ' low' : ''}"><b>${fmt(val) ?? 'tbd'}</b><span><i>${label}</i><em>${nTxt}</em>${small ? `<small>${small}</small>` : ''}</span></div>`;
+function sealHTML(c) {
+  return c ? `<i class="seal ${c.level}" title="${esc(c.label)}" aria-label="${esc(c.label)}"></i>` : '';
+}
+
+/** Comparação lado a lado: nota da versão (Switch 2 ou Switch) × nota global, com nº exato de avaliações. */
+function compareBlock(v) {
+  if (!v) return '<div class="cmp-empty">Sem nota no Metacritic</div>';
+  const base = state.prefs.base;
+  const verLabel = v.bit === 2 ? 'Switch 2' : v.bit === 1 ? 'Switch' : 'Versão';
+  const lead = RS.shortPlat(v.lead);
+  const cell = (kind, val, n, d) => {
+    if (val === null || val === undefined) return '<div class="cc"><b class="sb none">—</b><span class="cn">sem nota</span></div>';
+    const unit = kind === 'meta' ? (n === 1 ? 'crítica' : 'críticas') : n === 1 ? 'nota' : 'notas';
+    return `<div class="cc"><b class="sb ${kind === 'meta' ? metaCls(val) : userCls(val) + ' u'}">${kind === 'meta' ? val : RS.user(val)}</b><span class="cn">${
+      v.approx ? '≈' : ''
+    }${fmtN(n)} ${unit}</span>${sealHTML(RS.consistency(kind, n, d))}</div>`;
+  };
+  return `<div class="cmp">
+<span></span><span class="ch${base === 'versao' ? ' on' : ''}">${verLabel}</span><span class="ch${base === 'global' ? ' on' : ''}">Global${lead ? ` · ${esc(lead)}` : ''}</span>
+<span class="cl">Meta</span>${cell('meta', v.meta, v.metaN, v.metaD)}${cell('meta', v.gMeta, v.gMetaN, v.gMetaD)}
+<span class="cl">User</span>${cell('user', v.user, v.userN, v.userD)}${cell('user', v.gUser, v.gUserN, v.gUserD)}
+</div>`;
 }
 
 function priceLine(g, m) {
@@ -311,26 +373,36 @@ function priceLine(g, m) {
   return `<div class="pline"><b>${RS.money(p.reg)}</b>${p.low < p.reg - 0.001 ? `<span class="na">já foi ${RS.money(p.low)}</span>` : ''}</div>`;
 }
 
+function actionButtons(vm) {
+  const k = esc(vm.key);
+  const wish = `<button class="act wish${state.wishlist[vm.key] ? ' on' : ''}" type="button" data-wish="${k}" aria-label="Lista de desejos">${ICON.heart}</button>`;
+  const own = `<button class="act own${vm.owned ? ' on' : ''}" type="button" data-own="${k}" aria-label="Já possuo">${ICON.check}</button>`;
+  const ck = vm.cartKey || (vm.g ? `n:${vm.g.n}` : null);
+  const cart = ck ? `<button class="act cartb${state.cart[ck] ? ' on' : ''}" type="button" data-cart="${esc(ck)}" aria-label="${state.tab === 'carrinho' ? 'Tirar do carrinho' : 'Carrinho'}">${ICON.cart}</button>` : '';
+  if (state.tab === 'desejos') return wish + cart;
+  if (state.tab === 'carrinho') return cart + wish;
+  return wish + own;
+}
+
 function card(vm) {
   const extra = [];
+  if (vm.owned) extra.push('<span class="tag ownt">Já possuo</span>');
   if (vm.kind === 'u') extra.push('<span class="tag">Pacote de melhoria</span>');
   else if (vm.kind === 'b') extra.push('<span class="tag">Pacote</span>');
   if (vm.endTxt) extra.push(`<span class="tag">${esc(vm.endTxt)}</span>`);
-  return `<article class="card" data-open="${esc(vm.key)}">
+  const dim = vm.owned && state.prefs.ownedMode === 'dim' && state.tab !== 'carrinho';
+  return `<article class="card${dim ? ' owned' : ''}" data-open="${esc(vm.key)}">
 <div class="cover">${vm.img ? `<img src="${esc(vm.img)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}${vm.rank ? `<span class="rank">${vm.rank}</span>` : ''}</div>
 <div class="main"><h3 class="title">${esc(vm.title)}</h3><div class="sub">${platBadges(vm.bits)}${vm.year ? `<span>${vm.year}</span>` : ''}${extra.join('')}</div>${priceLine(vm.g, vm.m)}</div>
-<button class="wish${inWish(vm.wkey) ? ' on' : ''}" type="button" data-wish="${esc(vm.wkey)}" aria-label="Lista de desejos">${ICON.heart}</button>
-<div class="row">${
-    vm.v ? scoreChip('meta', vm.v, vm.mode) + scoreChip('user', vm.v, vm.mode) : '<div class="sc none nosc"><span><em>Sem nota no Metacritic</em></span></div>'
-  }</div>
+<div class="acts">${actionButtons(vm)}</div>
+<div class="row">${compareBlock(vm.v)}</div>
 </article>`;
 }
 
-function vmFromScoreRow(r, rank, mode) {
+function vmFromScoreRow(r, rank) {
   const { m, bit, prod } = r;
   return {
-    key: prod ? `n:${prod.n}` : `m:${m.slug}`,
-    wkey: wkeyOf(prod, m),
+    key: keyOf(prod, m),
     title: m.t,
     img: prod ? RS.eshopImg(prod) : RS.mcImg(m),
     bits: m.on,
@@ -340,7 +412,7 @@ function vmFromScoreRow(r, rank, mode) {
     g: prod,
     m,
     kind: prod && prod.k,
-    mode,
+    owned: isOwned(prod, m),
     endTxt: prod && prod.pr && prod.pr.sale !== null ? endsLabel(prod.pr.end) : '',
   };
 }
@@ -348,7 +420,6 @@ function vmFromGame(g) {
   const m = g.s ? state.idx.mc[g.s] : null;
   return {
     key: `n:${g.n}`,
-    wkey: `n:${g.n}`,
     title: g.t,
     img: RS.eshopImg(g),
     bits: g.p,
@@ -357,12 +428,20 @@ function vmFromGame(g) {
     g,
     m,
     kind: g.k,
+    owned: isOwned(g, m),
     endTxt: g.pr && g.pr.sale !== null ? endsLabel(g.pr.end) : '',
   };
 }
 function vmFromMc(m) {
   const bit = m.on & 2 ? 2 : 1;
   return vmFromScoreRow({ m, bit, prod: productFor(m, bit) });
+}
+function vmFromEntry(r) {
+  const vm = r.g ? vmFromGame(r.g) : r.m ? vmFromMc(r.m) : { key: r.w.k, title: r.w.t, bits: 0, v: null };
+  if (state.tab === 'carrinho') vm.cartKey = r.w.k;
+  else vm.key = r.w.k;
+  if (r.w.target) vm.endTxt = `alvo ${RS.money(r.w.target)}${vm.endTxt ? ' · ' + vm.endTxt : ''}`;
+  return vm;
 }
 
 // ------------------------------------------------------------------ rolagem infinita
@@ -393,55 +472,59 @@ function appendMore() {
 }
 
 // ------------------------------------------------------------------ telas
-const FILTER_LABEL = { plat: 'Plataforma', base: 'Tipo de nota', min: 'Mínimo de avaliações', ordem: 'Ordenar por', minMeta: 'Metascore mínimo', max: 'Preço máximo' };
-function sel(name, value, options) {
-  return `<label class="chip sel"><select data-f="${name}" aria-label="${FILTER_LABEL[name] || name}">${options
+const FILTER_LABEL = { plat: 'Plataforma', min: 'Mínimo de avaliações', ordem: 'Ordenar por', minMeta: 'Metascore mínimo', max: 'Preço máximo', ownedMode: 'Jogos que já possuo' };
+function sel(name, value, options, attr = 'data-f') {
+  return `<label class="chip sel"><select ${attr}="${name}" aria-label="${FILTER_LABEL[name] || name}">${options
     .map(([v, l]) => `<option value="${v}"${String(v) === String(value) ? ' selected' : ''}>${esc(l)}</option>`)
     .join('')}</select></label>`;
 }
 const tog = (name, on, label) => `<button type="button" class="chip${on ? ' on' : ''}" data-toggle="${name}">${label}</button>`;
 const searchBox = (value, ph, autofocus = false) =>
   `<label class="search">${ICON.search}<input type="search" data-f="q" placeholder="${esc(ph)}" value="${esc(value)}" enterkeyhint="search" autocomplete="off"${autofocus ? ' autofocus' : ''}></label>`;
+const baseBar = () =>
+  `<div class="seg seg-base" role="group" aria-label="Qual nota usar"><button type="button" data-base="versao" class="${state.prefs.base === 'versao' ? 'on' : ''}">Versão Switch 2</button><button type="button" data-base="global" class="${
+    state.prefs.base === 'global' ? 'on' : ''
+  }">Nota global</button></div>`;
+const ownedSel = () => sel('ownedMode', state.prefs.ownedMode, [['dim', 'Já possuo: esmaecer'], ['hide', 'Já possuo: ocultar'], ['show', 'Já possuo: mostrar']], 'data-pref');
 
 function filtersFor(tab) {
   const f = state.filters[tab];
-  if (tab === 'criticos' || tab === 'usuarios') {
-    const isMeta = tab === 'criticos';
+  if (tab === 'metascore' || tab === 'userscore') {
+    const isMeta = tab === 'metascore';
     const mins = isMeta ? [4, 7, 10, 15, 20, 30, 50] : [10, 25, 50, 100, 250, 500, 1000];
-    return `<div class="filters">${searchBox(f.q, 'Filtrar por nome')}
+    return `<div class="filters">${baseBar()}${searchBox(f.q, 'Filtrar por nome')}
 <div class="chips">
 ${sel('plat', f.plat, [['ambos', 'Switch 2 + Switch'], ['s2', 'Só Switch 2'], ['s1', 'Só Switch']])}
-${sel('base', f.base, [['versao', 'Nota da versão'], ['global', 'Nota global']])}
 ${sel('min', f.min, mins.map((n) => [n, `Mín. ${n} ${isMeta ? 'críticas' : 'notas'}`]))}
 ${tog('ajuste', f.ajuste, 'Ajustar pela quantidade')}
 ${tog('eshop', f.eshop, 'Na eShop BR')}
 ${tog('promo', f.promo, 'Em promoção')}
+${ownedSel()}
 </div></div>`;
   }
   if (tab === 'promocoes') {
-    return `<div class="filters">${searchBox(f.q, 'Filtrar promoções por nome')}
+    return `<div class="filters">${baseBar()}${searchBox(f.q, 'Filtrar promoções por nome')}
 <div class="chips">
-${sel('ordem', f.ordem, [['desconto', 'Maior desconto'], ['preco', 'Menor preço'], ['nota', 'Melhor Metascore'], ['usuarios', 'Melhor nota de usuários'], ['fim', 'Terminando antes']])}
+${sel('ordem', f.ordem, [['desconto', 'Maior desconto %'], ['preco', 'Menor preço R$'], ['nota', 'Maior Metascore'], ['usuarios', 'Maior User Score'], ['fim', 'Terminando antes']])}
 ${sel('plat', f.plat, [['ambos', 'Switch 2 + Switch'], ['s2', 'Só Switch 2'], ['s1', 'Só Switch']])}
 ${sel('minMeta', f.minMeta, [[0, 'Qualquer Metascore'], [60, 'Metascore 60+'], [70, 'Metascore 70+'], [75, 'Metascore 75+'], [80, 'Metascore 80+'], [85, 'Metascore 85+'], [90, 'Metascore 90+']])}
 ${sel('max', f.max, [[0, 'Qualquer preço'], [10, 'Até R$ 10'], [25, 'Até R$ 25'], [50, 'Até R$ 50'], [100, 'Até R$ 100'], [200, 'Até R$ 200']])}
 ${tog('nota', f.nota, 'Só com nota')}
 ${tog('melhoria', f.melhoria, 'Pacotes de melhoria')}
+${ownedSel()}
 </div></div>`;
   }
   if (tab === 'desejos') {
-    return `<div class="filters">${searchBox(f.q, 'Filtrar sua lista')}
+    return `<div class="filters">${baseBar()}${searchBox(f.q, 'Filtrar sua lista')}
 <div class="chips">${sel('ordem', f.ordem, [['promo', 'Promoções primeiro'], ['preco', 'Menor preço'], ['nome', 'Nome'], ['recente', 'Adicionados por último']])}</div></div>`;
   }
-  if (tab === 'buscar') {
-    return `<div class="filters">${searchBox(f.q, 'Buscar qualquer jogo da eShop ou do Metacritic', true)}</div>`;
-  }
+  if (tab === 'buscar') return `<div class="filters">${searchBox(f.q, 'Buscar qualquer jogo da eShop ou do Metacritic', true)}</div>`;
   return '';
 }
 
 function skeleton(n = 6) {
   const one =
-    '<div class="card skeleton"><div class="cover"></div><div class="main"><div class="bar" style="width:80%"></div><div class="bar" style="width:45%"></div></div><div></div><div class="row"><div class="bar" style="flex:1;height:40px"></div><div class="bar" style="flex:1;height:40px"></div></div></div>';
+    '<div class="card skeleton"><div class="cover"></div><div class="main"><div class="bar" style="width:80%"></div><div class="bar" style="width:45%"></div></div><div></div><div class="row"><div class="bar" style="flex:1;height:64px"></div></div></div>';
   return `<div class="list">${one.repeat(n)}</div>`;
 }
 
@@ -455,6 +538,7 @@ ${repo ? `<p><a class="btn" href="${repo.base}/actions" target="_blank" rel="noo
 function renderView() {
   const tab = state.tab;
   $$('.tabbar a').forEach((a) => a.classList.toggle('on', a.dataset.tab === tab));
+  $('#btnSettings')?.classList.toggle('on', tab === 'ajustes');
   if (tab === 'ajustes') {
     view.innerHTML = settingsView();
     afterSettings();
@@ -464,7 +548,8 @@ function renderView() {
     view.innerHTML = state.meta && state.meta.status === 'pending' ? pendingScreen() : filtersFor(tab) + skeleton();
     return;
   }
-  view.innerHTML = `${filtersFor(tab)}${tab === 'desejos' ? wishBanner() : ''}<div class="count-line" id="countLine"></div><div class="list" id="list"></div>`;
+  const top = tab === 'desejos' ? wishBanner() : tab === 'carrinho' ? '<div id="cartSummary"></div>' : '';
+  view.innerHTML = `${filtersFor(tab)}${top}<div class="count-line" id="countLine"></div><div class="list" id="list"></div>`;
   refreshList();
   if (tab === 'buscar') setTimeout(() => $('.filters input')?.focus(), 50);
 }
@@ -475,42 +560,44 @@ function detailProgress() {
   const pct = Math.min(100, Math.round((100 * (c.detailed || 0)) / c.scored));
   return pct < 95 ? ` · coletando notas por plataforma (${pct}%)` : '';
 }
+const baseTxt = () => (state.prefs.base === 'global' ? 'nota global' : 'nota da versão Switch 2 (ou Switch)');
 
 function refreshList() {
   const tab = state.tab;
   const cl = $('#countLine');
+  if (!cl) return;
   const f = state.filters[tab];
-  if (tab === 'criticos' || tab === 'usuarios') {
+  if (tab === 'metascore' || tab === 'userscore') {
     const rows = scoreRows(tab);
-    const what = tab === 'criticos' ? 'Metascore' : 'nota de usuários';
-    cl.textContent = `${rows.length.toLocaleString('pt-BR')} jogos · ${f.ajuste ? `${what} ajustado pela quantidade` : `maior ${what}`} · ${
-      f.base === 'global' ? 'nota global' : 'nota da versão'
-    }${detailProgress()}`;
-    mountList(rows, (r, i) => vmFromScoreRow(r, i, f.base));
+    const what = tab === 'metascore' ? 'Metascore' : 'User Score';
+    cl.textContent = `${fmtN(rows.length)} jogos · ${f.ajuste ? `${what} ajustado pela quantidade` : `maior ${what}`} · ${baseTxt()}${detailProgress()}`;
+    mountList(rows, (r, i) => vmFromScoreRow(r, i));
     if (!rows.length)
       $('#list').innerHTML = detailProgress()
-        ? emptyMsg('As notas ainda estão chegando', 'O servidor está coletando as notas de cada plataforma nas primeiras horas. Enquanto isso, tente diminuir o mínimo de avaliações.')
-        : emptyMsg('Nenhum jogo com esses filtros', 'Tente diminuir o mínimo de avaliações ou trocar a plataforma.');
+        ? emptyMsg('As notas ainda estão chegando', 'O servidor está coletando as notas de cada plataforma. Enquanto isso, tente diminuir o mínimo de avaliações.')
+        : emptyMsg('Nenhum jogo com esses filtros', 'Tente diminuir o mínimo de avaliações, trocar a plataforma ou a nota (versão/global).');
   } else if (tab === 'promocoes') {
     const rows = dealRows();
-    cl.textContent = `${rows.length.toLocaleString('pt-BR')} promoções na eShop Brasil`;
+    cl.textContent = `${fmtN(rows.length)} promoções na eShop Brasil${f.ordem === 'nota' || f.ordem === 'usuarios' ? ` · ${baseTxt()}` : ''}`;
     mountList(rows, (r) => vmFromGame(r.g));
     if (!rows.length) $('#list').innerHTML = emptyMsg('Nenhuma promoção com esses filtros', 'Ajuste os filtros acima.');
   } else if (tab === 'desejos') {
     const rows = wishRows();
     const sale = rows.filter((r) => r.g && r.g.pr && r.g.pr.sale !== null).length;
     cl.textContent = rows.length ? `${rows.length} jogo${rows.length > 1 ? 's' : ''} · ${sale} em promoção agora` : '';
-    mountList(rows, (r) => {
-      const vm = r.g ? vmFromGame(r.g) : r.m ? vmFromMc(r.m) : { key: r.w.k, wkey: r.w.k, title: r.w.t, bits: 0 };
-      vm.wkey = r.w.k;
-      if (r.w.target) vm.endTxt = `alvo ${RS.money(r.w.target)}${vm.endTxt ? ' · ' + vm.endTxt : ''}`;
-      return vm;
-    });
+    mountList(rows, vmFromEntry);
     if (!rows.length)
       $('#list').innerHTML = emptyMsg(
         Object.keys(state.wishlist).length ? 'Nada encontrado' : 'Sua lista de desejos está vazia',
         'Toque no ♡ de qualquer jogo para acompanhar o preço e ser avisado quando entrar em promoção.'
       );
+  } else if (tab === 'carrinho') {
+    const rows = cartRows();
+    renderCartSummary(rows);
+    cl.textContent = rows.length ? `${rows.length} jogo${rows.length > 1 ? 's' : ''} no carrinho` : '';
+    mountList(rows, vmFromEntry);
+    if (!rows.length)
+      $('#list').innerHTML = emptyMsg('Seu carrinho está vazio', 'Abra um jogo e toque em "Carrinho" (ou use o 🛒 na lista de desejos) para simular quanto custaria comprar agora.');
   } else if (tab === 'buscar') {
     const rows = searchRows();
     cl.textContent = RS.norm(f.q).length < 2 ? 'Digite pelo menos 2 letras' : `${rows.length} resultado${rows.length === 1 ? '' : 's'}`;
@@ -525,62 +612,213 @@ function wishBanner() {
   return `<div class="banner">${ICON.bell}<div class="grow"><b>Receba alertas de preço</b><br>Avisamos quando um jogo da lista entrar em promoção.</div><button class="btn small primary" data-action="enable-notif">Ativar</button></div>`;
 }
 
+// ------------------------------------------------------------------ carrinho
+function renderCartSummary(rows) {
+  const box = $('#cartSummary');
+  if (!box) return;
+  if (!rows.length) {
+    box.innerHTML = '';
+    return;
+  }
+  let total = 0;
+  let regular = 0;
+  let onSale = 0;
+  let priced = 0;
+  let soonest = null;
+  const missing = [];
+  for (const r of rows) {
+    const p = r.g && r.g.pr;
+    if (!p) {
+      missing.push(r.w.t);
+      continue;
+    }
+    priced++;
+    total += p.final;
+    regular += p.reg;
+    if (p.sale !== null) {
+      onSale++;
+      if (p.end && (!soonest || Date.parse(p.end) < Date.parse(soonest.end))) soonest = { t: r.g.t, end: p.end };
+    }
+  }
+  const save = regular - total;
+  const budget = state.budget;
+  let budgetHTML = '';
+  if (budget) {
+    const used = Math.min(100, Math.round((100 * total) / budget));
+    const diff = budget - total;
+    budgetHTML = `<div class="budget-bar"><i style="width:${used}%" class="${diff < 0 ? 'over' : ''}"></i></div><p class="note">${
+      diff >= 0 ? `Sobram <b>${RS.money(diff)}</b> do orçamento.` : `Passa <b>${RS.money(-diff)}</b> do orçamento.`
+    }</p>`;
+  }
+  box.innerHTML = `<div class="section cart-sum">
+<div class="cart-total"><span>Total se comprar agora</span><b>${RS.money(total)}</b></div>
+<dl class="kv"><dt>Preço normal somado</dt><dd>${RS.money(regular)}</dd>
+<dt>Você economiza</dt><dd class="save">${RS.money(save)}${regular > 0 ? ` (${Math.round((100 * save) / regular)}%)` : ''}</dd>
+<dt>Em promoção</dt><dd>${onSale} de ${priced}</dd>
+${soonest ? `<dt>Promoção que acaba antes</dt><dd>${esc(soonest.t)} · ${fmtDate(soonest.end, true)}</dd>` : ''}</dl>
+${missing.length ? `<p class="note">Fora do total (sem preço na eShop BR): ${missing.map(esc).join(', ')}.</p>` : ''}
+<div class="target-row"><input type="number" inputmode="decimal" min="0" step="1" placeholder="Orçamento (opcional), ex.: 300" value="${budget ?? ''}" id="budgetInput"><button class="btn small" data-action="save-budget">Salvar</button></div>
+${budgetHTML}
+<div class="actions"><button class="btn" data-action="share-cart">${ICON.share} Compartilhar</button><button class="btn" data-action="clear-cart">${ICON.trash} Esvaziar</button></div>
+</div>`;
+}
+
 // ------------------------------------------------------------------ detalhes
+function sealShort(c) {
+  if (!c) return '';
+  const pm = (c.label.match(/\(([^)]+)\)/) || [])[1] || '';
+  return `<small class="sealtxt ${c.level}" title="${esc(c.label)}">${sealHTML(c)}${{ alta: 'Alta', media: 'Média', baixa: 'Baixa' }[c.level]} ${esc(pm)}</small>`;
+}
+
+function compareTable(m, g) {
+  const selBit = RS.versionScores(m, g ? (g.p & 2 ? 2 : 1) : m.on & 2 ? 2 : 1).bit;
+  const cols = [];
+  for (const bit of [2, 1]) {
+    if (!(m.on & bit)) continue;
+    const v = RS.versionScores(m, bit);
+    if (v.bit !== bit) continue;
+    cols.push({ h: bit === 2 ? 'Switch 2' : 'Switch', sub: 'versão', ...v, on: state.prefs.base === 'versao' && bit === selBit });
+  }
+  const gv = RS.versionScores(m, selBit || 2);
+  cols.push({ h: 'Global', sub: m.l ? `líder: ${RS.shortPlat(m.l)}` : 'nota principal', meta: gv.gMeta, metaN: gv.gMetaN, metaD: gv.gMetaD, user: gv.gUser, userN: gv.gUserN, userD: gv.gUserD, on: state.prefs.base === 'global' });
+  const cell = (kind, val, n, d) => {
+    if (val === null || val === undefined) return '<td><b class="sb none">—</b><small>sem nota</small></td>';
+    const unit = kind === 'meta' ? (n === 1 ? 'crítica' : 'críticas') : n === 1 ? 'nota' : 'notas';
+    return `<td><b class="sb ${kind === 'meta' ? metaCls(val) : userCls(val) + ' u'}">${kind === 'meta' ? val : RS.user(val)}</b><small>${fmtN(n)} ${unit}</small>${sealShort(RS.consistency(kind, n, d))}</td>`;
+  };
+  return `<div class="scroll"><table class="cmp-table"><thead><tr><th></th>${cols.map((c) => `<th class="${c.on ? 'on' : ''}">${esc(c.h)}<small>${esc(c.sub)}</small></th>`).join('')}</tr></thead><tbody>
+<tr><th>Metascore</th>${cols.map((c) => cell('meta', c.meta, c.metaN, c.metaD)).join('')}</tr>
+<tr><th>User Score</th>${cols.map((c) => cell('user', c.user, c.userN, c.userD)).join('')}</tr>
+</tbody></table></div>`;
+}
+
+function distBar(title, d) {
+  if (!d) return '';
+  const t = d[0] + d[1] + d[2];
+  if (!t) return '';
+  const pct = d.map((x) => (100 * x) / t);
+  const lbl = (x) => x.toLocaleString('pt-BR', { maximumFractionDigits: x < 10 ? 1 : 0 });
+  return `<div class="dist"><div class="dist-h"><span>${esc(title)}</span><span>${fmtN(t)}</span></div>
+<div class="bar3" role="img" aria-label="${esc(`${title}: ${d[0]} positivas, ${d[1]} mistas, ${d[2]} negativas`)}"><i class="pos" style="width:${pct[0]}%"></i><i class="mix" style="width:${pct[1]}%"></i><i class="neg" style="width:${pct[2]}%"></i></div>
+<div class="dist-l"><span><b class="dot pos"></b>Positivas ${fmtN(d[0])} (${lbl(pct[0])}%)</span><span><b class="dot mix"></b>Mistas ${fmtN(d[1])} (${lbl(pct[1])}%)</span><span><b class="dot neg"></b>Negativas ${fmtN(d[2])} (${lbl(pct[2])}%)</span></div></div>`;
+}
+
+function distributions(m, g) {
+  const bit = g ? (g.p & 2 ? 2 : 1) : m.on & 2 ? 2 : 1;
+  const v = RS.versionScores(m, bit);
+  const ver = v.bit === 2 ? 'Switch 2' : 'Switch';
+  const sameAsGlobal = v.metaN === v.gMetaN && v.meta === v.gMeta;
+  const parts = [distBar(`Críticas · versão ${ver}`, v.metaD)];
+  if (!sameAsGlobal) parts.push(distBar('Críticas · global', v.gMetaD));
+  parts.push(distBar(`Usuários · versão ${ver}`, v.userD));
+  if (!(v.userN === v.gUserN && v.user === v.gUser)) parts.push(distBar('Usuários · global', v.gUserD));
+  const html = parts.join('');
+  return html || '<p class="note">A distribuição das avaliações (positivas, mistas e negativas) chega na próxima atualização dos dados.</p>';
+}
+
+// ---------- histórico de preços
+async function loadHistory(nsuid) {
+  if (!/^\d+$/.test(nsuid || '')) return [];
+  const key = nsuid.slice(-2);
+  let shard = state.histCache.get(key);
+  if (!shard && !(state.meta && state.meta.hv)) shard = {}; // dados antigos, ainda sem histórico publicado
+  if (!shard) {
+    try {
+      const r = await fetch(`data/hist/${key}.json?v=${(state.meta && state.meta.hv) || ''}`);
+      shard = r.ok ? await r.json() : {};
+    } catch {
+      shard = {};
+    }
+    state.histCache.set(key, shard);
+  }
+  const byDate = new Map();
+  for (const [d, p] of state.localHist[nsuid] || []) byDate.set(d, p);
+  for (const [d, p] of shard[nsuid] || []) byDate.set(d, p);
+  return [...byDate.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+}
+
+function priceChart(points, p) {
+  const today = localDate();
+  const pts = points.filter((x) => typeof x[1] === 'number');
+  if (!pts.length || pts[pts.length - 1][0] < today) pts.push([today, p.final]);
+  const lab = (v) => RS.money(v).replace(/\s/g, ' ');
+  const W = 340;
+  const H = 168;
+  const L = 6;
+  const R = Math.max(58, Math.round(14 + 6.4 * Math.max(lab(p.reg).length, lab(p.final).length)));
+  const T = 14;
+  const B = 24;
+  const day = 864e5;
+  const t0 = Date.parse(pts[0][0]);
+  const t1 = Math.max(Date.parse(pts[pts.length - 1][0]), t0 + 14 * day);
+  const maxP = Math.max(p.reg, ...pts.map((x) => x[1])) * 1.12 || 1;
+  const x = (d) => L + ((Date.parse(d) - t0) / (t1 - t0)) * (W - L - R);
+  const y = (v) => T + (1 - v / maxP) * (H - T - B);
+  let path = `M${x(pts[0][0]).toFixed(1)},${y(pts[0][1]).toFixed(1)}`;
+  for (let i = 1; i < pts.length; i++) path += ` H${x(pts[i][0]).toFixed(1)} V${y(pts[i][1]).toFixed(1)}`;
+  const endX = (W - R).toFixed(1);
+  path += ` H${endX}`;
+  const area = `${path} V${(H - B).toFixed(1)} H${L} Z`;
+  const low = pts.reduce((a, b) => (b[1] < a[1] ? b : a));
+  const yr = y(p.reg).toFixed(1);
+  const yf = y(p.final).toFixed(1);
+  const yLow = y(low[1]).toFixed(1);
+  const showLow = low[1] < p.final - 0.001;
+  return `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Evolução do preço desde ${fmtDate(pts[0][0])}">
+<line x1="${L}" x2="${endX}" y1="${yr}" y2="${yr}" class="c-reg"/>
+<text x="${W - R + 6}" y="${Math.max(10, +yr - 3)}" class="c-lbl">${lab(p.reg)}</text>
+<text x="${W - R + 6}" y="${Math.max(10, +yr - 3) + 11}" class="c-sub">normal</text>
+<path d="${area}" class="c-area"/>
+<path d="${path}" class="c-line"/>
+<circle cx="${endX}" cy="${yf}" r="4" class="c-now"/>
+${Math.abs(+yf - +yr) > 22 ? `<text x="${W - R + 6}" y="${+yf + 4}" class="c-lbl now">${lab(p.final)}</text>` : ''}
+${showLow ? `<circle cx="${x(low[0]).toFixed(1)}" cy="${yLow}" r="3.5" class="c-low"/><text x="${Math.min(W - R - 70, Math.max(L, x(low[0]) - 20)).toFixed(1)}" y="${Math.min(H - B - 4, +yLow + 15)}" class="c-sub">mín. ${lab(low[1])}</text>` : ''}
+<line x1="${L}" x2="${endX}" y1="${H - B}" y2="${H - B}" class="c-axis"/>
+<text x="${L}" y="${H - 6}" class="c-sub">${fmtDate(pts[0][0]).slice(0, 5)}</text>
+<text x="${endX}" y="${H - 6}" class="c-sub" text-anchor="end">hoje</text>
+</svg>`;
+}
+
+async function fillPriceChart(g) {
+  const box = $('#priceChart');
+  if (!box || !g || !g.pr) return;
+  const pts = await loadHistory(g.n);
+  if (!$('#priceChart') || state.sheetKey !== `n:${g.n}`) return;
+  const first = pts[0] ? pts[0][0] : localDate();
+  const few = pts.length < 3;
+  const html = `${priceChart(pts, g.pr)}<p class="note">${
+    few
+      ? `O histórico começa em ${fmtDate(first)} e ganha forma a cada mudança de preço. A eShop não divulga preços anteriores.`
+      : `Desde ${fmtDate(first)} · ${pts.length} mudanças de preço registradas.`
+  }</p>`;
+  state.chartCache.set(g.n, html);
+  box.innerHTML = html;
+}
+
 function openDetails(key) {
   if (!state.idx) return;
-  let g = null;
-  let m = null;
-  if (key.startsWith('n:')) {
-    g = state.idx.byN.get(key.slice(2)) || null;
-    m = g && g.s ? state.idx.mc[g.s] : null;
-  } else {
-    m = state.idx.mc[key.slice(2)] || null;
-    g = m ? productFor(m, m.on & 2 ? 2 : 1) : null;
-  }
+  let { g, m } = resolve(key);
   if (!g && !m) return;
   const slug = (m && m.slug) || (g && g.s);
-  const wkey = wkeyOf(g, m);
+  const k = keyOf(g, m);
   const title = g ? g.t : m.t;
   const hero = g ? RS.eshopImg(g, 900, 506) : RS.mcImg(m);
   const others = slug ? (state.idx.bySlug.get(slug) || []).filter((x) => x !== g) : [];
+  const owned = isOwned(g, m);
+  const inWish = !!state.wishlist[k];
+  const inCart = g ? !!state.cart[`n:${g.n}`] : false;
+  state.sheetKey = k;
 
-  let scores = '';
-  if (m) {
-    const parts = [];
-    for (const bit of [2, 1]) {
-      if (!(m.on & bit)) continue;
-      const v = RS.versionScores(m, bit);
-      if (v.bit !== bit) continue;
-      parts.push(`<div class="vlabel">Versão Nintendo Switch${bit === 2 ? ' 2' : ''}</div>${scoreChip('meta', { ...v, gMeta: null }, 'versao')}${scoreChip('user', { ...v, gUser: null }, 'versao')}`);
-    }
-    const gv = RS.versionScores(m, 0);
-    const lead = m.l ? ` — plataforma líder: ${esc(m.l)}` : '';
-    parts.push(
-      `<div class="vlabel">Global (nota principal do Metacritic${lead})</div>${scoreChip('meta', { ...gv, meta: gv.gMeta, metaN: gv.gMetaN, gMeta: null, bit: 0 }, 'versao')}${scoreChip('user', { ...gv, user: gv.gUser, userN: gv.gUserN, gUser: null, bit: 0 }, 'versao')}`
-    );
-    let table = '';
-    if (m.pl && m.pl.length > 1) {
-      const rowsPl = m.pl
-        .filter((p) => p[1] !== null && p[1] !== undefined)
-        .sort((a, b) => (b[2] || 0) - (a[2] || 0))
-        .map((p) => `<tr><td><span class="mini ${metaCls(p[1])}">${p[1]}</span>${esc(p[0])}</td><td>${RS.count(p[2])} críticas</td></tr>`)
-        .join('');
-      let tot = 0;
-      let sum = 0;
-      for (const p of m.pl) if (p[1] !== null && p[1] !== undefined && p[2]) [tot, sum] = [tot + p[2], sum + p[1] * p[2]];
-      table = `<table class="plat-table"><tbody>${rowsPl}</tbody></table>${
-        tot ? `<p class="note">Média de todas as plataformas (ponderada pelo nº de críticas): <b>${(sum / tot).toLocaleString('pt-BR', { maximumFractionDigits: 1 })}</b> com ${RS.count(tot)} críticas.</p>` : ''
-      }`;
-    }
-    scores = `<div class="section"><h3>Notas no Metacritic</h3><div class="score-grid">${parts.join('')}</div>${table}${
-      m.x ? '<p class="note">Dados preliminares: as notas por plataforma chegam nas próximas atualizações.</p>' : ''
-    }<p class="note">${(m.g || []).map(esc).join(' · ')}${m.r ? `${m.g && m.g.length ? ' · ' : ''}lançado em ${fmtDate(m.r)}` : ''}</p></div>`;
-  }
+  const acts = `<div class="dact">
+<button class="dbtn${inWish ? ' on' : ''}" data-wish="${esc(k)}" data-in-sheet="1">${ICON.heart}<span>${inWish ? 'Na lista' : 'Desejos'}</span></button>
+<button class="dbtn${inCart ? ' on' : ''}" ${g ? `data-cart="n:${esc(g.n)}"` : 'disabled'} data-in-sheet="1">${ICON.cart}<span>${inCart ? 'No carrinho' : 'Carrinho'}</span></button>
+<button class="dbtn${owned ? ' on' : ''}" data-own="${esc(k)}" data-in-sheet="1">${ICON.check}<span>${owned ? 'Já possuo' : 'Já possuo?'}</span></button>
+<button class="dbtn" data-action="share" data-key="${esc(k)}">${ICON.share}<span>Compartilhar</span></button>
+</div>`;
 
   let price = '';
   if (g) {
     const p = g.pr;
-    const since = state.meta && state.meta.since ? ` (acompanhando desde ${fmtDate(state.meta.since)})` : '';
     if (p) {
       price = `<div class="section"><h3>Preço na eShop Brasil</h3>
 <div class="big-price${p.sale !== null ? ' sale' : ''}"><b>${RS.money(p.final)}</b>${p.sale !== null ? `<span class="pct">−${p.pct}%</span><s>${RS.money(p.reg)}</s>` : ''}</div>
@@ -588,45 +826,71 @@ function openDetails(key) {
 <dt>Preço normal</dt><dd>${RS.money(p.reg)}</dd>
 <dt>Menor preço registrado</dt><dd>${RS.money(p.low)}${p.lowD ? ` · ${fmtDate(p.lowD)}` : ''}</dd>
 ${g.r ? `<dt>Lançamento</dt><dd>${fmtDate(g.r)}</dd>` : ''}</dl>
-<p class="note">Menor preço visto pelo app${since}.</p></div>`;
+<h4>Evolução do preço</h4><div id="priceChart" class="chart-box">${state.chartCache.get(g.n) || '<p class="note">Carregando histórico…</p>'}</div></div>`;
     } else {
       price = `<div class="section"><h3>Preço na eShop Brasil</h3><p class="note">Sem preço no momento (pré-venda ainda não aberta ou fora de venda).</p></div>`;
     }
   } else if (m) {
     price = `<div class="section"><h3>Preço na eShop Brasil</h3><p class="note">Não encontrado na eShop brasileira. Pode estar só em mídia física, ter outro nome na loja ou não ser vendido no Brasil.</p></div>`;
   }
+
+  let scores = '';
+  if (m) {
+    let table = '';
+    if (m.pl && m.pl.length > 1) {
+      const rowsPl = m.pl
+        .filter((p) => p[1] !== null && p[1] !== undefined)
+        .sort((a, b) => (b[2] || 0) - (a[2] || 0))
+        .map((p) => `<tr><td><span class="mini ${metaCls(p[1])}">${p[1]}</span>${esc(p[0])}</td><td>${fmtN(p[2])} críticas</td></tr>`)
+        .join('');
+      let tot = 0;
+      let sum = 0;
+      for (const p of m.pl) if (p[1] !== null && p[1] !== undefined && p[2]) [tot, sum] = [tot + p[2], sum + p[1] * p[2]];
+      table = `<h4>Metascore por plataforma</h4><table class="plat-table"><tbody>${rowsPl}</tbody></table>${
+        tot ? `<p class="note">Média de todas as plataformas (ponderada pelo nº de críticas): <b>${(sum / tot).toLocaleString('pt-BR', { maximumFractionDigits: 1 })}</b> com ${fmtN(tot)} críticas.</p>` : ''
+      }`;
+    }
+    scores = `<div class="section"><h3>Notas no Metacritic</h3>${compareTable(m, g)}
+<p class="note">O selo mostra a margem de erro (95%) da média: quanto mais avaliações e menos divergência entre elas, mais consistente é a nota.</p>
+<h4>Distribuição das avaliações</h4>${distributions(m, g)}
+${table}${m.x ? '<p class="note">Dados preliminares: as notas por plataforma chegam nas próximas atualizações.</p>' : ''}
+<p class="note">${(m.g || []).map(esc).join(' · ')}${m.r ? `${m.g && m.g.length ? ' · ' : ''}lançado em ${fmtDate(m.r)}` : ''}</p></div>`;
+  }
+
   const otherList = others.length
     ? `<div class="section"><h3>Outras versões na eShop</h3><table class="plat-table"><tbody>${others
         .map(
           (o) =>
-            `<tr data-open="n:${o.n}"><td>${platBadges(o.p)} ${esc(o.t)}${o.k === 'u' ? ' <span class="tag">melhoria</span>' : ''}</td><td>${
+            `<tr data-open="n:${esc(o.n)}"><td>${platBadges(o.p)} ${esc(o.t)}${o.k === 'u' ? ' <span class="tag">melhoria</span>' : ''}</td><td>${
               o.pr ? `${o.pr.sale !== null ? `<b style="color:var(--sale)">−${o.pr.pct}%</b> ` : ''}${RS.money(o.pr.final)}` : '—'
             }</td></tr>`
         )
         .join('')}</tbody></table></div>`
     : '';
 
-  const w = state.wishlist[wkey];
-  const wishSec = `<div class="section"><h3>Lista de desejos</h3>
-<button class="btn ${w ? '' : 'primary'}" style="width:100%" data-wish="${esc(wkey)}" data-in-sheet="1">${ICON.heart} ${w ? 'Remover da lista de desejos' : 'Adicionar à lista de desejos'}</button>
-${
-  w && g
-    ? `<div class="target-row"><input type="number" inputmode="decimal" min="0" step="0.01" placeholder="Preço-alvo (opcional), ex.: 99,90" value="${w.target ?? ''}" data-target="${esc(wkey)}"><button class="btn small" data-action="save-target" data-key="${esc(wkey)}">Salvar</button></div><p class="note">Você recebe um alerta quando entrar em promoção ou quando o preço chegar ao alvo.</p>`
-    : ''
-}</div>`;
+  const w = state.wishlist[k];
+  const target =
+    w && g
+      ? `<div class="section"><h3>Preço-alvo</h3><div class="target-row"><input type="number" inputmode="decimal" min="0" step="0.01" placeholder="Ex.: 99,90" value="${w.target ?? ''}" data-target="${esc(k)}"><button class="btn small" data-action="save-target" data-key="${esc(k)}">Salvar</button></div><p class="note">Você recebe um alerta quando entrar em promoção ou quando o preço chegar ao alvo.</p></div>`
+      : '';
 
   const links = `<div class="actions">${
-    g ? `<a class="btn primary ${slug ? '' : 'wide'}" href="${esc(RS.eshopUrl(g))}" target="_blank" rel="noopener">${ICON.cart} eShop</a>` : ''
+    g ? `<a class="btn primary ${slug ? '' : 'wide'}" href="${esc(RS.eshopUrl(g))}" target="_blank" rel="noopener">${ICON.cart} Nintendo eShop BR</a>` : ''
   }${slug ? `<a class="btn ${g ? '' : 'wide'}" href="${esc(RS.mcUrl(slug))}" target="_blank" rel="noopener">Metacritic ${ICON.ext}</a>` : ''}</div>`;
 
   showSheet(`<div class="grab"><button class="icon-btn" data-action="close-sheet" aria-label="Fechar">${ICON.close}</button></div>
 ${hero ? `<img class="hero${g ? '' : ' square'}" src="${esc(hero)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}
-<div class="sheet-body"><h2>${esc(title)}</h2><div class="sub">${platBadges(g ? g.p : m.on)}${g && g.k === 'u' ? '<span class="tag">Pacote de melhoria</span>' : ''}</div>
-${price}${scores}${otherList}${wishSec}${links}</div>`);
+<div class="sheet-body"><h2>${esc(title)}</h2><div class="sub">${platBadges(g ? g.p : m.on)}${g && g.k === 'u' ? '<span class="tag">Pacote de melhoria</span>' : ''}${owned ? '<span class="tag ownt">Já possuo</span>' : ''}</div>
+${acts}${links}${price}${scores}${otherList}${target}</div>`);
+  if (g && g.pr && !state.chartCache.has(g.n)) fillPriceChart(g);
 }
 
 function showSheet(html) {
-  closeSheet(true);
+  const existing = $('.sheet');
+  if (existing) {
+    existing.innerHTML = html;
+    return;
+  }
   const bd = document.createElement('div');
   bd.className = 'sheet-backdrop';
   bd.dataset.action = 'close-sheet';
@@ -646,6 +910,7 @@ function showSheet(html) {
 function closeSheet(immediate = false, fromPop = false) {
   const sh = $('.sheet');
   const bd = $('.sheet-backdrop');
+  state.sheetKey = null;
   if (!sh) return;
   if (immediate) {
     sh.remove();
@@ -668,57 +933,156 @@ window.addEventListener('popstate', () => {
   if (state.sheetOpen) closeSheet(false, true);
 });
 
-// ------------------------------------------------------------------ lista de desejos
-async function toggleWish(wkey) {
+// ------------------------------------------------------------------ compartilhar
+function shareText(g, m) {
+  const lines = [];
+  const plat = g ? (g.p & 2 ? 'Nintendo Switch 2' : 'Nintendo Switch') : m.on & 2 ? 'Nintendo Switch 2' : 'Nintendo Switch';
+  lines.push(`🎮 ${g ? g.t : m.t} (${plat})`);
+  const p = g && g.pr;
+  if (p && p.sale !== null) lines.push(`💰 ${RS.money(p.final)} na eShop Brasil (−${p.pct}%, antes ${RS.money(p.reg)})${p.end ? ` até ${fmtDate(p.end, true)}` : ''}`);
+  else if (p) lines.push(`💰 ${RS.money(p.final)} na eShop Brasil`);
+  else lines.push('💰 Fora da eShop Brasil no momento');
+  if (m) {
+    const v = RS.versionScores(m, g ? (g.p & 2 ? 2 : 1) : m.on & 2 ? 2 : 1);
+    const ver = v.bit === 2 ? 'Switch 2' : 'Switch';
+    const part = (s, n, u, user) => (s === null || s === undefined ? 'sem nota' : `${user ? RS.user(s) : s} (${fmtN(n)} ${u})`);
+    lines.push(`⭐ Metascore ${part(v.meta, v.metaN, 'críticas')} · User Score ${part(v.user, v.userN, 'notas', true)} — versão ${ver}`);
+    if (!(v.meta === v.gMeta && v.metaN === v.gMetaN)) lines.push(`🌐 Global: Metascore ${part(v.gMeta, v.gMetaN, 'críticas')} · User Score ${part(v.gUser, v.gUserN, 'notas', true)}`);
+  }
+  const url = g ? RS.eshopUrl(g) : RS.mcUrl(m.slug);
+  if (url) lines.push(url);
+  return lines.join('\n');
+}
+
+async function shareTextOut(text) {
+  if (navigator.share) {
+    try {
+      await navigator.share({ text });
+      return;
+    } catch (e) {
+      if (e && e.name === 'AbortError') return;
+    }
+  }
+  const a = document.createElement('a');
+  a.href = `https://wa.me/?text=${encodeURIComponent(text)}`;
+  a.target = '_blank';
+  a.rel = 'noopener';
+  document.body.append(a);
+  a.click();
+  a.remove();
+}
+
+// ------------------------------------------------------------------ desejos, carrinho, já possuo
+function entryFor(key) {
+  const { g, m } = resolve(key);
+  if (key.startsWith('n:') && g) return { k: key, n: g.n, s: g.s, t: g.t, at: new Date().toISOString() };
+  if (m) return { k: key, s: m.slug, t: m.t, at: new Date().toISOString() };
+  return null;
+}
+function rerenderAfterChange(key) {
+  updateBadges();
+  if ($('.sheet') && state.sheetKey) openDetails(state.sheetKey);
+  if (['desejos', 'carrinho'].includes(state.tab) || (hideOwned() && state.tab !== 'ajustes')) refreshList();
+  else {
+    // atualiza só os botões dos cartões visíveis
+    $$(`[data-wish="${CSS.escape(key)}"]`).forEach((b) => b.classList.toggle('on', !!state.wishlist[key]));
+    $$(`[data-cart="${CSS.escape(key)}"]`).forEach((b) => b.classList.toggle('on', !!state.cart[key]));
+  }
+}
+
+async function toggleWish(key) {
   if (!state.idx) return;
   let added = false;
-  if (state.wishlist[wkey]) {
-    delete state.wishlist[wkey];
+  if (state.wishlist[key]) {
+    delete state.wishlist[key];
     toast('Removido da lista de desejos');
   } else {
-    let entry;
-    if (wkey.startsWith('n:')) {
-      const g = state.idx.byN.get(wkey.slice(2));
-      if (!g) return;
-      entry = { k: wkey, n: g.n, s: g.s, t: g.t, at: new Date().toISOString() };
-      if (g.pr) state.notified[g.n] = g.pr.final;
-    } else {
-      const m = state.idx.mc[wkey.slice(2)];
-      if (!m) return;
-      entry = { k: wkey, s: m.slug, t: m.t, at: new Date().toISOString() };
-    }
-    state.wishlist[wkey] = entry;
+    const e = entryFor(key);
+    if (!e) return;
+    state.wishlist[key] = e;
     added = true;
+    const g = e.n ? state.idx.byN.get(e.n) : null;
+    if (g && g.pr) state.notified[g.n] = g.pr.final;
     navigator.vibrate?.(12);
     await RS.kv.set('notified', state.notified);
   }
   await RS.kv.set('wishlist', state.wishlist);
-  $$(`[data-wish="${CSS.escape(wkey)}"]`).forEach((b) => {
+  $$(`.act.wish[data-wish="${CSS.escape(key)}"]`).forEach((b) => {
     b.classList.toggle('on', added);
-    if (b.classList.contains('wish')) {
-      b.classList.remove('pop');
-      void b.offsetWidth;
-      if (added) b.classList.add('pop');
-    }
+    b.classList.remove('pop');
+    void b.offsetWidth;
+    if (added) b.classList.add('pop');
   });
-  updateBadges();
-  if ($('.sheet')) {
-    const open = $('.sheet [data-in-sheet]');
-    if (open) openDetails(wkey.startsWith('n:') ? wkey : `m:${wkey.slice(2)}`);
-  }
-  if (state.tab === 'desejos' && !$('.sheet')) refreshList();
+  rerenderAfterChange(key);
   if (added && 'Notification' in window && Notification.permission === 'default') {
     toast('Quer ser avisado quando entrar em promoção?', 'Ativar alertas', enableNotifications, 7000);
   } else if (added) toast('Adicionado à lista de desejos ❤️');
 }
 
-function updateBadges() {
-  const a = $('.tabbar a[data-tab="desejos"]');
-  if (!a) return;
-  a.querySelector('.dot')?.remove();
+async function toggleCart(key) {
+  if (state.cart[key]) {
+    delete state.cart[key];
+    toast('Removido do carrinho');
+  } else {
+    if (!state.idx || !key.startsWith('n:')) return;
+    const e = entryFor(key);
+    if (!e) return;
+    state.cart[key] = e;
+    navigator.vibrate?.(12);
+    toast('Adicionado ao carrinho 🛒', 'Ver', () => (location.hash = '#carrinho'), 4000);
+  }
+  await RS.kv.set('cart', state.cart);
+  rerenderAfterChange(key);
+}
+
+async function toggleOwned(key) {
   if (!state.idx) return;
-  const n = wishRows().filter((r) => r.g && r.g.pr && r.g.pr.sale !== null).length;
-  if (n) a.insertAdjacentHTML('beforeend', `<span class="dot">${n}</span>`);
+  const { g, m } = resolve(key);
+  const slug = (m && m.slug) || (g && g.s);
+  const was = isOwned(g, m);
+  if (was) {
+    const pack = g && g.k === 'u';
+    for (const [k, o] of Object.entries(state.owned)) if ((g && o.n === g.n) || (!pack && slug && o.s === slug) || k === key) delete state.owned[k];
+    toast('Desmarcado como "já possuo"');
+  } else {
+    const e = entryFor(key);
+    if (!e) return;
+    state.owned[key] = e;
+    // Se você já tem o jogo, ele sai da lista de desejos e do carrinho.
+    let moved = 0;
+    for (const store of [state.wishlist, state.cart]) {
+      for (const [k, o] of Object.entries(store)) {
+        if ((g && o.n === g.n) || (slug && o.s === slug && (!o.n || !g || o.n === g.n))) {
+          delete store[k];
+          moved++;
+        }
+      }
+    }
+    if (moved) await Promise.all([RS.kv.set('wishlist', state.wishlist), RS.kv.set('cart', state.cart)]);
+    navigator.vibrate?.(12);
+    toast(`Marcado como "já possuo"${moved ? ' e removido das suas listas' : ''}`);
+  }
+  refreshOwnedSets();
+  await RS.kv.set('owned', state.owned);
+  if ($('.sheet') && state.sheetKey) openDetails(state.sheetKey);
+  if (state.tab !== 'ajustes') {
+    const y = window.scrollY;
+    refreshList();
+    window.scrollTo(0, y);
+  }
+  updateBadges();
+}
+
+function updateBadges() {
+  for (const tab of ['desejos', 'carrinho']) {
+    const a = $(`.tabbar a[data-tab="${tab}"]`);
+    if (!a) continue;
+    a.querySelector('.dot')?.remove();
+    let n = 0;
+    if (tab === 'desejos' && state.idx) n = entryRows(state.wishlist, { q: '' }).filter((r) => r.g && r.g.pr && r.g.pr.sale !== null).length;
+    if (tab === 'carrinho') n = Object.keys(state.cart).length;
+    if (n) a.insertAdjacentHTML('beforeend', `<span class="dot">${n}</span>`);
+  }
 }
 
 // ------------------------------------------------------------------ notificações
@@ -770,6 +1134,7 @@ function checkInAppAlerts() {
     prices: state.prices.p,
     settings: { ...state.settings, dealsAlerts: false },
     notified: state.notified,
+    owned: state.owned,
   });
   state.notified = res.notified;
   RS.kv.set('notified', state.notified);
@@ -836,7 +1201,7 @@ async function pushStatus() {
 // ------------------------------------------------------------------ ajustes
 function settingsView() {
   const s = state.settings;
-  const theme = localStorage.getItem('rs-theme') || 'auto';
+  const theme = readTheme();
   const perm = 'Notification' in window ? Notification.permission : 'unsupported';
   const repo = repoInfo();
   const m = state.meta;
@@ -845,13 +1210,19 @@ function settingsView() {
   const okTxt = (v) => (v === 'ok' ? '<span class="status-ok">ok</span>' : `<span class="status-warn">${esc(v || '—')}</span>`);
   const cfg = state.pushCfg;
   const opt = (val, cur, label) => `<option value="${val}"${String(val) === String(cur) ? ' selected' : ''}>${label}</option>`;
+  const seg = (attr, cur, items) =>
+    `<div class="seg" role="group">${items.map(([v, l]) => `<button type="button" ${attr}="${v}" class="${cur === v ? 'on' : ''}">${l}</button>`).join('')}</div>`;
   return `<div class="settings">
 <div class="section"><h3>Aparência</h3>
-<div class="seg" role="group" aria-label="Tema">
-<button type="button" data-theme-btn="auto" class="${theme === 'auto' ? 'on' : ''}">Automático</button>
-<button type="button" data-theme-btn="dark" class="${theme === 'dark' ? 'on' : ''}">Escuro OLED</button>
-<button type="button" data-theme-btn="light" class="${theme === 'light' ? 'on' : ''}">Claro</button></div>
-<p class="note">O modo escuro usa preto puro, que apaga os pixels da tela AMOLED do S23 Ultra e economiza bateria.</p></div>
+${seg('data-theme-btn', theme, [['auto', 'Automático'], ['light', 'Claro'], ['dark', 'Escuro'], ['oled', 'OLED']])}
+<p class="note">O tema <b>OLED</b> deixa tudo em preto absoluto, inclusive cartões e menus, com texto um pouco mais suave: os pixels da tela AMOLED do S23 Ultra ficam apagados e a bateria rende mais.</p></div>
+
+<div class="section"><h3>Notas</h3>
+<div class="setting"><div class="txt"><b>Nota usada nas listas</b><small>Ordena e destaca pela nota da versão Switch 2 (ou Switch, quando não há versão de Switch 2) ou pela nota global do jogo.</small></div></div>
+${seg('data-base', state.prefs.base, [['versao', 'Versão Switch 2'], ['global', 'Global']])}
+<div class="setting"><div class="txt"><b>Jogos que já possuo</b><small>Marque com ✓ nos cartões ou nos detalhes do jogo.</small></div></div>
+${seg('data-owned-mode', state.prefs.ownedMode, [['dim', 'Esmaecer'], ['hide', 'Ocultar'], ['show', 'Mostrar']])}
+<p class="note">${Object.keys(state.owned).length} jogo(s) marcados como "já possuo".</p></div>
 
 <div class="section"><h3>Alertas</h3>
 <div class="setting"><div class="txt"><b>Permissão de notificações</b><small>${
@@ -877,14 +1248,21 @@ function settingsView() {
 <button class="btn primary" style="width:100%;margin-top:6px" data-action="gen-push">${ICON.bell} ${cfg ? 'Gerar novo código' : 'Gerar código de ativação'}</button>
 <div id="pushOut">${cfg ? pushInstructions(cfg) : ''}</div></div>
 
+<div class="section"><h3>Backup (JSON)</h3>
+<p class="note" style="margin-top:0">Lista de desejos, carrinho, jogos que você já possui, preferências e o histórico de preços desses jogos, num arquivo .json. Use para levar tudo a outro aparelho.</p>
+<div class="actions"><button class="btn primary" data-action="export-json">${ICON.download} Exportar JSON</button><button class="btn" data-action="import-json">${ICON.upload} Importar JSON</button>
+<button class="btn wide" data-action="copy-json">${ICON.copy} Copiar JSON</button></div>
+<input type="file" id="importFile" accept="application/json,.json" hidden></div>
+
 <div class="section"><h3>Dados</h3>
 ${
   m && m.status === 'ok'
     ? `<dl class="kv"><dt>Última atualização</dt><dd>${fmtDate(m.updatedAt, true)} (${timeAgo(m.updatedAt)})</dd>
-<dt>Jogos na eShop Brasil</dt><dd>${(c.eshop || 0).toLocaleString('pt-BR')}</dd>
-<dt>Em promoção agora</dt><dd>${(c.deals || 0).toLocaleString('pt-BR')}</dd>
-<dt>Jogos com nota no Metacritic</dt><dd>${(c.scored || 0).toLocaleString('pt-BR')}</dd>
-<dt>Notas por plataforma prontas</dt><dd>${(c.detailed || 0).toLocaleString('pt-BR')}</dd>
+<dt>Jogos na eShop Brasil</dt><dd>${fmtN(c.eshop || 0)}</dd>
+<dt>Em promoção agora</dt><dd>${fmtN(c.deals || 0)}</dd>
+<dt>Jogos com nota no Metacritic</dt><dd>${fmtN(c.scored || 0)}</dd>
+<dt>Notas por plataforma prontas</dt><dd>${fmtN(c.detailed || 0)}</dd>
+<dt>Histórico de preços desde</dt><dd>${m.since ? fmtDate(m.since) : '—'}</dd>
 <dt>eShop · preços · Metacritic</dt><dd>${okTxt(src.eshop)} · ${okTxt(src.precos)} · ${okTxt(src.metacritic)}</dd></dl>
 <p class="note">O servidor atualiza a cada 2 horas. O app verifica sozinho quando você abre e em segundo plano.</p>`
     : '<p class="note">Ainda sem dados publicados.</p>'
@@ -893,18 +1271,13 @@ ${
     repo ? `<a class="btn" href="${repo.base}/actions/workflows/atualizar.yml" target="_blank" rel="noopener">Coleta ${ICON.ext}</a>` : ''
   }</div></div>
 
-<div class="section"><h3>Lista de desejos</h3>
-<p class="note" style="margin-top:0">A lista fica salva neste aparelho. Faça um backup para levar a outro celular.</p>
-<div class="actions"><button class="btn" data-action="export-wish">${ICON.copy} Copiar backup</button><button class="btn" data-action="import-wish">Restaurar</button></div></div>
-
 ${state.installEvt ? `<div class="section"><h3>Instalar</h3><button class="btn primary" style="width:100%" data-action="install">${ICON.download} Instalar como app</button></div>` : ''}
 
 <div class="section"><h3>Como ler as notas</h3>
-<p class="note" style="margin-top:0"><b>Crítica (Metascore)</b>: média das críticas profissionais, de 0 a 100. Verde a partir de 75, amarelo de 50 a 74, vermelho abaixo de 50.</p>
-<p class="note"><b>Usuários (User Score)</b>: média das notas dos jogadores, de 0 a 10. Verde a partir de 7,5.</p>
-<p class="note"><b>S2 / S1</b>: nota da versão de Nintendo Switch 2 ou Nintendo Switch, como no filtro de plataforma do Metacritic. Se o jogo não tem versão de Switch 2, vale a do Switch (o Switch 2 roda os dois).</p>
-<p class="note"><b>Global</b>: a nota principal que o Metacritic mostra na página do jogo, que vem da plataforma com mais críticas (a "plataforma líder", muitas vezes o PC ou PS5). Nos detalhes do jogo aparecem todas as plataformas e a média ponderada entre elas.</p>
-<p class="note"><b>Quantidade</b>: quanto mais avaliações, mais confiável a nota. O ⚠ marca notas com poucas avaliações (menos de 7 críticas ou 30 notas de usuários). Use o filtro "Mín." para esconder essas notas.</p>
+<p class="note" style="margin-top:0"><b>Metascore</b>: média das críticas profissionais, de 0 a 100. Verde a partir de 75, amarelo de 50 a 74, vermelho abaixo de 50.</p>
+<p class="note"><b>User Score</b>: média das notas dos jogadores, de 0 a 10. Verde a partir de 7,5.</p>
+<p class="note"><b>Versão Switch 2 × Global</b>: cada cartão mostra lado a lado a nota da versão de Nintendo Switch 2 (ou de Switch, quando não existe versão de Switch 2) e a nota principal que o Metacritic mostra na página do jogo, que vem da plataforma com mais críticas (a "plataforma líder").</p>
+<p class="note"><b>Selo de consistência</b> <i class="seal alta"></i> alta <i class="seal media"></i> média <i class="seal baixa"></i> baixa: margem de erro de 95% da média, calculada pelo número de avaliações e pela divergência entre elas (positivas, mistas e negativas). Alta = até ±3 pontos no Metascore ou ±0,3 no User Score; média = até ±6 ou ±0,6.</p>
 <p class="note"><b>Ajustar pela quantidade</b>: ordena por uma média bayesiana, que puxa notas com poucas avaliações para perto da média da lista: (n × nota + k × média) ÷ (n + k), com k = 10 críticas ou 50 notas de usuários.</p></div>
 
 <p class="legal">Radar Switch ${APP_VERSION} · app pessoal e não oficial. Dados públicos de nintendo.com/pt-br e metacritic.com; preços podem mudar a qualquer momento — confira na eShop antes de comprar.</p>
@@ -933,13 +1306,12 @@ async function afterSettings() {
   const psAct = $('#psAction');
   if (psEl) {
     const perm = 'Notification' in window ? Notification.permission : 'denied';
-    const txt = {
+    psEl.textContent = {
       ok: 'Ativa: o Android verifica os preços algumas vezes por dia, mesmo com o app fechado.',
       off: 'Disponível, mas desligada.',
       'needs-install': 'Instale o app na tela inicial (menu ⋮ do Chrome › Instalar app) para liberar.',
       unsupported: 'Este navegador não oferece. Use o push do servidor abaixo.',
     }[ps];
-    psEl.textContent = txt;
     if (ps === 'off' && perm === 'granted') psAct.innerHTML = '<button class="btn small" data-action="enable-ps">Ativar</button>';
     else if (ps === 'ok') psAct.innerHTML = '<span class="status-ok">✓</span>';
   }
@@ -956,7 +1328,98 @@ async function afterSettings() {
   }
 }
 
+// ------------------------------------------------------------------ backup JSON
+async function buildBackup() {
+  const ids = new Set(
+    [...Object.values(state.wishlist), ...Object.values(state.cart), ...Object.values(state.owned)].map((e) => e.n).filter(Boolean)
+  );
+  const history = {};
+  await Promise.all(
+    [...ids].map(async (n) => {
+      const h = await loadHistory(n);
+      if (h.length) history[n] = { titulo: state.idx?.byN.get(n)?.t || '', precos: h };
+    })
+  );
+  return {
+    app: 'radar-switch',
+    formato: 2,
+    versao: APP_VERSION,
+    exportadoEm: new Date().toISOString(),
+    desejos: state.wishlist,
+    carrinho: state.cart,
+    possuo: state.owned,
+    orcamento: state.budget,
+    preferencias: { ...state.prefs, tema: readTheme(), alertas: state.settings },
+    historicoDePrecos: history,
+  };
+}
+
+async function exportJSON() {
+  const data = await buildBackup();
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `radar-switch-backup-${localDate()}.json`;
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 10000);
+  toast('Backup salvo (pasta Downloads)');
+}
+
+async function importJSON(text) {
+  let j;
+  try {
+    j = JSON.parse(text);
+  } catch {
+    return toast('Arquivo inválido: não é um JSON');
+  }
+  if (!j || (j.app && j.app !== 'radar-switch')) return toast('Este arquivo não é um backup do Radar Switch');
+  const lists = [
+    ['wishlist', j.desejos || j.wishlist || {}],
+    ['cart', j.carrinho || {}],
+    ['owned', j.possuo || {}],
+  ];
+  let added = 0;
+  for (const [name, src] of lists) {
+    const dst = state[name];
+    for (const [k, v] of Object.entries(src)) {
+      if (v && v.k && v.t && !dst[k]) {
+        dst[k] = v;
+        added++;
+      }
+    }
+    await RS.kv.set(name, dst);
+  }
+  if (j.orcamento && !state.budget) {
+    state.budget = Number(j.orcamento) || null;
+    await RS.kv.set('budget', state.budget);
+  }
+  let pts = 0;
+  for (const [n, h] of Object.entries(j.historicoDePrecos || {})) {
+    const arr = Array.isArray(h) ? h : h.precos || [];
+    const byDate = new Map((state.localHist[n] || []).map((x) => [x[0], x[1]]));
+    for (const x of arr) if (Array.isArray(x) && /^\d{4}-\d{2}-\d{2}$/.test(x[0]) && typeof x[1] === 'number') byDate.set(x[0], x[1]);
+    state.localHist[n] = [...byDate.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+    pts += arr.length;
+  }
+  await RS.kv.set('hist', state.localHist);
+  refreshOwnedSets();
+  updateBadges();
+  toast(`Importado: ${added} item(ns)${pts ? ` e ${pts} pontos de histórico` : ''}`);
+  if (state.tab !== 'ajustes') refreshList();
+  else renderView();
+}
+
 // ------------------------------------------------------------------ tema
+function readTheme() {
+  try {
+    return localStorage.getItem('rs-theme') || 'auto';
+  } catch {
+    return 'auto';
+  }
+}
 function applyTheme(t) {
   try {
     localStorage.setItem('rs-theme', t);
@@ -964,10 +1427,10 @@ function applyTheme(t) {
     /* */
   }
   document.documentElement.dataset.theme = t;
-  const dark = t === 'dark' || (t === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
+  const dark = t === 'dark' || t === 'oled' || (t === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
   $('meta[name=theme-color]').content = dark ? '#000000' : '#f2f3f6';
 }
-matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => applyTheme(localStorage.getItem('rs-theme') || 'auto'));
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => applyTheme(readTheme()));
 
 // ------------------------------------------------------------------ avisos
 let toastTimer;
@@ -1026,6 +1489,10 @@ async function loadData({ manual = false } = {}) {
       if (!state.idx) view.innerHTML = emptyMsg('Sem conexão', 'Conecte-se à internet para carregar os dados pela primeira vez.');
       return;
     }
+    if (state.meta && state.meta.hv !== meta.hv) {
+      state.histCache.clear();
+      state.chartCache.clear();
+    }
     state.meta = meta;
     if (meta.status !== 'ok' || !meta.cv) {
       renderFresh();
@@ -1064,10 +1531,10 @@ async function loadData({ manual = false } = {}) {
 }
 
 // ------------------------------------------------------------------ navegação
-const TABS = ['criticos', 'usuarios', 'promocoes', 'desejos', 'ajustes', 'buscar'];
 function route() {
-  const t = (location.hash || '#criticos').slice(1);
-  state.tab = TABS.includes(t) ? t : 'criticos';
+  let t = (location.hash || '#metascore').slice(1);
+  if (ALIAS[t]) t = ALIAS[t];
+  state.tab = TABS.includes(t) ? t : 'metascore';
   if (state.sheetOpen) closeSheet(true);
   state.sheetOpen = false;
   renderView();
@@ -1082,7 +1549,33 @@ document.addEventListener('click', async (e) => {
   if (wishBtn) {
     e.preventDefault();
     e.stopPropagation();
-    await toggleWish(wishBtn.dataset.wish);
+    return toggleWish(wishBtn.dataset.wish);
+  }
+  const cartBtn = t.closest('[data-cart]');
+  if (cartBtn) {
+    e.preventDefault();
+    e.stopPropagation();
+    return toggleCart(cartBtn.dataset.cart);
+  }
+  const ownBtn = t.closest('[data-own]');
+  if (ownBtn) {
+    e.preventDefault();
+    e.stopPropagation();
+    return toggleOwned(ownBtn.dataset.own);
+  }
+  const baseBtn = t.closest('[data-base]');
+  if (baseBtn) {
+    state.prefs.base = baseBtn.dataset.base;
+    savePrefs();
+    $$('[data-base]').forEach((b) => b.classList.toggle('on', b.dataset.base === state.prefs.base));
+    if (state.tab !== 'ajustes') refreshList();
+    return;
+  }
+  const omBtn = t.closest('[data-owned-mode]');
+  if (omBtn) {
+    state.prefs.ownedMode = omBtn.dataset.ownedMode;
+    savePrefs();
+    $$('[data-owned-mode]').forEach((b) => b.classList.toggle('on', b === omBtn));
     return;
   }
   const tg = t.closest('[data-toggle]');
@@ -1117,6 +1610,37 @@ document.addEventListener('click', async (e) => {
       return afterSettings();
     }
     if (a === 'test-notif') return testNotification();
+    if (a === 'share') {
+      const { g, m } = resolve(act.dataset.key);
+      if (g || m) return shareTextOut(shareText(g, m));
+      return;
+    }
+    if (a === 'share-cart') {
+      const rows = cartRows();
+      let total = 0;
+      const lines = ['🛒 Meu carrinho no Radar Switch'];
+      for (const r of rows) {
+        const p = r.g && r.g.pr;
+        if (p) total += p.final;
+        lines.push(`• ${r.w.t}: ${p ? `${RS.money(p.final)}${p.sale !== null ? ` (−${p.pct}%)` : ''}` : 'sem preço'}`);
+      }
+      lines.push(`Total: ${RS.money(total)}`);
+      return shareTextOut(lines.join('\n'));
+    }
+    if (a === 'clear-cart') {
+      if (!confirm('Esvaziar o carrinho?')) return;
+      state.cart = {};
+      await RS.kv.set('cart', state.cart);
+      updateBadges();
+      return refreshList();
+    }
+    if (a === 'save-budget') {
+      const v = parseFloat(String($('#budgetInput').value).replace(',', '.'));
+      state.budget = v > 0 ? Math.round(v * 100) / 100 : null;
+      await RS.kv.set('budget', state.budget);
+      toast(state.budget ? `Orçamento: ${RS.money(state.budget)}` : 'Orçamento removido');
+      return refreshList();
+    }
     if (a === 'gen-push') {
       act.disabled = true;
       try {
@@ -1132,8 +1656,9 @@ document.addEventListener('click', async (e) => {
       return;
     }
     if (a === 'copy-push') return copyText($('#pushCode').value, 'Código copiado');
-    if (a === 'export-wish') return copyText(JSON.stringify({ app: 'radar-switch', wishlist: state.wishlist }), 'Backup copiado. Guarde em um lugar seguro.');
-    if (a === 'import-wish') return importWish();
+    if (a === 'export-json') return exportJSON();
+    if (a === 'copy-json') return copyText(JSON.stringify(await buildBackup(), null, 2), 'Backup copiado em JSON');
+    if (a === 'import-json') return $('#importFile')?.click();
     if (a === 'save-target') {
       const key = act.dataset.key;
       const inp = $(`[data-target="${CSS.escape(key)}"]`);
@@ -1153,6 +1678,11 @@ document.addEventListener('click', async (e) => {
 const refreshSoon = debounce(() => refreshList(), 160);
 document.addEventListener('input', (e) => {
   const el = e.target;
+  if (el.dataset.pref) {
+    state.prefs[el.dataset.pref] = el.value;
+    savePrefs();
+    return refreshList();
+  }
   const k = el.dataset.f;
   if (!k || !state.filters[state.tab]) return;
   state.filters[state.tab][k] = el.tagName === 'SELECT' && /^-?\d+(\.\d+)?$/.test(el.value) ? Number(el.value) : el.value;
@@ -1162,6 +1692,11 @@ document.addEventListener('input', (e) => {
 });
 document.addEventListener('change', async (e) => {
   const el = e.target;
+  if (el.id === 'importFile' && el.files && el.files[0]) {
+    const text = await el.files[0].text();
+    el.value = '';
+    return importJSON(text);
+  }
   if (el.dataset.setting) {
     state.settings[el.dataset.setting] = el.checked;
     await RS.kv.set('settings', state.settings);
@@ -1176,6 +1711,7 @@ document.addEventListener('keydown', (e) => {
 
 $('#btnSearch').addEventListener('click', () => (location.hash = '#buscar'));
 $('#btnRefresh').addEventListener('click', () => loadData({ manual: true }));
+$('#btnSettings').addEventListener('click', () => (location.hash = '#ajustes'));
 $('#fresh').addEventListener('click', () => (location.hash = '#ajustes'));
 
 async function copyText(text, okMsg) {
@@ -1191,29 +1727,7 @@ async function copyText(text, okMsg) {
     ta.select();
     const ok = document.execCommand('copy');
     ta.remove();
-    if (ok) toast(okMsg);
-    else prompt('Copie o texto:', text);
-  }
-}
-
-async function importWish() {
-  const raw = prompt('Cole aqui o backup da lista de desejos:');
-  if (!raw) return;
-  try {
-    const j = JSON.parse(raw);
-    const list = j.wishlist || j;
-    let n = 0;
-    for (const [k, v] of Object.entries(list)) {
-      if (v && v.k && v.t && !state.wishlist[k]) {
-        state.wishlist[k] = v;
-        n++;
-      }
-    }
-    await RS.kv.set('wishlist', state.wishlist);
-    toast(`${n} jogo${n === 1 ? '' : 's'} restaurado${n === 1 ? '' : 's'}`);
-    updateBadges();
-  } catch {
-    toast('Backup inválido');
+    toast(ok ? okMsg : 'Não foi possível copiar');
   }
 }
 
@@ -1236,21 +1750,21 @@ window.addEventListener('beforeinstallprompt', (e) => {
   e.preventDefault();
   state.installEvt = e;
   if (state.tab === 'ajustes') renderView();
-  let shown = 0;
-  try {
-    shown = Number(localStorage.getItem('rs-install-hint') || 0);
-    localStorage.setItem('rs-install-hint', String(shown + 1));
-  } catch {
-    /* */
-  }
+  const shown = Number(readLS('rs-install-hint', 0)) || 0;
+  writeLS('rs-install-hint', shown + 1);
   if (shown < 3) {
     setTimeout(
       () =>
         state.installEvt &&
-        toast('Instale o Radar Switch na tela inicial para usar como app', 'Instalar', () => {
-          state.installEvt?.prompt();
-          state.installEvt = null;
-        }, 10000),
+        toast(
+          'Instale o Radar Switch na tela inicial para usar como app',
+          'Instalar',
+          () => {
+            state.installEvt?.prompt();
+            state.installEvt = null;
+          },
+          10000
+        ),
       2500
     );
   }
@@ -1302,18 +1816,34 @@ setInterval(renderFresh, 60_000);
 
 // ------------------------------------------------------------------ início
 (async function start() {
+  if (ALIAS[(location.hash || '').slice(1)]) history.replaceState(null, '', `#${ALIAS[location.hash.slice(1)]}`);
   route();
   registerSW();
   try {
-    const [s, w, n, p] = await Promise.all([RS.kv.get('settings'), RS.kv.get('wishlist'), RS.kv.get('notified'), RS.kv.get('pushcfg')]);
+    const [s, w, n, p, c, o, b, h] = await Promise.all([
+      RS.kv.get('settings'),
+      RS.kv.get('wishlist'),
+      RS.kv.get('notified'),
+      RS.kv.get('pushcfg'),
+      RS.kv.get('cart'),
+      RS.kv.get('owned'),
+      RS.kv.get('budget'),
+      RS.kv.get('hist'),
+    ]);
     state.settings = { ...RS.DEFAULT_SETTINGS, ...(s || {}) };
     state.wishlist = w || {};
     state.notified = n || {};
     state.pushCfg = p || null;
+    state.cart = c || {};
+    state.owned = o || {};
+    state.budget = b || null;
+    state.localHist = h || {};
+    refreshOwnedSets();
   } catch (e) {
     console.warn('IndexedDB indisponível', e);
   }
   state.lastCheck = Date.now();
   await loadData();
-  if (!state.idx && state.meta && state.meta.status === 'ok') renderView();
+  if (state.idx) renderView();
+  updateBadges();
 })();

@@ -26,6 +26,7 @@ const DAY = 24 * HOUR;
 
 const state = readJSON(path.join(STATE, 'state.json'), {});
 const cache = readJSON(path.join(STATE, 'mc-cache.json'), {});
+const hist = readJSON(path.join(STATE, 'hist.json'), {}); // nsuid → [[data, preço], ...]
 const prevCatalog = readJSON(path.join(DATA, 'catalog.json'), null);
 const prevPrices = readJSON(path.join(DATA, 'prices.json'), {})?.p || {};
 const prevMeta = readJSON(path.join(DATA, 'meta.json'), {});
@@ -123,6 +124,17 @@ for (const it of items) {
   const low = state.low[id];
   if (!low || fin < low[0] - 0.001) state.low[id] = [fin, today];
   state.prev[id] = fin;
+  // Histórico: um ponto por mudança de preço (no máximo um por dia).
+  const h = (hist[id] ||= []);
+  const last = h[h.length - 1];
+  if (!last || Math.abs(last[1] - fin) > 0.001) {
+    if (last && last[0] === today) {
+      last[1] = fin;
+      const before = h[h.length - 2];
+      if (before && Math.abs(before[1] - fin) < 0.001) h.pop();
+    } else h.push([today, fin]);
+    if (h.length > 400) h.splice(0, h.length - 400);
+  }
   // [preço normal, menor preço visto, data do menor preço, (preço promocional, fim da promoção, início)]
   const entry = [reg, state.low[id][0], state.low[id][1]];
   if (sale !== null) entry.push(sale, end || '', state.seen[id]);
@@ -229,11 +241,12 @@ const queue = Object.entries(cache)
     c._slug = slug;
     if (c.miss && now - Date.parse(c.f || 0) < 14 * DAY) return false;
     if (!hasScore(c) && !matchedSlugs.has(slug)) return false;
+    if (c.d && c.d.dv !== mc.DETAIL_VERSION) return true; // faltam campos novos (distribuição das notas)
     return !c.f || now - Date.parse(c.f) > ttlFor(c);
   })
   .map(([slug, c]) => ({
     slug,
-    pri: (c.f ? 0 : 4) + (onSaleSlugs.has(slug) ? 2 : 0) + (matchedSlugs.has(slug) ? 1 : 0),
+    pri: (!c.f ? 4 : c.d && c.d.dv !== mc.DETAIL_VERSION ? 3 : 0) + (onSaleSlugs.has(slug) ? 2 : 0) + (matchedSlugs.has(slug) ? 1 : 0),
     pop: c.d?.gmc ?? Math.max(c.f1mc || 0, c.f2mc || 0),
   }))
   .sort((a, b) => b.pri - a.pri || b.pop - a.pop);
@@ -314,9 +327,11 @@ function mcOut(c) {
   if (d) {
     // Com detalhes, vale a lista real de plataformas do jogo.
     const o = { t: d.t || c.t, l: d.l, gm: d.gm, gmc: d.gmc, gu: d.gu, guc: d.guc, r: d.r || c.r, i: d.i || c.i, on: d.on || 0 };
+    if (d.gmd) o.gmd = d.gmd;
+    if (d.gud) o.gud = d.gud;
     for (const b of [1, 2]) {
       if (!(d.on & b)) continue;
-      for (const f of ['m', 'mc', 'u', 'uc', 'r']) if (d[`s${b}${f}`] !== undefined) o[`s${b}${f}`] = d[`s${b}${f}`];
+      for (const f of ['m', 'mc', 'md', 'u', 'uc', 'ud', 'r']) if (d[`s${b}${f}`] !== undefined) o[`s${b}${f}`] = d[`s${b}${f}`];
     }
     if (d.pl?.length > 1) o.pl = d.pl;
     if (d.g?.length) o.g = d.g;
@@ -376,12 +391,26 @@ if (pv !== prevMeta.pv || !fs.existsSync(path.join(DATA, 'prices.json'))) {
 }
 
 if (mc.isBlocked()) sources.metacritic = 'indisponível (mantidos os dados anteriores)';
+// Histórico em 100 fatias (pelos 2 últimos dígitos do nsuid): o app baixa só a fatia do jogo aberto.
+if (sources.eshop === 'ok') {
+  // Mantém o histórico de jogos que continuam na loja (mesmo sem preço hoje); descarta os que saíram.
+  const inCatalog = new Set(items.map((it) => it.nsuid).filter(Boolean));
+  for (const id of Object.keys(hist)) if (!prices[id] && !inCatalog.has(id)) delete hist[id];
+}
+const shards = {};
+for (const [id, h] of Object.entries(hist)) {
+  const key = /\d\d$/.test(id) ? id.slice(-2) : hash(id).slice(0, 2);
+  (shards[key] ||= {})[id] = h;
+}
+for (const [key, data] of Object.entries(shards)) writeJSON(path.join(DATA, 'hist', `${key}.json`), data);
+const hv = hash(JSON.stringify(hist));
 const withDetail = Object.values(cache).filter((c) => c.d && !c.miss).length;
 const scored = Object.keys(mcData).length;
 const meta = {
   status: 'ok',
   cv,
   pv,
+  hv,
   updatedAt: nowISO,
   pricesAt: sources.eshop === 'ok' || sources.precos === 'ok' ? nowISO : prevMeta.pricesAt || null,
   catalogAt: cv !== prevMeta.cv ? nowISO : prevMeta.catalogAt || nowISO,
@@ -392,6 +421,7 @@ const meta = {
     scored,
     matched: games.filter((g) => g.s).length,
     detailed: withDetail,
+    detailedV2: Object.values(cache).filter((c) => c.d && !c.miss && c.d.dv === mc.DETAIL_VERSION).length,
   },
   sources,
   since: state.since,
@@ -448,6 +478,7 @@ for (const c of Object.values(cache)) delete c._slug;
 const ids = new Set(Object.keys(prices));
 for (const k of ['prev', 'low']) for (const id of Object.keys(state[k])) if (!ids.has(id) && sources.eshop === 'ok') delete state[k][id];
 writeJSON(path.join(STATE, 'state.json'), state);
+writeJSON(path.join(STATE, 'hist.json'), hist);
 writeJSON(path.join(STATE, 'mc-cache.json'), sortKeys(cache));
 writeJSON(
   path.join(STATE, 'diagnostico.json'),

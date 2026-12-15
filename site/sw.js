@@ -1,7 +1,7 @@
 /* Service worker do Radar Switch: funciona offline, atualiza em segundo plano e mostra notificações. */
 importScripts('js/shared.js');
 
-const VERSION = '1.0.2';
+const VERSION = '1.1.0';
 const SHELL = `radar-shell-${VERSION}`;
 const SHELL_FILES = [
   './',
@@ -56,6 +56,31 @@ self.addEventListener('fetch', (event) => {
             return res;
           })
           .catch(async () => (await caches.match(new URL('data/meta.json', BASE).href)) || Response.error())
+      );
+      return;
+    }
+    // Histórico de preços (um arquivo por final de código): cache por versão, funciona offline.
+    if (url.pathname.includes('/data/hist/') && url.searchParams.get('v')) {
+      event.respondWith(
+        (async () => {
+          const cache = await caches.open('radar-hist');
+          const hit = await cache.match(req.url);
+          if (hit) return hit;
+          try {
+            const res = await fetch(req);
+            if (res.ok) {
+              await cache.put(req.url, res.clone());
+              const file = url.pathname.split('/').pop();
+              const keys = await cache.keys();
+              await Promise.all(keys.filter((k) => new URL(k.url).pathname.endsWith(`/data/hist/${file}`) && k.url !== req.url).map((k) => cache.delete(k)));
+            }
+            return res;
+          } catch (e) {
+            const any = await cache.match(req.url, { ignoreSearch: true });
+            if (any) return any;
+            throw e;
+          }
+        })()
       );
       return;
     }

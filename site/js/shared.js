@@ -91,16 +91,53 @@
     const has = (x) => m[`s${x}m`] !== undefined || m[`s${x}u`] !== undefined;
     if (!has(b)) b = has(2) ? 2 : has(1) ? 1 : 0;
     const v = b
-      ? { bit: b, meta: m[`s${b}m`] ?? null, metaN: m[`s${b}mc`] ?? 0, user: m[`s${b}u`] ?? null, userN: m[`s${b}uc`] ?? 0 }
-      : { bit: 0, meta: null, metaN: 0, user: null, userN: 0 };
+      ? {
+          bit: b,
+          meta: m[`s${b}m`] ?? null,
+          metaN: m[`s${b}mc`] ?? 0,
+          metaD: m[`s${b}md`] || null,
+          user: m[`s${b}u`] ?? null,
+          userN: m[`s${b}uc`] ?? 0,
+          userD: m[`s${b}ud`] || null,
+        }
+      : { bit: 0, meta: null, metaN: 0, metaD: null, user: null, userN: 0, userD: null };
     v.approx = !!m.x;
     v.gMeta = m.gm ?? null;
     v.gMetaN = m.gmc ?? 0;
+    v.gMetaD = m.gmd || null;
     v.gUser = m.gu ?? null;
     v.gUserN = m.guc ?? 0;
+    v.gUserD = m.gud || null;
     v.lead = m.l || '';
     return v;
   };
+
+  /**
+   * Selo de consistência: margem de erro de 95% da média, estimada pelo número de avaliações
+   * e pela dispersão (positivas / mistas / negativas) quando o Metacritic informa.
+   */
+  RS.consistency = (kind, n, dist) => {
+    if (!n) return null;
+    const meta = kind === 'meta';
+    let sd = meta ? 10 : 2.6;
+    if (dist && dist[0] + dist[1] + dist[2] > 0) {
+      const t = dist[0] + dist[1] + dist[2];
+      const centers = meta ? [85, 62, 38] : [9, 6, 2.5];
+      const within = meta ? 7 : 1.2;
+      const mu = (dist[0] * centers[0] + dist[1] * centers[1] + dist[2] * centers[2]) / t;
+      const between = (dist[0] * (centers[0] - mu) ** 2 + dist[1] * (centers[1] - mu) ** 2 + dist[2] * (centers[2] - mu) ** 2) / t;
+      sd = Math.sqrt(between + within * within);
+    }
+    const margin = (1.96 * sd) / Math.sqrt(n);
+    const [hi, mid] = meta ? [3, 6] : [0.3, 0.6];
+    const level = margin <= hi ? 'alta' : margin <= mid ? 'media' : 'baixa';
+    const txt = { alta: 'Consistência alta', media: 'Consistência média', baixa: 'Consistência baixa' }[level];
+    const m = meta ? Math.max(1, Math.round(margin)) : Math.max(0.1, Math.round(margin * 10) / 10);
+    return { level, margin, label: `${txt} (±${m.toLocaleString('pt-BR')})` };
+  };
+
+  const SHORT = { 'Nintendo Switch 2': 'Switch 2', 'Nintendo Switch': 'Switch', 'PlayStation 5': 'PS5', 'PlayStation 4': 'PS4', 'Xbox Series X': 'Xbox Series', 'Xbox One': 'Xbox One' };
+  RS.shortPlat = (name) => SHORT[name] || name || '';
 
   RS.bayes = (score, n, mean, m) => (n * score + m * mean) / (n + m);
 
@@ -137,8 +174,14 @@
    * Compara a lista de desejos com os preços atuais e acha promoções novas
    * que passam dos critérios. `notified` guarda o último preço visto de cada item.
    */
-  RS.computeAlerts = ({ wishlist, catalog, prices, settings, notified, lastDealsCheck, now = Date.now() }) => {
+  RS.computeAlerts = ({ wishlist, catalog, prices, settings, notified, lastDealsCheck, owned, now = Date.now() }) => {
     const s = Object.assign({}, RS.DEFAULT_SETTINGS, settings || {});
+    const ownN = new Set();
+    const ownS = new Set();
+    for (const o of Object.values(owned || {})) {
+      if (o.n) ownN.add(o.n);
+      if (o.s) ownS.add(o.s);
+    }
     const games = (catalog && catalog.games) || [];
     const mc = (catalog && catalog.mc) || {};
     const byN = new Map();
@@ -177,6 +220,7 @@
       for (const gm of games) {
         const e = prices[gm.n];
         if (!e || e.length <= 3) continue;
+        if (ownN.has(gm.n) || (gm.s && ownS.has(gm.s))) continue;
         const start = Date.parse(e[5] || '') || 0;
         if (start <= since) continue;
         const p = RS.priceInfo(e, now);
@@ -242,11 +286,12 @@
 
   /** Verifica preços e mostra notificações do sistema (push, sincronização periódica). */
   RS.checkAndNotify = async ({ base, reg, hint } = {}) => {
-    const [settings, wishlist, notified, lastDealsCheck] = await Promise.all([
+    const [settings, wishlist, notified, lastDealsCheck, owned] = await Promise.all([
       RS.kv.get('settings'),
       RS.kv.get('wishlist'),
       RS.kv.get('notified'),
       RS.kv.get('lastDealsCheck'),
+      RS.kv.get('owned'),
     ]);
     const s = Object.assign({}, RS.DEFAULT_SETTINGS, settings || {});
     const meta = await fetch(RS.dataUrl(base, 'meta'), { cache: 'no-store' }).then((r) => r.json());
@@ -256,7 +301,7 @@
       RS.fetchVersioned(base, 'catalog', meta.cv),
     ]);
     const now = Date.now();
-    const res = RS.computeAlerts({ wishlist, catalog, prices: prices.p, settings: s, notified, lastDealsCheck, now });
+    const res = RS.computeAlerts({ wishlist, catalog, prices: prices.p, settings: s, notified, lastDealsCheck, owned, now });
     await RS.kv.set('notified', res.notified);
     await RS.kv.set('lastDealsCheck', now);
     await RS.kv.set('meta', meta);

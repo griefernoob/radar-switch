@@ -48,6 +48,15 @@ export async function product(slug) {
   return r?.data?.item || null;
 }
 
+/** [positivas, mistas, negativas] a partir de um resumo de notas do Metacritic. */
+export function distribution(sum) {
+  if (!sum) return undefined;
+  const a = [int(sum.positiveCount), int(sum.neutralCount), int(sum.negativeCount)];
+  return a.some((x) => x) ? a.map((x) => x ?? 0) : undefined;
+}
+
+export const DETAIL_VERSION = 2;
+
 export async function userScore(slug, platformSlug) {
   const path = platformSlug
     ? `/reviews/metacritic/user/games/${encodeURIComponent(slug)}/platform/${platformSlug}/stats/web`
@@ -57,7 +66,7 @@ export async function userScore(slug, platformSlug) {
   const it = r?.data?.item;
   if (!it) return null;
   const score = num(it.score);
-  return { s: score === null ? null : Math.round(score * 10) / 10, c: int(it.reviewCount) ?? 0 };
+  return { s: score === null ? null : Math.round(score * 10) / 10, c: int(it.reviewCount) ?? 0, d: distribution(it) };
 }
 
 function pickImage(images) {
@@ -80,6 +89,7 @@ export async function gameDetail(slug) {
     slug: p.slug || '',
     s: int(p.criticScoreSummary?.score),
     c: int(p.criticScoreSummary?.reviewCount) ?? 0,
+    md: distribution(p.criticScoreSummary),
     lead: !!p.isLeadPlatform,
     rd: dateOnly(p.releaseDate),
   }));
@@ -89,12 +99,15 @@ export async function gameDetail(slug) {
 
   const global = await userScore(slug).catch(() => null);
   const d = {
+    dv: DETAIL_VERSION,
     t: it.title || slug,
     l: leadName,
     gm: int(it.criticScoreSummary?.score),
     gmc: int(it.criticScoreSummary?.reviewCount) ?? 0,
+    gmd: distribution(it.criticScoreSummary),
     gu: global?.s ?? null,
     guc: global?.c ?? 0,
+    gud: global?.d,
     pl: platforms.filter((p) => p.name).map((p) => [p.name, p.s, p.c]),
     r: dateOnly(it.releaseDate),
     i: pickImage(it.images),
@@ -107,15 +120,18 @@ export async function gameDetail(slug) {
     d.on |= bit;
     d[`s${bit}m`] = p.s;
     d[`s${bit}mc`] = p.c;
+    if (p.md) d[`s${bit}md`] = p.md;
     if (p.rd) d[`s${bit}r`] = p.rd;
     const isLead = (lead && lead.bit === bit && (lead.name === p.name || lead.lead)) || platforms.length === 1;
     if (isLead) {
       d[`s${bit}u`] = d.gu;
       d[`s${bit}uc`] = d.guc;
+      if (d.gud) d[`s${bit}ud`] = d.gud;
     } else {
       const u = await userScore(slug, p.slug || PSLUG[bit]).catch(() => null);
       d[`s${bit}u`] = u?.s ?? null;
       d[`s${bit}uc`] = u?.c ?? 0;
+      if (u?.d) d[`s${bit}ud`] = u.d;
     }
   }
   return d;

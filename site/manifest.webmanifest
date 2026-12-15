@@ -3,7 +3,7 @@
   "short_name": "Radar Switch",
   "description": "Melhores jogos de Nintendo Switch 2 e Switch pelo Metacritic, com promoções da eShop Brasil.",
   "id": "./",
-  "start_url": "./#criticos",
+  "start_url": "./#metascore",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
@@ -19,6 +19,6 @@
   "shortcuts": [
     { "name": "Promoções", "url": "./#promocoes", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
     { "name": "Lista de desejos", "url": "./#desejos", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
-    { "name": "Top Metascore", "url": "./#criticos", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+    { "name": "Carrinho", "url": "./#carrinho", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
   ]
 }
