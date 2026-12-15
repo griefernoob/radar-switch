@@ -1,7 +1,7 @@
 /* Service worker do Radar Switch: funciona offline, atualiza em segundo plano e mostra notificações. */
 importScripts('js/shared.js');
 
-const VERSION = '1.0.1';
+const VERSION = '1.0.2';
 const SHELL = `radar-shell-${VERSION}`;
 const SHELL_FILES = [
   './',
@@ -16,7 +16,13 @@ const SHELL_FILES = [
 const BASE = self.registration.scope;
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(SHELL).then((c) => c.addAll(SHELL_FILES)));
+  // Versão nova entra em vigor na hora (o app recarrega sozinho ao abrir).
+  event.waitUntil(
+    caches
+      .open(SHELL)
+      .then((c) => c.addAll(SHELL_FILES))
+      .then(() => self.skipWaiting())
+  );
 });
 
 self.addEventListener('activate', (event) => {

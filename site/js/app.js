@@ -1,6 +1,6 @@
 /* Radar Switch — app (ES module). Depende de js/shared.js (window.RS). */
 const RS = window.RS;
-const APP_VERSION = '1.0.1';
+const APP_VERSION = '1.0.2';
 
 // ------------------------------------------------------------------ utilidades
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -1267,19 +1267,15 @@ async function registerSW() {
   try {
     const reg = await navigator.serviceWorker.register('sw.js');
     state.swReg = reg;
-    reg.addEventListener('updatefound', () => {
-      const nw = reg.installing;
-      nw?.addEventListener('statechange', () => {
-        if (nw.state === 'installed' && navigator.serviceWorker.controller) {
-          toast('Nova versão do app disponível', 'Atualizar', () => nw.postMessage({ type: 'SKIP_WAITING' }), 20000);
-        }
-      });
-    });
+    const bootAt = Date.now();
     let reloading = false;
     navigator.serviceWorker.addEventListener('controllerchange', () => {
       if (!hadController || reloading) return;
-      reloading = true;
-      location.reload();
+      // Nova versão ativa: recarrega na abertura; se você já está usando, pergunta antes.
+      if (Date.now() - bootAt < 15000 && !state.sheetOpen) {
+        reloading = true;
+        location.reload();
+      } else toast('O app foi atualizado', 'Recarregar', () => location.reload(), 20000);
     });
     navigator.serviceWorker.addEventListener('message', (e) => {
       if (e.data && e.data.type === 'NAVIGATE') {
