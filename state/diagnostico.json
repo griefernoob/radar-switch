@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-15T22:46:14.665Z",
-  "segundos": 630,
+  "at": "2026-12-15T23:03:32.876Z",
+  "segundos": 28,
   "contagens": {
     "eshop": 16998,
     "deals": 2712,
-    "scored": 2371,
-    "matched": 1639,
-    "detailed": 2371
+    "scored": 2416,
+    "matched": 1684,
+    "detailed": 2416
   },
   "fontes": {
     "eshop": "ok",
@@ -14,7 +14,7 @@
     "metacritic": "ok"
   },
   "algoliaRequests": 134,
-  "metacriticRequests": 3683,
+  "metacriticRequests": 121,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -185,19 +185,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000105044,
+      "title_id": 70010000138077,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 15,00",
+        "amount": "R$ 19,99",
         "currency": "BRL",
-        "raw_value": "15"
+        "raw_value": "19.99"
       },
       "discount_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 15,99",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-11-27T08:00:00Z",
-        "end_datetime": "2026-12-19T07:59:59Z"
+        "raw_value": "15.99",
+        "start_datetime": "2026-12-06T17:00:00Z",
+        "end_datetime": "2026-12-28T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -209,19 +209,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000105044,
+      "title_id": 70010000138077,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 15,00",
+        "amount": "R$ 19,99",
         "currency": "BRL",
-        "raw_value": "15"
+        "raw_value": "19.99"
       },
       "discount_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 15,99",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-11-27T08:00:00Z",
-        "end_datetime": "2026-12-19T07:59:59Z"
+        "raw_value": "15.99",
+        "start_datetime": "2026-12-06T17:00:00Z",
+        "end_datetime": "2026-12-28T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -233,43 +233,43 @@
       }
     },
     "mcProduct": {
-      "id": 1300468568,
+      "id": 1300507871,
       "type": "game-title",
       "typeId": 13,
-      "title": "Starlink: Battle for Atlas",
-      "slug": "starlink-battle-for-atlas",
+      "title": "Rawr-Off",
+      "slug": "rawr-off",
       "mustPlay": false,
-      "premiereYear": 2018,
-      "description": "Starlink: Battle for Atlas is an action-adventure game through which you assemble a custom Starship model mounted to your game controller to launch into an interplanetary adventure. Lead a group of heroic interstellar pilots who use modular…",
+      "premiereYear": 2019,
+      "description": null,
       "platform": "Nintendo Switch",
       "criticScoreSummary": {
-        "url": "/game/starlink-battle-for-atlas/critic-reviews/",
+        "url": "/game/rawr-off/critic-reviews/",
         "max": 100,
-        "score": 74,
-        "normalizedScore": 74.2927,
-        "reviewCount": 69,
-        "positiveCount": 39,
-        "neutralCount": 22,
-        "negativeCount": 2,
-        "sentiment": "Mixed or average"
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": null,
+        "positiveCount": null,
+        "neutralCount": null,
+        "negativeCount": null,
+        "sentiment": null
       },
-      "releaseDate": "2018-10-16",
-      "releaseDateText": "2018-10-16",
+      "releaseDate": "2019-10-18",
+      "releaseDateText": "2019-10-18",
       "production": {
         "companies": [
           {
-            "id": 4000023218,
+            "id": 4000142329,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Ubisoft Toronto",
-            "url": "/company/ubisoft-toronto/"
+            "name": "Yokai Games",
+            "url": null
           },
           {
-            "id": 4000000149,
+            "id": 4000139923,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Ubisoft",
-            "url": "/company/ubisoft/"
+            "name": "No Gravity Games",
+            "url": "/company/no-gravity-games/"
           }
         ],
         "officialSite": null,
@@ -277,8 +277,8 @@
       },
       "images": [
         {
-          "id": "6-1-676332-52",
-          "filename": "6-1-676332-52.jpg",
+          "id": "6-1-729949-52",
+          "filename": "6-1-729949-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -295,13 +295,13 @@
           "height": 287,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-676332-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-729949-52.jpg",
           "mediaType": null,
           "provider": "6"
         },
         {
-          "id": "6-1-676332-52",
-          "filename": "6-1-676332-52.jpg",
+          "id": "6-1-729949-52",
+          "filename": "6-1-729949-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -318,136 +318,57 @@
           "height": 287,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-676332-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-729949-52.jpg",
           "mediaType": null,
           "provider": "6"
         }
       ],
-      "video": {
-        "videoId": 10113435,
-        "slug": "starlink-battle-for-atlas",
-        "title": "Starlink: Battle For Atlas - Cinematic Story Trailer",
-        "videoTitle": "Starlink: Battle For Atlas - Cinematic Story Trailer",
-        "duration": 99,
-        "providerId": null,
-        "type": null,
-        "contentType": null,
-        "contentTypeId": 0,
-        "url": null,
-        "description": null,
-        "originalAirDate": "2018-09-25T11:16:00.000+00:00",
-        "displayDatePublished": {
-          "date": "2018-09-25T11:16:00.000+00:00",
-          "timezone": null
-        },
-        "seasonNumber": null,
-        "episodeNumber": null,
-        "images": [],
-        "jwPlayerId": "7IEP6uLO",
-        "manifestUrl": "https://cdn.jwplayer.com/manifests/7IEP6uLO.m3u8",
-        "embedUrl": "https://cdn.jwplayer.com/players/7IEP6uLO.html",
-        "posterImages": [
-          {
-            "width": 720,
-            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/dusx2y0p-720.jpg"
-          },
-          {
-            "width": 1280,
-            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/dusx2y0p-1280.jpg"
-          }
-        ]
-      },
+      "video": null,
       "genres": [
         {
-          "id": 2300465573,
-          "name": "Space Combat Sim"
+          "id": 2300503444,
+          "name": "Party"
         }
       ],
       "rating": "E10+",
       "countries": [
         "North America",
-        "Japan",
-        "Europe",
-        "… +2"
+        "Europe"
       ],
       "platforms": [
         {
           "id": 1500000124,
           "name": "Nintendo Switch",
           "criticScoreSummary": {
-            "url": "/game/starlink-battle-for-atlas/critic-reviews/?platform=nintendo-switch",
+            "url": "/game/rawr-off/critic-reviews/?platform=nintendo-switch",
             "max": 100,
-            "score": 74,
-            "normalizedScore": 74.2927,
-            "reviewCount": 69,
-            "positiveCount": 39,
-            "neutralCount": 22,
-            "negativeCount": 2,
-            "sentiment": "Mixed or average"
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
           },
-          "relatedGameId": 1400516401,
+          "relatedGameId": 1400580135,
           "isLeadPlatform": true,
-          "releaseDate": "2018-10-16",
+          "releaseDate": "2019-10-18",
           "slug": "nintendo-switch"
-        },
-        {
-          "id": 1500000120,
-          "name": "PlayStation 4",
-          "criticScoreSummary": {
-            "url": "/game/starlink-battle-for-atlas/critic-reviews/?platform=playstation-4",
-            "max": 100,
-            "score": 70,
-            "normalizedScore": 70.3333,
-            "reviewCount": 17,
-            "positiveCount": 6,
-            "neutralCount": 11,
-            "negativeCount": 0,
-            "sentiment": "Mixed or average"
-          },
-          "relatedGameId": 1400516406,
-          "isLeadPlatform": false,
-          "releaseDate": "2018-10-16",
-          "slug": "playstation-4"
-        },
-        {
-          "id": 1500000121,
-          "name": "Xbox One",
-          "criticScoreSummary": {
-            "url": "/game/starlink-battle-for-atlas/critic-reviews/?platform=xbox-one",
-            "max": 100,
-            "score": 78,
-            "normalizedScore": 77.5556,
-            "reviewCount": 14,
-            "positiveCount": 11,
-            "neutralCount": 3,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
-          },
-          "relatedGameId": 1400516407,
-          "isLeadPlatform": false,
-          "releaseDate": "2018-10-16",
-          "slug": "xbox-one"
-        },
-        "… +1"
+        }
       ],
       "gameTaxonomy": {
-        "franchises": [
-          {
-            "id": 1100000388,
-            "name": "Star Fox"
-          }
-        ],
+        "franchises": [],
         "family": {
-          "id": 1200465573,
-          "name": "Starlink: Battle for Atlas"
+          "id": 1200503444,
+          "name": "Rawr-Off"
         },
         "title": {
-          "id": 1300468568,
-          "name": "Starlink: Battle for Atlas"
+          "id": 1300507871,
+          "name": "Rawr-Off"
         },
         "game": {
-          "id": 1400516401,
-          "name": "Starlink: Battle for Atlas"
+          "id": 1400580135,
+          "name": "Rawr-Off"
         },
         "platform": {
           "id": 1500000124,
@@ -456,29 +377,29 @@
       }
     },
     "mcUser": {
-      "id": "1400516401",
+      "id": "1400580135",
       "max": 10,
-      "score": 7.7,
-      "reviewCount": 270,
-      "positiveCount": 188,
-      "neutralCount": 48,
-      "negativeCount": 34,
-      "sentiment": "Generally favorable",
-      "url": "/game/starlink-battle-for-atlas/user-reviews/?platform=nintendo-switch"
+      "score": 0,
+      "reviewCount": 1,
+      "positiveCount": 0,
+      "neutralCount": 1,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/rawr-off/user-reviews/?platform=nintendo-switch"
     },
     "mcUserPlatform": {
-      "id": "1400577585",
+      "id": "1400770540",
       "max": 10,
-      "score": 8.4,
-      "reviewCount": 366,
-      "positiveCount": 294,
-      "neutralCount": 28,
-      "negativeCount": 44,
-      "sentiment": "Generally favorable",
-      "url": "/game/divinity-original-sin-ii-definitive-edition/user-reviews/?platform=nintendo-switch"
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/hidden-cats-in-paris/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [
-    "22:46:15 eShop: 1252 itens com o mesmo preço (R$ 0). Usando ordenações alternativas."
+    "23:03:33 eShop: 1252 itens com o mesmo preço (R$ 0). Usando ordenações alternativas."
   ]
 }
