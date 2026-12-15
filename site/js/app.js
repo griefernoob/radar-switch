@@ -1,6 +1,6 @@
 /* Radar Switch — app (ES module). Depende de js/shared.js (window.RS). */
 const RS = window.RS;
-const APP_VERSION = '1.1.0';
+const APP_VERSION = '1.1.1';
 
 // ------------------------------------------------------------------ utilidades
 const $ = (sel, el = document) => el.querySelector(sel);
