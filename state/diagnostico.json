@@ -1,12 +1,13 @@
 {
-  "at": "2026-12-15T23:03:32.876Z",
-  "segundos": 28,
+  "at": "2026-12-15T23:22:38.076Z",
+  "segundos": 1009,
   "contagens": {
     "eshop": 16998,
     "deals": 2712,
-    "scored": 2416,
-    "matched": 1684,
-    "detailed": 2416
+    "scored": 2465,
+    "matched": 1734,
+    "detailed": 2465,
+    "detailedV2": 2465
   },
   "fontes": {
     "eshop": "ok",
@@ -14,7 +15,7 @@
     "metacritic": "ok"
   },
   "algoliaRequests": 134,
-  "metacriticRequests": 121,
+  "metacriticRequests": 6188,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -233,43 +234,43 @@
       }
     },
     "mcProduct": {
-      "id": 1300507871,
+      "id": 1300518509,
       "type": "game-title",
       "typeId": 13,
-      "title": "Rawr-Off",
-      "slug": "rawr-off",
+      "title": "PRAGMATA",
+      "slug": "pragmata",
       "mustPlay": false,
-      "premiereYear": 2019,
-      "description": null,
-      "platform": "Nintendo Switch",
+      "premiereYear": 2026,
+      "description": "Pragmata is a unique, sci-fi action-adventure game from Capcom. Follow Hugh, a member of an ill-fated investigation team, and Diana, a young android, as they navigate a lunar facility taken over by rogue AI in search of a way to Earth. At a…",
+      "platform": "PlayStation 5",
       "criticScoreSummary": {
-        "url": "/game/rawr-off/critic-reviews/",
+        "url": "/game/pragmata/critic-reviews/",
         "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": null,
-        "positiveCount": null,
-        "neutralCount": null,
-        "negativeCount": null,
-        "sentiment": null
+        "score": 85,
+        "normalizedScore": 85.1653,
+        "reviewCount": 110,
+        "positiveCount": 101,
+        "neutralCount": 5,
+        "negativeCount": 0,
+        "sentiment": "Generally favorable"
       },
-      "releaseDate": "2019-10-18",
-      "releaseDateText": "2019-10-18",
+      "releaseDate": "2026-04-17",
+      "releaseDateText": "2026-04-17",
       "production": {
         "companies": [
           {
-            "id": 4000142329,
+            "id": 4000000247,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Yokai Games",
-            "url": null
+            "name": "Capcom",
+            "url": "/company/capcom/"
           },
           {
-            "id": 4000139923,
+            "id": 4000000247,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "No Gravity Games",
-            "url": "/company/no-gravity-games/"
+            "name": "Capcom",
+            "url": "/company/capcom/"
           }
         ],
         "officialSite": null,
@@ -277,8 +278,8 @@
       },
       "images": [
         {
-          "id": "6-1-729949-52",
-          "filename": "6-1-729949-52.jpg",
+          "id": "7-1775251425",
+          "filename": "7-1775251425.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -291,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 300,
-          "height": 287,
+          "width": 1438,
+          "height": 810,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-729949-52.jpg",
+          "bucketPath": "/provider/7/2/7-1775251425.jpg",
           "mediaType": null,
-          "provider": "6"
+          "provider": "7"
         },
         {
-          "id": "6-1-729949-52",
-          "filename": "6-1-729949-52.jpg",
+          "id": "7-1775251434",
+          "filename": "7-1775251434.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -314,92 +315,166 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 300,
-          "height": 287,
+          "width": 787,
+          "height": 1151,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-729949-52.jpg",
+          "bucketPath": "/provider/7/2/7-1775251434.jpg",
           "mediaType": null,
-          "provider": "6"
+          "provider": "7"
         }
       ],
-      "video": null,
+      "video": {
+        "videoId": 10258417,
+        "slug": "pragmata",
+        "title": "PRAGMATA - Shelter Overview",
+        "videoTitle": "PRAGMATA - Shelter Overview",
+        "duration": 169,
+        "providerId": null,
+        "type": null,
+        "contentType": null,
+        "contentTypeId": 0,
+        "url": null,
+        "description": null,
+        "originalAirDate": "2025-09-24T07:55:00.000+00:00",
+        "displayDatePublished": {
+          "date": "2025-09-24T07:55:00.000+00:00",
+          "timezone": null
+        },
+        "seasonNumber": null,
+        "episodeNumber": null,
+        "images": [],
+        "jwPlayerId": "krYT7Dyx",
+        "manifestUrl": "https://cdn.jwplayer.com/manifests/krYT7Dyx.m3u8",
+        "embedUrl": "https://cdn.jwplayer.com/players/krYT7Dyx.html",
+        "posterImages": [
+          {
+            "width": 720,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/yg65z1xl-720.jpg"
+          },
+          {
+            "width": 1280,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/yg65z1xl-1280.jpg"
+          }
+        ]
+      },
       "genres": [
         {
-          "id": 2300503444,
-          "name": "Party"
+          "id": 2300513798,
+          "name": "Action Adventure"
         }
       ],
-      "rating": "E10+",
+      "rating": "T",
       "countries": [
         "North America",
-        "Europe"
+        "Japan",
+        "Europe",
+        "… +2"
       ],
       "platforms": [
         {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
+          "id": 1500000128,
+          "name": "PlayStation 5",
           "criticScoreSummary": {
-            "url": "/game/rawr-off/critic-reviews/?platform=nintendo-switch",
+            "url": "/game/pragmata/critic-reviews/?platform=playstation-5",
             "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
+            "score": 85,
+            "normalizedScore": 85.1653,
+            "reviewCount": 110,
+            "positiveCount": 101,
+            "neutralCount": 5,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
           },
-          "relatedGameId": 1400580135,
+          "relatedGameId": 1400597669,
           "isLeadPlatform": true,
-          "releaseDate": "2019-10-18",
-          "slug": "nintendo-switch"
-        }
+          "releaseDate": "2026-04-17",
+          "slug": "playstation-5"
+        },
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/pragmata/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": 88,
+            "normalizedScore": 87.5,
+            "reviewCount": 45,
+            "positiveCount": 45,
+            "neutralCount": 0,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400597743,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-04-16",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000129,
+          "name": "Xbox Series X",
+          "criticScoreSummary": {
+            "url": "/game/pragmata/critic-reviews/?platform=xbox-series-x",
+            "max": 100,
+            "score": 87,
+            "normalizedScore": 87.0667,
+            "reviewCount": 16,
+            "positiveCount": 14,
+            "neutralCount": 1,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400597827,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-04-17",
+          "slug": "xbox-series-x"
+        },
+        "… +1"
       ],
       "gameTaxonomy": {
         "franchises": [],
         "family": {
-          "id": 1200503444,
-          "name": "Rawr-Off"
+          "id": 1200513798,
+          "name": "PRAGMATA"
         },
         "title": {
-          "id": 1300507871,
-          "name": "Rawr-Off"
+          "id": 1300518509,
+          "name": "PRAGMATA"
         },
         "game": {
-          "id": 1400580135,
-          "name": "Rawr-Off"
+          "id": 1400597669,
+          "name": "PRAGMATA"
         },
         "platform": {
-          "id": 1500000124,
-          "name": "Nintendo Switch"
+          "id": 1500000128,
+          "name": "PlayStation 5"
         }
       }
     },
     "mcUser": {
-      "id": "1400580135",
+      "id": "1400597669",
       "max": 10,
-      "score": 0,
-      "reviewCount": 1,
-      "positiveCount": 0,
-      "neutralCount": 1,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/rawr-off/user-reviews/?platform=nintendo-switch"
+      "score": 8.7,
+      "reviewCount": 3163,
+      "positiveCount": 2759,
+      "neutralCount": 272,
+      "negativeCount": 132,
+      "sentiment": "Generally favorable",
+      "url": "/game/pragmata/user-reviews/?platform=playstation-5"
     },
     "mcUserPlatform": {
-      "id": "1400770540",
+      "id": "1400879632",
       "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/hidden-cats-in-paris/user-reviews/?platform=nintendo-switch"
+      "score": 9,
+      "reviewCount": 120,
+      "positiveCount": 110,
+      "neutralCount": 5,
+      "negativeCount": 5,
+      "sentiment": "Universal acclaim",
+      "url": "/game/pragmata/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [
-    "23:03:33 eShop: 1252 itens com o mesmo preço (R$ 0). Usando ordenações alternativas."
+    "23:22:38 eShop: 1252 itens com o mesmo preço (R$ 0). Usando ordenações alternativas."
   ]
 }
