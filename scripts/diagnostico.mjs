@@ -1,107 +1,78 @@
 #!/usr/bin/env node
-// Diagnóstico: confere na eShop Brasil (busca do Algolia) os jogos do Metacritic que o app mostra como
-// "fora da eShop Brasil" e mede o que a varredura do catálogo deixa de coletar. Gera diagnostico.json.
+// Diagnóstico da varredura da eShop Brasil: compara a varredura atual (por faixas de preço) com uma
+// varredura por ranking de popularidade e mostra o que fica de fora e por quê.
 import fs from 'node:fs';
-import { pool, log } from './lib/util.mjs';
+import { log } from './lib/util.mjs';
 import * as eshop from './lib/eshop.mjs';
 
-const cat = JSON.parse(fs.readFileSync('site/data/catalog.json', 'utf8'));
-const inCatalog = new Set(cat.games.map((g) => g.n));
-const linked = new Set(cat.games.filter((g) => g.s).map((g) => g.s));
-const unmatched = Object.entries(cat.mc)
-  .filter(([slug]) => !linked.has(slug))
-  .map(([slug, m]) => ({ slug, t: m.t, on: m.on, r: m.r, gmc: m.gmc || 0 }));
-log(`Metacritic sem produto: ${unmatched.length}`);
-
-const FIELDS = ['objectID', 'nsuid', 'title', 'url', 'platform', 'platformCode', 'corePlatforms', 'price', 'eshopDetails', 'topLevelFilters', 'topLevelCategory', 'topLevelCategoryCode', 'productType', 'dlcType', 'hasDlc', 'availability', 'visibleInSearch', 'releaseDate', 'editions', 'sku', 'titleKey', 'urlKey'];
-const slim = (h) => {
-  const o = {};
-  for (const f of FIELDS) if (h[f] !== undefined) o[f] = h[f];
-  o.kind = eshop.classify(h);
-  o.plat = eshop.platformFlags(h);
-  o.inCatalog = !!(h.nsuid && inCatalog.has(String(h.nsuid)));
-  return o;
+const A = (params) => eshop.algolia(eshop.INDEX, { attributesToHighlight: [], attributesToSnippet: [], ...params });
+const count = async (params) => {
+  try {
+    return (await A({ hitsPerPage: 0, ...params })).nbHits;
+  } catch (e) {
+    return 'erro: ' + e.message.slice(0, 100);
+  }
 };
 
-// 1) Varredura completa, como na coleta
-const crawled = await eshop.crawlCatalog();
-const crawledIds = new Set(crawled.map((h) => h.objectID));
-log(`Varredura: ${crawled.length} itens`);
-
-// 2) Contagens que explicam a diferença
-const q = (params) => eshop.algolia(eshop.INDEX, { hitsPerPage: 0, ...params });
-const counts = {};
-for (const [name, params] of Object.entries({
-  total: {},
-  comRegPrice: { numericFilters: ['price.regPrice>=0'] },
-  comFinalPrice: { numericFilters: ['price.finalPrice>=0'] },
-  comEshopRegular: { numericFilters: ['eshopDetails.regularPrice>=0'] },
-  notRegPriceRange: { filters: 'NOT price.regPrice:0 TO 10000000' },
-})) {
-  try {
-    counts[name] = (await q(params)).nbHits;
-  } catch (e) {
-    counts[name] = 'erro: ' + e.message.slice(0, 120);
-  }
-}
-let notHits = [];
-try {
-  notHits = (await eshop.algolia(eshop.INDEX, { hitsPerPage: 1000, filters: 'NOT price.regPrice:0 TO 10000000' })).hits || [];
-} catch {}
-counts.notRegPriceRangeRetornados = notHits.length;
-let facets = null;
-try {
-  facets = (await eshop.algolia(eshop.INDEX, { hitsPerPage: 0, facets: ['*'], maxValuesPerFacet: 60 })).facets;
-} catch (e) {
-  facets = 'erro: ' + e.message;
-}
+const counts = {
+  total: await count({}),
+  totalSemDistinct: await count({ distinct: false }),
+  comPopularityRank: await count({ numericFilters: ['popularityRank>=0'] }),
+  comPopularityRankSemDistinct: await count({ numericFilters: ['popularityRank>=0'], distinct: false }),
+  comTrendingRank: await count({ numericFilters: ['trendingRank>=0'] }),
+  comRegPrice: await count({ numericFilters: ['price.regPrice>=0'] }),
+  naoCompraveis: await count({ filters: 'eshopDetails.isPurchasable:false' }),
+  naoCompraveisNum: await count({ numericFilters: ['eshopDetails.isPurchasable=0'] }),
+};
+for (const t of ['Individual', 'ROM Bundle', 'Pacote']) counts[`dlcType:${t}`] = await count({ filters: `dlcType:"${t}"` });
+for (const t of ['Já disponivel', 'Novos lançamentos', 'Em breve', 'Reserve']) counts[`availability:${t}`] = await count({ filters: `availability:"${t}"` });
 log('Contagens:', JSON.stringify(counts));
 
-// 3) Busca por título de cada jogo "fora da eShop"
-const clean = (t) => String(t).replace(/\s*\((19|20)\d\d\)\s*$/, '').replace(/[™®©]/g, '').trim();
-const found = new Map(); // objectID → hit (para os que a varredura não pegou)
-const results = await pool(
-  unmatched,
-  4,
-  async (m) => {
-    const r = await eshop.algolia(eshop.INDEX, { query: clean(m.t), hitsPerPage: 6, attributesToHighlight: [], attributesToSnippet: [] });
-    const hits = (r.hits || []).map((h) => {
-      if (!crawledIds.has(h.objectID)) found.set(h.objectID, h);
-      return { ...slim(h), crawled: crawledIds.has(h.objectID) };
-    });
-    return { ...m, hits };
-  },
-  { delay: 60 }
-);
-const missingFromCrawl = [...found.values()].map(slim);
-log(`Itens achados pela busca que a varredura não coletou: ${missingFromCrawl.length}`);
-const missingNoPrice = missingFromCrawl.filter((h) => !h.price || typeof h.price.regPrice !== 'number').length;
-log(`  desses, sem price.regPrice numérico: ${missingNoPrice}`);
+// Varredura atual (faixas de preço)
+const crawled = await eshop.crawlCatalog();
+const crawledIds = new Set(crawled.map((h) => h.objectID));
 
-// Relatório compacto no log (o artefato nem sempre pode ser baixado)
-const price = (h) => {
-  const p = h.price || {};
-  const e = h.eshopDetails || {};
-  return `reg=${p.regPrice ?? '∅'} fin=${p.finalPrice ?? '∅'} esh=${e.regularPrice ?? '∅'} compra=${e.isPurchasable ?? '∅'} pre=${e.isPreorderable ?? '∅'} tipo=${e.productType ?? '∅'}`;
-};
-console.log('=== ITENS FORA DA VARREDURA ===');
-for (const h of missingFromCrawl)
-  console.log(`MISS | ${h.title} | ${h.platformCode} | ${price(h)} | cat=${h.topLevelCategory} | tl=${(h.topLevelFilters || []).join('/')} | disp=${(h.availability || []).join('/')} | lanc=${String(h.releaseDate || '').slice(0, 10)} | kind=${h.kind} | vis=${h.visibleInSearch}`);
-console.log('=== JOGOS DO METACRITIC SEM PRODUTO ===');
-for (const r of results) {
-  if (!r || r.error) continue;
-  const hs = r.hits
-    .slice(0, 3)
-    .map((h) => `${h.title} {${h.kind},p${h.plat},${h.crawled ? 'varrido' : 'NÃO-VARRIDO'},${h.inCatalog ? 'catálogo' : 'fora'},reg=${h.price?.regPrice ?? '∅'}}`)
-    .join(' ; ');
-  console.log(`MC | ${r.t} [on=${r.on}, ${r.gmc} críticas] → ${hs || '(nenhum resultado)'}`);
+// Varredura por popularityRank (cada item tem um ranking único)
+const byRank = new Map();
+let maxRank = 0;
+try {
+  maxRank = (await A({ hitsPerPage: 1, numericFilters: ['popularityRank>=0'], distinct: false, attributesToRetrieve: ['popularityRank'] })).hits?.[0]?.popularityRank || 0;
+} catch {}
+const top = (await A({ hitsPerPage: 1, query: '', distinct: false, numericFilters: ['popularityRank>=0'], attributesToRetrieve: ['popularityRank'] })).hits || [];
+log('maxRank (1ª consulta):', maxRank, JSON.stringify(top));
+// descobre o maior ranking por busca binária de contagem
+let hi = 1;
+while (typeof (await count({ numericFilters: [`popularityRank>=${hi}`], distinct: false })) === 'number' && (await count({ numericFilters: [`popularityRank>=${hi}`], distinct: false })) > 0) hi *= 2;
+const STEP = 900;
+let rankQueries = 0;
+for (let lo = 0; lo < hi; lo += STEP) {
+  const nf = [`popularityRank>=${lo}`, `popularityRank<${lo + STEP}`];
+  const r = await A({ hitsPerPage: 1000, numericFilters: nf, distinct: false });
+  rankQueries++;
+  for (const h of r.hits || []) byRank.set(h.objectID, h);
+  if (r.nbHits > (r.hits || []).length) log(`faixa ${lo}: ${r.nbHits} itens, ${r.hits.length} retornados`);
 }
-console.log('=== FACETAS ===');
-if (facets && typeof facets === 'object')
-  for (const [k, v] of Object.entries(facets)) console.log(`FACET | ${k} | ${Object.entries(v).slice(0, 25).map(([a, b]) => `${a}:${b}`).join(', ')}`);
+log(`Varredura por ranking: ${byRank.size} itens (${rankQueries} consultas, até ${hi})`);
 
-fs.writeFileSync(
-  'diagnostico.json',
-  JSON.stringify({ at: new Date().toISOString(), counts, facets, crawled: crawled.length, unmatched: results, missingFromCrawl, notHitsSample: notHits.slice(0, 50).map(slim) })
-);
-log('diagnostico.json gravado');
+const missing = [...byRank.values()].filter((h) => !crawledIds.has(h.objectID));
+log(`Fora da varredura por preço: ${missing.length}`);
+const group = (arr, f) => arr.reduce((a, h) => ((a[f(h)] = (a[f(h)] || 0) + 1), a), {});
+log('  por disponibilidade:', JSON.stringify(group(missing, (h) => (h.availability || []).join('/') || '∅')));
+log('  por dlcType:', JSON.stringify(group(missing, (h) => h.dlcType || '∅')));
+log('  por compra:', JSON.stringify(group(missing, (h) => String(h.eshopDetails?.isPurchasable))));
+log('  por plataforma:', JSON.stringify(group(missing, (h) => h.platformCode || '∅')));
+log('  por tipo eshop:', JSON.stringify(group(missing, (h) => h.eshopDetails?.productType || '∅')));
+const line = (h) =>
+  `${h.title} | ${h.platformCode} | reg=${h.price?.regPrice ?? '∅'} esh=${h.eshopDetails?.regularPrice ?? '∅'} compra=${h.eshopDetails?.isPurchasable} tipo=${h.eshopDetails?.productType} | dlc=${h.dlcType ?? '∅'} | tl=${(h.topLevelFilters || []).join('/')} | disp=${(h.availability || []).join('/')} | lanc=${String(h.releaseDate || '').slice(0, 10)} | url=${h.urlKey} | kind=${eshop.classify(h)}`;
+console.log('=== AMOSTRA FORA DA VARREDURA ===');
+for (const h of missing.slice(0, 120)) console.log('MISS2 | ' + line(h));
+console.log('=== BIG WALK ===');
+for (const h of byRank.values()) if (/big[- ]?walk/i.test(`${h.title} ${h.urlKey}`)) console.log('BIGWALK | ' + line(h) + ' | crawled=' + crawledIds.has(h.objectID));
+console.log('=== AMOSTRAS POR dlcType ===');
+for (const t of ['ROM Bundle', 'Pacote']) {
+  const xs = [...byRank.values()].filter((h) => h.dlcType === t);
+  for (const h of xs.slice(0, 25)) console.log(`DLCTYPE ${t} | ` + line(h));
+}
+const all = [...byRank.values()];
+fs.writeFileSync('diagnostico.json', JSON.stringify({ counts, missing: missing.length }));
+log('ok');
