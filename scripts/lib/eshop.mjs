@@ -19,7 +19,7 @@ export const LABEL = {
 let keyIdx = 0;
 let requests = 0;
 
-async function algolia(index, params) {
+export async function algolia(index, params) {
   let lastErr;
   for (let k = keyIdx; k < KEYS.length; k++) {
     try {

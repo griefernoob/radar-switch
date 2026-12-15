@@ -1,0 +1,24 @@
+name: Diagnóstico da eShop
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Conferir jogos "fora da eShop" e a varredura do catálogo
+        run: node scripts/diagnostico.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: diagnostico
+          path: diagnostico.json
+          retention-days: 3
