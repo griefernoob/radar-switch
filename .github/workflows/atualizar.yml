@@ -37,6 +37,8 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main # sempre parte dos dados mais recentes, mesmo numa execução que ficou na fila
 
       - uses: actions/setup-node@v5
         with:
@@ -58,11 +60,19 @@ jobs:
           git add site/data state
           if git diff --cached --quiet; then
             echo "Sem mudanças nos dados."
-          else
-            git commit -q -m "Dados atualizados $(date -u +'%Y-%m-%d %H:%M') UTC"
-            git pull -q --rebase --autostash || true
-            git push -q
+            exit 0
           fi
+          git commit -q -m "Dados atualizados $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for tentativa in 1 2 3; do
+            if git push -q; then exit 0; fi
+            # Alguém enviou algo nesse meio tempo: os dados desta coleta (mais novos) prevalecem.
+            if ! git pull -q --rebase -X theirs; then
+              git rebase --abort || true
+              echo "Não foi possível salvar os dados agora; a próxima coleta refaz o trabalho."
+              exit 0
+            fi
+          done
+          echo "Não foi possível salvar os dados agora; a próxima coleta refaz o trabalho."
 
       - uses: actions/configure-pages@v5
 
