@@ -89,7 +89,7 @@ try {
 state.usAlt ||= {};
 state.usOnly ||= {};
 let usCandidates = null; // itens dos EUA fora do índice brasileiro (só nas execuções com varredura dos EUA)
-const usDue = sources.eshop === 'ok' && (FULL || !state.usAt || now - Date.parse(state.usAt) > 20 * HOUR);
+const usDue = sources.eshop === 'ok' && (FULL || !state.usAt || !state.foraBR || now - Date.parse(state.usAt) > 20 * HOUR);
 if (usDue) {
   try {
     const usHits = await eshop.crawlCatalog({ index: eshop.US_INDEX, label: 'eShop EUA' });
@@ -394,13 +394,15 @@ if (guessed) {
   }
   let addedUs = 0;
   let addedDlc = 0;
+  let api2 = new Map();
+  const api2Status = new Map();
   if (check.length || dlcCands.length) {
-    let api2 = new Map();
     try {
       api2 = await eshop.fetchPrices([...check, ...dlcCands].map((x) => x.nsuid));
     } catch (e) {
       warn(`conferência de preços falhou: ${e.message}`);
     }
+    for (const [id, a] of api2) api2Status.set(id, a.status || '');
     for (const u of check) {
       const a = api2.get(u.nsuid);
       if (!a || a.reg === null) continue; // não é vendido no Brasil
@@ -424,6 +426,17 @@ if (guessed) {
     }
   }
   linked = linkedSlugs();
+  // Jogos que existem na loja dos EUA, mas que a tabela oficial do Brasil diz não vender aqui (refeito 1×/dia).
+  if (usCandidates) {
+    const fora = {};
+    for (const u of check) {
+      if (linked.has(u.slug) || fora[u.slug] || !api2Status.has(u.nsuid)) continue; // sem resposta: não afirma nada
+      fora[u.slug] = { eua: u.title, status: api2Status.get(u.nsuid) || '?' };
+    }
+    state.foraBR = fora;
+    const byStatus = Object.values(fora).reduce((a, f) => ((a[f.status] = (a[f.status] || 0) + 1), a), {});
+    log(`Na loja dos EUA, mas não vendidos no Brasil: ${Object.keys(fora).length} ${JSON.stringify(byStatus)}`);
+  }
   const after = [...scoredSlugs].filter((s) => !linked.has(s)).length;
   log(
     `Jogos com nota sem produto na eShop BR: ${before} → ${after}` +
@@ -475,6 +488,11 @@ for (const [slug, c] of Object.entries(cache)) {
   const o = mcOut(c);
   if (!o.on) continue; // não está em Switch/Switch 2
   if (['gm', 'gu', 's1m', 's2m', 's1u', 's2u'].some((k) => o[k] !== undefined)) mcData[slug] = o;
+}
+// "ne": existe na eShop dos EUA, mas não é vendido no Brasil (o app explica isso nos detalhes).
+{
+  const linkedOut = new Set(items.filter((x) => x.slug && x.kind !== 'u').map((x) => x.slug));
+  for (const slug of Object.keys(state.foraBR || {})) if (mcData[slug] && !linkedOut.has(slug)) mcData[slug].ne = 1;
 }
 const games = items
   .map((it) =>

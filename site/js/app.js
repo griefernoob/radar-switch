@@ -834,7 +834,11 @@ ${g.r ? `<dt>Lançamento</dt><dd>${fmtDate(g.r)}</dd>` : ''}</dl>
       }</p></div>`;
     }
   } else if (m) {
-    price = `<div class="section"><h3>Preço na eShop Brasil</h3><p class="note">Não está à venda na eShop Brasil. A conferência usa o catálogo da loja brasileira e, pelo código de cada jogo, a loja dos EUA com a tabela oficial de preços do Brasil. Pode estar só em mídia física ou ter saído de venda.</p></div>`;
+    price = `<div class="section"><h3>Preço na eShop Brasil</h3><p class="note">${
+      m.ne
+        ? 'Este jogo existe na eShop dos EUA, mas não é vendido na eShop Brasil (conferido pelo código do jogo na tabela oficial de preços do Brasil).'
+        : 'Não encontrado à venda na eShop Brasil nem na loja dos EUA. Pode estar só em mídia física ou ter saído de venda.'
+    }</p></div>`;
   }
 
   let scores = '';
