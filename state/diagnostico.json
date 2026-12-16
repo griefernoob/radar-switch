@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-16T15:03:16.775Z",
-  "segundos": 18,
+  "at": "2026-12-16T16:57:10.623Z",
+  "segundos": 31,
   "contagens": {
-    "eshop": 20717,
-    "deals": 3096,
-    "scored": 2420,
-    "matched": 2294,
-    "detailed": 2602,
-    "detailedV2": 2602
+    "eshop": 20718,
+    "deals": 3103,
+    "scored": 2436,
+    "matched": 2313,
+    "detailed": 2645,
+    "detailedV2": 2645
   },
   "fontes": {
     "eshop": "ok",
     "precos": "ok",
-    "metacritic": "indisponível (mantidos os dados anteriores)"
+    "metacritic": "ok"
   },
   "algoliaRequests": 170,
-  "metacriticRequests": 6,
+  "metacriticRequests": 122,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000078058,
+      "title_id": 70010000075493,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 15,00",
+        "amount": "R$ 19,99",
         "currency": "BRL",
-        "raw_value": "15"
+        "raw_value": "19.99"
       },
       "discount_price": {
-        "amount": "R$ 12,00",
+        "amount": "R$ 13,39",
         "currency": "BRL",
-        "raw_value": "12",
-        "start_datetime": "2026-12-15T17:00:00Z",
-        "end_datetime": "2026-12-30T07:59:59Z"
+        "raw_value": "13.39",
+        "start_datetime": "2026-12-09T17:00:00Z",
+        "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000078058,
+      "title_id": 70010000075493,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 15,00",
+        "amount": "R$ 19,99",
         "currency": "BRL",
-        "raw_value": "15"
+        "raw_value": "19.99"
       },
       "discount_price": {
-        "amount": "R$ 12,00",
+        "amount": "R$ 13,39",
         "currency": "BRL",
-        "raw_value": "12",
-        "start_datetime": "2026-12-15T17:00:00Z",
-        "end_datetime": "2026-12-30T07:59:59Z"
+        "raw_value": "13.39",
+        "start_datetime": "2026-12-09T17:00:00Z",
+        "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,12 +232,219 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300628379,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Echo Weaver",
+      "slug": "echo-weaver",
+      "mustPlay": false,
+      "premiereYear": 2026,
+      "description": "Echo Weaver is a time loop metroidBRAINia where time is your best resource and secrets are your only upgrades. \r\n\r\nYou're the last of the Weavers, a remnant of a ruined society trapped in a glitching time loop. The Congregation set out to e…",
+      "platform": "PC",
+      "criticScoreSummary": {
+        "url": "/game/echo-weaver/critic-reviews/",
+        "max": 100,
+        "score": 81,
+        "normalizedScore": 81.2857,
+        "reviewCount": 6,
+        "positiveCount": 5,
+        "neutralCount": 0,
+        "negativeCount": 0,
+        "sentiment": "Generally favorable"
+      },
+      "releaseDate": "2026-10-08",
+      "releaseDateText": "2026-10-08",
+      "production": {
+        "companies": [
+          {
+            "id": 4000139299,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Moonlight Kids",
+            "url": "/company/moonlight-kids/"
+          },
+          {
+            "id": 4000123366,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Akupara Games",
+            "url": "/company/akupara-games/"
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "7-1791504254",
+          "filename": "7-1791504254.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 1495,
+          "height": 840,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/7/2/7-1791504254.jpg",
+          "mediaType": null,
+          "provider": "7"
+        },
+        {
+          "id": "7-1791504266",
+          "filename": "7-1791504266.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 343,
+          "height": 521,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/7/2/7-1791504266.jpg",
+          "mediaType": null,
+          "provider": "7"
+        }
+      ],
+      "video": null,
+      "genres": [
+        {
+          "id": 2300620897,
+          "name": "Metroidvania"
+        }
+      ],
+      "rating": null,
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe",
+        "… +2"
+      ],
+      "platforms": [
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/echo-weaver/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": 81,
+            "normalizedScore": 81.2857,
+            "reviewCount": 6,
+            "positiveCount": 5,
+            "neutralCount": 0,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400757758,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-10-08",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000129,
+          "name": "Xbox Series X",
+          "criticScoreSummary": {
+            "url": "/game/echo-weaver/critic-reviews/?platform=xbox-series-x",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400841654,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-10-08",
+          "slug": "xbox-series-x"
+        },
+        {
+          "id": 1500000154,
+          "name": "Nintendo Switch 2",
+          "criticScoreSummary": {
+            "url": "/game/echo-weaver/critic-reviews/?platform=nintendo-switch-2",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": 2,
+            "positiveCount": 1,
+            "neutralCount": 1,
+            "negativeCount": 0,
+            "sentiment": null
+          },
+          "relatedGameId": 1400841868,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-10-08",
+          "slug": "nintendo-switch-2"
+        },
+        "… +2"
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200620897,
+          "name": "Echo Weaver"
+        },
+        "title": {
+          "id": 1300628379,
+          "name": "Echo Weaver"
+        },
+        "game": {
+          "id": 1400757758,
+          "name": "Echo Weaver"
+        },
+        "platform": {
+          "id": 1500000019,
+          "name": "PC"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400927390",
+      "max": 10,
+      "score": 9.6,
+      "reviewCount": 5,
+      "positiveCount": 5,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": "Universal acclaim",
+      "url": "/game/montabi/user-reviews/?platform=nintendo-switch-2"
+    },
+    "mcUserPlatform": {
+      "id": "1400927391",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/montabi/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 744,
-    "depois": 737,
+    "antes": 743,
+    "depois": 736,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
