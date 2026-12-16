@@ -85,9 +85,13 @@ function variants(title) {
   const bases = [title];
   const cut = String(title || '').split(/\s\+\s/)[0];
   if (cut !== title && NS2.test(norm(cut))) bases.push(cut);
-  // "(Episode 1)", "(2018)" e afins no fim do nome
-  const noParen = String(title || '').replace(/\s*\([^)]*\)\s*$/, '');
-  if (noParen !== title && noParen.trim()) bases.push(noParen);
+  // "(Episode 1)", "(2018)", "(Edição Digital Deluxe)" no fim do nome. Outros parênteses mudam o produto
+  // ("Namco Museum (PAC-MAN VS. Free Multiplayer-only Ver.)") e ficam.
+  const paren = /\s*\(([^)]*)\)\s*$/.exec(String(title || ''));
+  if (paren && /^(episode|epis[oó]dio)\s*\d+$|^(19|20)\d\d$|edi(tion|[cç][aã]o)|^(jogo|game)\s*\+/i.test(paren[1].trim())) {
+    const noParen = String(title).slice(0, paren.index);
+    if (noParen.trim()) bases.push(noParen);
+  }
   for (const base of bases) {
     const n = norm(base);
     push(n);
@@ -182,9 +186,9 @@ export function buildMatcher(entries) {
     // "Trails of Cold Steel IV - The End of Saga": a loja costuma usar só o nome antes do " - " (com 4+ palavras).
     const dash = String(e.t).split(/\s[-–—]\s/);
     const head = dash.length > 1 ? norm(dash[0]) : '';
-    const keys = [n, norm(e.slug.replace(/-/g, ' ')), n.replace(EDITION_SUFFIX, ''), noYear];
+    const keys = [n, norm(e.slug.replace(/-/g, ' ')), n.replace(EDITION_SUFFIX, '')];
     if (base !== n && NS2.test(base)) keys.push(base);
-    const weak = [n.replace(PREFIX, ''), n.replace(HD_SUFFIX, ''), ...editionCuts(e.t)];
+    const weak = [noYear, n.replace(PREFIX, ''), n.replace(HD_SUFFIX, ''), ...editionCuts(e.t)];
     if (head && head.split(' ').length >= 4) weak.push(head);
     for (const k of keys) {
       if (!k) continue;
