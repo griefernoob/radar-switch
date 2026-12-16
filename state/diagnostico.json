@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-16T13:15:58.458Z",
-  "segundos": 17,
+  "at": "2026-12-16T15:03:16.775Z",
+  "segundos": 18,
   "contagens": {
-    "eshop": 20718,
-    "deals": 3101,
+    "eshop": 20717,
+    "deals": 3096,
     "scored": 2420,
     "matched": 2294,
     "detailed": 2602,
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000075493,
+      "title_id": 70010000078058,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 19,99",
+        "amount": "R$ 15,00",
         "currency": "BRL",
-        "raw_value": "19.99"
+        "raw_value": "15"
       },
       "discount_price": {
-        "amount": "R$ 13,39",
+        "amount": "R$ 12,00",
         "currency": "BRL",
-        "raw_value": "13.39",
-        "start_datetime": "2026-12-09T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "raw_value": "12",
+        "start_datetime": "2026-12-15T17:00:00Z",
+        "end_datetime": "2026-12-30T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000075493,
+      "title_id": 70010000078058,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 19,99",
+        "amount": "R$ 15,00",
         "currency": "BRL",
-        "raw_value": "19.99"
+        "raw_value": "15"
       },
       "discount_price": {
-        "amount": "R$ 13,39",
+        "amount": "R$ 12,00",
         "currency": "BRL",
-        "raw_value": "13.39",
-        "start_datetime": "2026-12-09T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "raw_value": "12",
+        "start_datetime": "2026-12-15T17:00:00Z",
+        "end_datetime": "2026-12-30T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
