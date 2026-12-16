@@ -149,9 +149,10 @@ function buildIndex() {
     g.pr = RS.priceInfo(prices[g.n], now);
     g._n = RS.norm(g.t);
     byN.set(g.n, g);
-    if (g.s) {
-      if (!bySlug.has(g.s)) bySlug.set(g.s, []);
-      bySlug.get(g.s).push(g);
+    // "a": outras páginas do Metacritic do mesmo jogo (ex.: jogo-base vendido só como Complete Edition)
+    for (const sl of g.s ? [g.s, ...(g.a || [])] : g.a || []) {
+      if (!bySlug.has(sl)) bySlug.set(sl, []);
+      bySlug.get(sl).push(g);
     }
   }
   const mcList = [];

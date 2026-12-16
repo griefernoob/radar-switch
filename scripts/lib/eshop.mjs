@@ -51,12 +51,10 @@ export async function algolia(index, params) {
 const priceFilter = (lo, hi) => [`price.regPrice>=${lo}`, `price.regPrice<${hi}`];
 const and = (a, b) => (a && b ? `(${a}) AND (${b})` : a || b || '');
 
-// Divisões por faceta para quando um mesmo preço (ex.: grátis) tem mais de 1000 itens.
-const FACET_SPLITS = [
-  ['platform:"Nintendo Switch"', 'platform:"Nintendo Switch 2"', 'NOT platform:"Nintendo Switch" AND NOT platform:"Nintendo Switch 2"'],
-  ['dlcType:"Individual"', 'NOT dlcType:"Individual"'],
-  ['hasDlc:true', 'NOT hasDlc:true'],
-];
+// Facetas usadas para dividir grupos com mais de 1000 itens (ex.: centenas de jogos a US$ 9,99).
+// A cada nível escolhe a que melhor divide o grupo; itens sem nenhum dos valores entram no "resto".
+const SPLIT_FACETS = ['platform', 'dlcType', 'hasDlc', 'contentRatingCode', 'gameGenreLabels', 'playerCount', 'availability', 'editions', 'priceRange'];
+const qv = (v) => `"${String(v).replace(/\\/g, '\\\\').replace(/"/g, '\\"')}"`;
 
 /**
  * Percorre um índice inteiro contornando o limite de 1000 resultados por consulta:
@@ -76,12 +74,28 @@ export async function crawlCatalog({ index = INDEX, filters = '', label = 'eShop
     (await algolia(idx, { ...base, hitsPerPage: CAP, filters: f, numericFilters })).hits || [];
 
   // Partição recursiva por facetas; no fim, se ainda não couber, junta ordenações diferentes.
-  async function byFacets(numericFilters, f, depth = 0, known = null) {
+  async function byFacets(numericFilters, f, depth = 0, known = null, used = []) {
     const n = known ?? (await count(numericFilters, f));
     if (!n) return;
     if (n <= CAP) return add(await fetchAll(numericFilters, f));
-    if (depth >= FACET_SPLITS.length) {
-      warn(`${label}: ${n} itens não cabem numa consulta (${f}); usando ordenações alternativas.`);
+    let best = null;
+    if (depth < 6) {
+      try {
+        const r = await algolia(index, { ...base, hitsPerPage: 0, filters: f, numericFilters, facets: SPLIT_FACETS.filter((x) => !used.includes(x)), maxValuesPerFacet: 60 });
+        for (const [name, vals] of Object.entries(r.facets || {})) {
+          const entries = Object.entries(vals);
+          if (entries.length < 2 || entries.length > 40) continue;
+          const maxc = Math.max(...entries.map((e) => e[1]));
+          if (maxc >= n) continue; // não divide
+          const score = maxc + entries.length * 10;
+          if (!best || score < best.score) best = { name, entries, score };
+        }
+      } catch (e) {
+        warn(`${label}: facetas indisponíveis (${e.message})`);
+      }
+    }
+    if (!best) {
+      warn(`${label}: ${n} itens não cabem numa consulta (${f || 'sem filtro'}); usando ordenações alternativas.`);
       for (const idx of [index, `${index}_title_asc`, `${index}_title_des`, `${index}_release_des`]) {
         try {
           add(await fetchAll(numericFilters, f, idx));
@@ -91,7 +105,9 @@ export async function crawlCatalog({ index = INDEX, filters = '', label = 'eShop
       }
       return;
     }
-    for (const part of FACET_SPLITS[depth]) await byFacets(numericFilters, and(f, part), depth + 1);
+    const parts = best.entries.map(([v]) => `${best.name}:${qv(v)}`);
+    for (const part of parts) await byFacets(numericFilters, and(f, part), depth + 1, null, [...used, best.name]);
+    await byFacets(numericFilters, and(f, parts.map((x) => `NOT ${x}`).join(' AND ')), depth + 1, null, [...used, best.name]);
   }
 
   const total = await count([]);

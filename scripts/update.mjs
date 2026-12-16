@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { log, warn, readJSON, writeJSON, hash, pool, deadlineIn, diag } from './lib/util.mjs';
 import * as eshop from './lib/eshop.mjs';
 import * as mc from './lib/metacritic.mjs';
-import { buildMatcher, guessSlug, norm, urlTitle } from './lib/match.mjs';
+import { buildMatcher, guessSlug, norm, urlTitle, editionCuts } from './lib/match.mjs';
 import { parsePushConfig } from './lib/webpush.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -489,9 +489,32 @@ for (const [slug, c] of Object.entries(cache)) {
   if (!o.on) continue; // não está em Switch/Switch 2
   if (['gm', 'gu', 's1m', 's2m', 's1u', 's2u'].some((k) => o[k] !== undefined)) mcData[slug] = o;
 }
-// "ne": existe na eShop dos EUA, mas não é vendido no Brasil (o app explica isso nos detalhes).
+// Páginas duplicadas no Metacritic: "The Witcher 3: Wild Hunt" e "The Witcher 3: Wild Hunt – Complete Edition".
+// A loja vende só a edição; a página do jogo-base passa a apontar para o mesmo produto (campo "a" do item).
 {
   const linkedOut = new Set(items.filter((x) => x.slug && x.kind !== 'u').map((x) => x.slug));
+  const baseKey = (t) => {
+    const n = norm(t);
+    return [n, ...editionCuts(t), n.replace(/\s(complete|definitive|ultimate|deluxe|special|game of the year|goty|enhanced|hd|remastered)( edition)?$/, '')];
+  };
+  const byBase = new Map();
+  for (const it of items) {
+    if (!it.slug || it.kind === 'u' || !mcData[it.slug]) continue;
+    for (const k of baseKey(mcData[it.slug].t)) if (k) (byBase.get(k) || byBase.set(k, []).get(k)).push(it);
+  }
+  let aliases = 0;
+  for (const [slug, m] of Object.entries(mcData)) {
+    if (linkedOut.has(slug)) continue;
+    const cands = byBase.get(norm(m.t));
+    if (!cands?.length) continue;
+    for (const it of cands) if (it.slug !== slug && it.plat & (m.on || 3)) (it.alias ||= new Set()).add(slug);
+    aliases++;
+  }
+  if (aliases) log(`Páginas do Metacritic ligadas a produtos de outra edição: ${aliases}`);
+}
+// "ne": existe na eShop dos EUA, mas não é vendido no Brasil (o app explica isso nos detalhes).
+{
+  const linkedOut = new Set(items.filter((x) => x.slug && x.kind !== 'u').flatMap((x) => [x.slug, ...(x.alias || [])]));
   for (const slug of Object.keys(state.foraBR || {})) if (mcData[slug] && !linkedOut.has(slug)) mcData[slug].ne = 1;
 }
 const games = items
@@ -506,6 +529,7 @@ const games = items
       k: it.kind === 'g' ? undefined : it.kind,
       s: it.slug && mcData[it.slug] ? it.slug : undefined,
       x: it.buy === false && !prices[it.nsuid || it.oid] ? 1 : undefined, // na loja, mas fora de venda
+      a: it.alias?.size ? [...it.alias] : undefined, // outras páginas do Metacritic do mesmo jogo
     })
   )
   .sort((a, b) => (a.t < b.t ? -1 : a.t > b.t ? 1 : 0));

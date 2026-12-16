@@ -44,6 +44,7 @@ const PT_EDITIONS = [
 
 const EDITION_SUFFIX =
   /\s(digital deluxe|digital|deluxe|complete|definitive|game of the year|goty|ultimate|standard|special|gold|premium|(\d+(st|nd|rd|th) )?anniversary|collectors|enhanced|launch|day one|legendary|vault|hd remaster(ed)?|remaster(ed)?)( edition)?$/;
+const HD_SUFFIX = /\shd$/;
 // Último recurso: "<jogo>: <nome da edição> Edition". A edição só é cortada quando vem depois de um separador
 // (":" "-" "–" "—") ou quando é uma palavra só ("Weaver's Edition"). Assim "BioShock Infinite: Legacy Edition"
 // vira "BioShock Infinite" (nunca "BioShock") e "Picross S Capcom Classics Edition" não vira "Picross S".
@@ -68,7 +69,7 @@ export function editionCuts(raw) {
 }
 const NS2_SUFFIX = /\s(nintendo switch 2 edition|switch 2 edition)$/;
 // Selos de editora que às vezes antecedem o nome ("EA SPORTS Madden NFL 26", "Disney TRON: Identity").
-const PREFIX = /^(ea sports|disney pixar|disney|sid meiers|tom clancys) /;
+const PREFIX = /^(ea sports|disney pixar|disney|sid meiers|tom clancys|shin megami tensei(?= persona)) /;
 
 const NS2 = /nintendo switch 2 edition|edicao nintendo switch 2/;
 const UPGRADE_WORDS = /\b(pacote de (melhoria|upgrade)( do| da| de)?|upgrade pack)\b/g;
@@ -119,6 +120,7 @@ function looseVariants(vs) {
     const a = v.replace(NS2_SUFFIX, '');
     push(a);
     push(a.replace(EDITION_SUFFIX, ''));
+    push(a.replace(HD_SUFFIX, ''));
     push(a.replace(PREFIX, ''));
     push(a.replace(PREFIX, '').replace(EDITION_SUFFIX, ''));
   }
@@ -155,12 +157,16 @@ function dice(a, b) {
 export function buildMatcher(entries) {
   const byKey = new Map();
   const byCompact = new Map();
+  // Chaves fracas (nome antes do " - ", sem selo de editora, sem "HD", cortes de edição): só valem
+  // se nenhuma chave forte bater, para "Captain Toad: Treasure Tracker" não cair no "... - Special Episode".
+  const weakKey = new Map();
+  const weakCompact = new Map();
   const byTok = new Map();
-  const add = (k, e) => {
+  const add = (k, e, weak = false) => {
     if (!k) return;
     for (const [map, key] of [
-      [byKey, k],
-      [byCompact, compact(k)],
+      [weak ? weakKey : byKey, k],
+      [weak ? weakCompact : byCompact, compact(k)],
     ]) {
       const arr = map.get(key);
       if (!arr) map.set(key, [e]);
@@ -173,12 +179,22 @@ export function buildMatcher(entries) {
     e._tok = tokens(n);
     const base = norm(String(e.t).split(/\s\+\s/)[0]);
     const noYear = norm(String(e.t).replace(/\s*\((19|20)\d\d\)\s*$/, ''));
-    const keys = [n, norm(e.slug.replace(/-/g, ' ')), n.replace(EDITION_SUFFIX, ''), noYear, n.replace(PREFIX, ''), ...editionCuts(e.t)];
+    // "Trails of Cold Steel IV - The End of Saga": a loja costuma usar só o nome antes do " - " (com 4+ palavras).
+    const dash = String(e.t).split(/\s[-–—]\s/);
+    const head = dash.length > 1 ? norm(dash[0]) : '';
+    const keys = [n, norm(e.slug.replace(/-/g, ' ')), n.replace(EDITION_SUFFIX, ''), noYear];
     if (base !== n && NS2.test(base)) keys.push(base);
+    const weak = [n.replace(PREFIX, ''), n.replace(HD_SUFFIX, ''), ...editionCuts(e.t)];
+    if (head && head.split(' ').length >= 4) weak.push(head);
     for (const k of keys) {
       if (!k) continue;
       add(k, e);
       add(romanToArabic(k), e);
+    }
+    for (const k of weak) {
+      if (!k || keys.includes(k)) continue;
+      add(k, e, true);
+      add(romanToArabic(k), e, true);
     }
     for (const t of e._tok.slice(0, 2)) {
       if (!byTok.has(t)) byTok.set(t, []);
@@ -202,14 +218,23 @@ export function buildMatcher(entries) {
     })[0];
   };
 
-  const lookup = (vs, item) => {
-    for (const k of vs) {
-      const c = byKey.get(k);
-      if (c?.length) return choose(c, item).slug;
-    }
-    for (const k of vs) {
-      const c = byCompact.get(compact(k));
-      if (c?.length) return choose(c, item).slug;
+  // groups: listas de variantes em ordem de confiança (nome da loja, depois nomes em inglês).
+  // Todas as chaves fortes são tentadas antes de qualquer chave fraca.
+  const lookup = (groups, item) => {
+    for (const [keyMap, compactMap] of [
+      [byKey, byCompact],
+      [weakKey, weakCompact],
+    ]) {
+      for (const vs of groups) {
+        for (const k of vs) {
+          const c = keyMap.get(k);
+          if (c?.length) return choose(c, item).slug;
+        }
+        for (const k of vs) {
+          const c = compactMap.get(compact(k));
+          if (c?.length) return choose(c, item).slug;
+        }
+      }
     }
     return null;
   };
@@ -249,18 +274,17 @@ export function buildMatcher(entries) {
     // Nomes em inglês: o da loja dos EUA (quando houver) e o do endereço da página.
     const alt = [];
     for (const t of [item.alt, urlTitle(item.url)]) if (t) for (const v of variants(t)) if (!vs.includes(v) && !alt.includes(v)) alt.push(v);
-    if (exact) return lookup(vs, item) || lookup(alt, item);
+    if (exact) return lookup([vs, alt], item);
     // Cortes de edição: pelo nome (com separador) e, no endereço, só uma palavra ("...-weavers-edition").
     const cuts = [];
     for (const c of [...editionCuts(item.title), ...(item.alt ? editionCuts(item.alt) : [])]) cuts.push(c, romanToArabic(c), c.replace(EDITION_SUFFIX, ''));
     const ut = urlTitle(item.url);
     if (/ edition$/.test(ut)) cuts.push(ut.replace(/\s[a-z]+ edition$/, ''));
     return (
-      lookup(vs, item) ||
-      lookup(alt, item) ||
+      lookup([vs, alt], item) ||
       fuzzy(vs[vs.length - 1] || vs[0], item) ||
-      lookup(looseVariants([...vs, ...alt]), item) ||
-      lookup(cuts.filter(Boolean), item) ||
+      lookup([looseVariants([...vs, ...alt])], item) ||
+      lookup([cuts.filter(Boolean)], item) ||
       (alt.length ? fuzzy(alt[alt.length - 1], item) : null)
     );
   };
