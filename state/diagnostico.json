@@ -1,21 +1,22 @@
 {
-  "at": "2026-12-16T18:59:24.154Z",
-  "segundos": 30,
+  "at": "2026-12-16T20:55:30.451Z",
+  "segundos": 101,
   "contagens": {
-    "eshop": 20721,
-    "deals": 3284,
-    "scored": 2445,
-    "matched": 2326,
-    "detailed": 2683,
-    "detailedV2": 2683
+    "eshop": 20724,
+    "deals": 3291,
+    "scored": 2446,
+    "matched": 2328,
+    "detailed": 2684,
+    "detailedV2": 2684
   },
   "fontes": {
     "eshop": "ok",
+    "eua": "ok",
     "precos": "ok",
-    "metacritic": "ok"
+    "metacritic": "indisponível (mantidos os dados anteriores)"
   },
-  "algoliaRequests": 170,
-  "metacriticRequests": 116,
+  "algoliaRequests": 814,
+  "metacriticRequests": 72,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +187,12 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000082814,
+      "title_id": 70010000133323,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 15,00",
+        "amount": "R$ 0,00",
         "currency": "BRL",
-        "raw_value": "15"
-      },
-      "discount_price": {
-        "amount": "R$ 11,99",
-        "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-11-27T08:00:00Z",
-        "end_datetime": "2026-12-19T07:59:59Z"
+        "raw_value": "0"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +204,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000082814,
+      "title_id": 70010000014526,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 15,00",
+        "amount": "R$ 14,99",
         "currency": "BRL",
-        "raw_value": "15"
+        "raw_value": "14.99"
       },
       "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-11-27T08:00:00Z",
-        "end_datetime": "2026-12-19T07:59:59Z"
+        "start_datetime": "2026-12-11T08:00:00Z",
+        "end_datetime": "2027-01-10T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -233,53 +227,162 @@
         "gift_rate": "0"
       }
     },
-    "mcProduct": {
-      "id": 1300716491,
+    "mcFinderKeys": [
+      "id",
+      "totalResults",
+      "items",
+      "… +2"
+    ],
+    "mcFinderItem": {
+      "id": 1300679027,
       "type": "game-title",
       "typeId": 13,
-      "title": "Titanium Court",
-      "slug": "titanium-court",
+      "title": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
+      "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo",
+      "premiereYear": 2025,
+      "releaseDate": "2025-06-05",
+      "rating": "E10+",
+      "rank": 1,
+      "seoUrl": null,
+      "image": {
+        "id": null,
+        "filename": "7-1749776519.jpg",
+        "dateCreated": {
+          "date": null,
+          "timezone": null
+        },
+        "alt": null,
+        "credits": null,
+        "path": null,
+        "cropGravity": null,
+        "crop": null,
+        "caption": null,
+        "typeName": null,
+        "imageUrl": null,
+        "width": 426,
+        "height": 617,
+        "sType": null,
+        "bucketType": "catalog",
+        "bucketPath": "/provider/7/2/7-1749776519.jpg",
+        "mediaType": null,
+        "provider": null
+      },
+      "criticScoreSummary": {
+        "url": "/game/the-legend-of-zelda-tears-of-the-kingdom-nintendo/critic-reviews/",
+        "max": 100,
+        "score": 95,
+        "reviewCount": 18,
+        "positiveCount": 18,
+        "neutralCount": 0,
+        "negativeCount": 0,
+        "sentiment": "Universal acclaim"
+      },
+      "genres": [
+        {
+          "id": null,
+          "name": "Open-World Action"
+        }
+      ],
+      "numberOfSeasons": 0,
+      "season": null,
+      "network": null,
+      "platforms": [
+        {
+          "id": 1500000154,
+          "name": "Nintendo Switch 2"
+        }
+      ],
+      "inTheaters": false,
+      "description": "Upgrade your adventures in Hyrule on the Nintendo Switch 2 system! Jump back into the Legend of Zelda: Breath of the Wild and The Legend of Zelda: Tears of the Kingdom games, now with enhanced resolution, increased frame rates, HDR support,…",
+      "duration": 0,
+      "streamingDates": {
+        "videoClosestPastAvailableDate": null,
+        "videoClosestFutureAvailableDate": null,
+        "videoClosestPastExpiryDate": null,
+        "videoClosestFutureExpiryDate": null,
+        "videoClosestPastAvailableNetworkId": null,
+        "videoClosestFutureAvailableNetworkId": null,
+        "videoClosestPastExpiryNetworkId": null,
+        "videoClosestFutureExpiryNetworkId": null,
+        "networkStreamingDates": null
+      },
+      "userScore": {
+        "score": 8.7
+      }
+    },
+    "mcProduct": {
+      "id": 1300588447,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Professor Layton and the New World of Steam",
+      "slug": "professor-layton-and-the-new-world-of-steam",
       "mustPlay": false,
       "premiereYear": 2026,
-      "description": "Welcome to Titanium Court! Table for one? You have a reservation I assume? You don’t!? Ah, I see. Just minding your own business before stumbling into a realm of magic and faeries, were you? Not to worry, happens all the time. Tell you what…",
-      "platform": "PC",
+      "description": "This game depicts the world one year after the events of \"Professor Layton and the Unwound Future\". The story takes place in Steam Bison, America. There, the power of highly advanced steam engines has ushered in a new world, greatly surpass…",
+      "platform": "Nintendo Switch 2",
       "criticScoreSummary": {
-        "url": "/game/titanium-court/critic-reviews/",
+        "url": "/game/professor-layton-and-the-new-world-of-steam/critic-reviews/",
         "max": 100,
-        "score": 85,
-        "normalizedScore": 85.4211,
-        "reviewCount": 16,
-        "positiveCount": 11,
-        "neutralCount": 2,
+        "score": 79,
+        "normalizedScore": 79,
+        "reviewCount": 7,
+        "positiveCount": 4,
+        "neutralCount": 1,
         "negativeCount": 0,
         "sentiment": "Generally favorable"
       },
-      "releaseDate": "2026-04-23",
-      "releaseDateText": "2026-04-23",
+      "releaseDate": "2026-12-10",
+      "releaseDateText": "2026-12-10",
       "production": {
         "companies": [
           {
-            "id": 4000130266,
+            "id": 4000000511,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "AP Thomson",
-            "url": null
+            "name": "Level 5",
+            "url": "/company/level-5/"
           },
           {
-            "id": 4000132400,
+            "id": 4000000511,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Fellow Traveller",
-            "url": "/company/fellow-traveller/"
+            "name": "Level 5",
+            "url": "/company/level-5/"
           }
         ],
         "officialSite": null,
-        "crew": []
+        "crew": [
+          {
+            "id": 3007242611,
+            "name": "Mio Imada",
+            "roles": [
+              "Cast: Luke Triton"
+            ],
+            "slug": "mio-imada"
+          },
+          {
+            "id": 3000960033,
+            "name": "Akio Ôtsuka",
+            "roles": [
+              "Cast: Falcon"
+            ],
+            "slug": "akio-otsuka"
+          },
+          {
+            "id": 3000945290,
+            "name": "Kôichi Yamadera",
+            "roles": [
+              "Cast: Sheriff Bobsley"
+            ],
+            "slug": "koichi-yamadera"
+          },
+          "… +14"
+        ]
       },
       "images": [
         {
-          "id": "7-1776880976",
-          "filename": "7-1776880976.jpg",
+          "id": "7-1796191993",
+          "filename": "7-1796191993.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -292,17 +395,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 460,
-          "height": 215,
+          "width": 795,
+          "height": 446,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1776880976.jpg",
+          "bucketPath": "/provider/7/2/7-1796191993.jpg",
           "mediaType": null,
           "provider": "7"
         },
         {
-          "id": "7-1776880984",
-          "filename": "7-1776880984.jpg",
+          "id": "7-1796192000",
+          "filename": "7-1796192000.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -315,53 +418,68 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 445,
-          "height": 590,
+          "width": 398,
+          "height": 559,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1776880984.jpg",
+          "bucketPath": "/provider/7/2/7-1796192000.jpg",
           "mediaType": null,
           "provider": "7"
         }
       ],
-      "video": null,
+      "video": {
+        "videoId": 9125545,
+        "slug": "professor-layton-and-the-new-world-of-steam",
+        "title": "Professor Layton and the New World of Steam - Trailer",
+        "videoTitle": "Professor Layton and the New World of Steam - Trailer",
+        "duration": 174,
+        "providerId": null,
+        "type": null,
+        "contentType": null,
+        "contentTypeId": 0,
+        "url": null,
+        "description": null,
+        "originalAirDate": "2024-09-24T06:55:00.000+00:00",
+        "displayDatePublished": {
+          "date": "2024-09-24T06:55:00.000+00:00",
+          "timezone": null
+        },
+        "seasonNumber": null,
+        "episodeNumber": null,
+        "images": [],
+        "jwPlayerId": "ohVsoF65",
+        "manifestUrl": "https://cdn.jwplayer.com/manifests/ohVsoF65.m3u8",
+        "embedUrl": "https://cdn.jwplayer.com/players/ohVsoF65.html",
+        "posterImages": [
+          {
+            "width": 720,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/0w3ogonr-720.jpg"
+          },
+          {
+            "width": 1280,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/0w3ogonr-1280.jpg"
+          }
+        ]
+      },
       "genres": [
         {
-          "id": 2300708525,
-          "name": "Strategy"
+          "id": 2300581997,
+          "name": "Adventure"
         }
       ],
-      "rating": null,
+      "rating": "E10+",
       "countries": [
         "North America",
+        "Japan",
         "Europe",
-        "Australia"
+        "… +1"
       ],
       "platforms": [
-        {
-          "id": 1500000019,
-          "name": "PC",
-          "criticScoreSummary": {
-            "url": "/game/titanium-court/critic-reviews/?platform=pc",
-            "max": 100,
-            "score": 85,
-            "normalizedScore": 85.4211,
-            "reviewCount": 16,
-            "positiveCount": 11,
-            "neutralCount": 2,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
-          },
-          "relatedGameId": 1400882872,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-04-23",
-          "slug": "pc"
-        },
         {
           "id": 1500000124,
           "name": "Nintendo Switch",
           "criticScoreSummary": {
-            "url": "/game/titanium-court/critic-reviews/?platform=nintendo-switch",
+            "url": "/game/professor-layton-and-the-new-world-of-steam/critic-reviews/?platform=nintendo-switch",
             "max": 100,
             "score": null,
             "normalizedScore": null,
@@ -371,73 +489,97 @@
             "negativeCount": null,
             "sentiment": null
           },
-          "relatedGameId": 1400961303,
+          "relatedGameId": 1400700416,
           "isLeadPlatform": false,
-          "releaseDate": "2026-10-29",
+          "releaseDate": "2026-12-10",
           "slug": "nintendo-switch"
         },
         {
-          "id": 1500000112,
-          "name": "iOS (iPhone/iPad)",
+          "id": 1500000154,
+          "name": "Nintendo Switch 2",
           "criticScoreSummary": {
-            "url": "/game/titanium-court/critic-reviews/?platform=ios-iphoneipad",
+            "url": "/game/professor-layton-and-the-new-world-of-steam/critic-reviews/?platform=nintendo-switch-2",
+            "max": 100,
+            "score": 79,
+            "normalizedScore": 79,
+            "reviewCount": 7,
+            "positiveCount": 4,
+            "neutralCount": 1,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400828421,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-12-10",
+          "slug": "nintendo-switch-2"
+        },
+        {
+          "id": 1500000128,
+          "name": "PlayStation 5",
+          "criticScoreSummary": {
+            "url": "/game/professor-layton-and-the-new-world-of-steam/critic-reviews/?platform=playstation-5",
             "max": 100,
             "score": null,
             "normalizedScore": null,
-            "reviewCount": 2,
+            "reviewCount": 3,
             "positiveCount": 2,
-            "neutralCount": 0,
+            "neutralCount": 1,
             "negativeCount": 0,
             "sentiment": null
           },
-          "relatedGameId": 1400961301,
+          "relatedGameId": 1400904454,
           "isLeadPlatform": false,
-          "releaseDate": "2026-10-29",
-          "slug": "ios-iphoneipad"
+          "releaseDate": "2026-12-10",
+          "slug": "playstation-5"
         },
-        "… +2"
+        "… +1"
       ],
       "gameTaxonomy": {
-        "franchises": [],
+        "franchises": [
+          {
+            "id": 1100001141,
+            "name": "Professor Layton"
+          }
+        ],
         "family": {
-          "id": 1200708525,
-          "name": "Titanium Court"
+          "id": 1200581997,
+          "name": "Professor Layton and the New World of Steam"
         },
         "title": {
-          "id": 1300716491,
-          "name": "Titanium Court"
+          "id": 1300588447,
+          "name": "Professor Layton and the New World of Steam"
         },
         "game": {
-          "id": 1400882872,
-          "name": "Titanium Court"
+          "id": 1400828421,
+          "name": "Professor Layton and the New World of Steam"
         },
         "platform": {
-          "id": 1500000019,
-          "name": "PC"
+          "id": 1500000154,
+          "name": "Nintendo Switch 2"
         }
       }
     },
     "mcUser": {
-      "id": "1400882872",
+      "id": "1400828421",
       "max": 10,
-      "score": 6.1,
-      "reviewCount": 27,
+      "score": 8.3,
+      "reviewCount": 17,
       "positiveCount": 15,
-      "neutralCount": 3,
-      "negativeCount": 9,
-      "sentiment": "Mixed or average",
-      "url": "/game/titanium-court/user-reviews/?platform=pc"
+      "neutralCount": 0,
+      "negativeCount": 2,
+      "sentiment": "Generally favorable",
+      "url": "/game/professor-layton-and-the-new-world-of-steam/user-reviews/?platform=nintendo-switch-2"
     },
     "mcUserPlatform": {
-      "id": "1400961303",
+      "id": "1400700416",
       "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/titanium-court/user-reviews/?platform=nintendo-switch"
+      "score": 8.1,
+      "reviewCount": 47,
+      "positiveCount": 36,
+      "neutralCount": 6,
+      "negativeCount": 5,
+      "sentiment": "Generally favorable",
+      "url": "/game/professor-layton-and-the-new-world-of-steam/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
@@ -445,7 +587,7 @@
     "antes": 743,
     "depois": 736,
     "eua": {
-      "conferidos": 0,
+      "conferidos": 562,
       "aVenda": 0
     },
     "dlc": 7
