@@ -1,22 +1,21 @@
 {
-  "at": "2026-12-16T00:15:22.523Z",
-  "segundos": 90,
+  "at": "2026-12-16T00:20:42.814Z",
+  "segundos": 16,
   "contagens": {
-    "eshop": 20712,
+    "eshop": 20713,
     "deals": 3126,
     "scored": 2549,
-    "matched": 2428,
+    "matched": 2432,
     "detailed": 2549,
     "detailedV2": 2549
   },
   "fontes": {
     "eshop": "ok",
-    "eua": "ok",
     "precos": "ok",
-    "metacritic": "ok"
+    "metacritic": "indisponível (mantidos os dados anteriores)"
   },
-  "algoliaRequests": 586,
-  "metacriticRequests": 109,
+  "algoliaRequests": 170,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -29,32 +28,26 @@
         "nintendo_3ds_family"
       ],
       "collectionPriceRange": "Gratuito para começar a jogar",
+      "collectionPriceRangeFilter": [
+        "Gratuito para começar a jogar",
+        "R$ 0,01 - R$ 49,99"
+      ],
       "contentDescriptors": [
         {
           "__typename": "ContentDescriptor",
-          "label": "Violência",
-          "type": "CONTENT_DESCRIPTOR"
-        },
-        {
-          "__typename": "ContentDescriptor",
-          "label": "Conteúdo Sexual",
-          "type": "CONTENT_DESCRIPTOR"
-        },
-        {
-          "__typename": "ContentDescriptor",
-          "label": "Linguagem Imprópria",
+          "label": "Não há inadequações",
           "type": "CONTENT_DESCRIPTOR"
         }
       ],
       "contentRating": {
         "__typename": "ContentRating",
-        "code": "e12",
-        "label": "Não recomendado para menores de doze anos",
+        "code": "livre",
+        "label": "Livre",
         "isCompilation": false,
         "requiresAgeGate": false,
         "system": "CLASSIND"
       },
-      "contentRatingCode": "E12",
+      "contentRatingCode": "LIVRE",
       "corePlatforms": [
         "Nintendo Switch"
       ],
@@ -66,7 +59,10 @@
       "platform": "Nintendo Switch",
       "platformCode": "NINTENDO_SWITCH",
       "platinumPoints": null,
-      "playModes": null,
+      "playerCount": "Modo para um jogador",
+      "playModes": [
+        "Modo portátil"
+      ],
       "price": {
         "finalPrice": 0,
         "regPrice": 0,
@@ -76,32 +72,50 @@
         "percentOff": null
       },
       "priceRange": "Gratuito para começar a jogar",
-      "productImage": "store/software/switch/70050000038825/cc5274db5758e8977dc5ae714bd08b34497ac9ecc7c4f1583c7c2b43b457218e",
-      "productGallery": [],
-      "releaseDate": "2023-01-20T00:00:00.000Z",
+      "priceRangeFilter": [
+        "Gratuito para começar a jogar",
+        "R$ 0,01 - R$ 49,99"
+      ],
+      "productImage": "store/software/switch/70010000133323/a6d39692d7839c656bcec0115d4c79ce28ae5090794713a10c0ec6ead4e2ed09",
+      "productGallery": [
+        {
+          "publicId": "store/software/switch/70010000133323/9c1ef355c24e9963920c4a4e9a75190ea504f53ebd4ffd0b170934f2110729a2",
+          "resourceType": "image"
+        },
+        {
+          "publicId": "store/software/switch/70010000133323/208b1228c8c766156958f1e6273792d0b62d2ab39e6fae4ca95bf08c3f7192e8",
+          "resourceType": "image"
+        },
+        {
+          "publicId": "store/software/switch/70010000133323/fd8bdcb0010a6f217c38fe55a1ce7adbc7e53e89e795eac81f3d27ecbf1c2030",
+          "resourceType": "image"
+        },
+        "… +3"
+      ],
+      "productType": [
+        "Jogos"
+      ],
+      "releaseDate": "2026-10-05T00:00:00.000Z",
       "releaseDateDisplay": null,
-      "sku": "7500038825",
+      "sku": "7100133323",
       "stockStatus": "IN_STOCK",
-      "title": "Conjunto de itens da Ordem dos Heróis",
-      "titleKey": "conjunto-de-itens-da-ordem-dos-herois-nintendo-switch-false",
+      "title": "Olá, Peach!",
+      "titleKey": "ola-peach-nintendo-switch-false",
       "topLevelCategory": "Jogos",
       "topLevelCategoryCode": "GAMES",
-      "topLevelFilters": [
-        "Conteúdo extra"
-      ],
-      "hasDlc": true,
-      "url": "/pt-br/store/products/order-of-heroes-item-set-70050000038825-switch/",
-      "urlKey": "order-of-heroes-item-set-70050000038825-switch",
+      "topLevelFilters": [],
+      "hasDlc": false,
+      "url": "/pt-br/store/products/hello-peach-switch/",
+      "urlKey": "hello-peach-switch",
       "visibleInSearch": true,
       "demoNsuid": null,
-      "dlcType": "Individual",
+      "dlcType": null,
       "editions": [
-        "Digital",
-        "Conteúdo extra"
+        "Digital"
       ],
       "eshopDetails": {
         "__typename": "EshopDetails",
-        "productType": "ADD_ON_CONTENT",
+        "productType": "TITLE",
         "isPreorderable": false,
         "isPurchasable": true,
         "regularPrice": 0,
@@ -115,52 +129,76 @@
         "baseGoldPoints": 0,
         "currency": "BRL"
       },
-      "productImageSquare": null,
-      "gameGenreLabels": [],
+      "productImageSquare": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000133323/3a3a32bd84b501b049e2b758c83b34380d6470deb7656ce0c9717f3eeff46936",
+      "gameGenres": [
+        {
+          "label": "Ação",
+          "code": "ACTION",
+          "combined": "ACTION::Ação"
+        },
+        {
+          "label": "Simulação",
+          "code": "SIMULATION",
+          "combined": "SIMULATION::Simulação"
+        }
+      ],
+      "gameGenreLabels": [
+        "Ação",
+        "Simulação"
+      ],
+      "gameFeatures": [],
       "gameFeatureLabels": [],
       "isUpgrade": false,
       "nsoFeatures": [],
-      "nsuid": "70050000038825",
-      "softwareDeveloper": null,
-      "softwarePublisher": "Nintendo",
-      "waysToPlayLabels": [],
-      "gameGenres": [],
-      "gameFeatures": [],
-      "waysToPlay": [],
-      "collectionPriceRangeFilter": [
-        "Gratuito para começar a jogar",
-        "R$ 0,01 - R$ 49,99"
-      ],
-      "priceRangeFilter": [
-        "Gratuito para começar a jogar",
-        "R$ 0,01 - R$ 49,99"
-      ],
-      "productType": [
-        "Jogos"
-      ],
       "nsoFeaturesFilter": [],
+      "nsuid": "70010000133323",
       "popularityRank": null,
       "trendingRank": null,
       "notBadScore": null,
-      "gameAccessibilityTags": [],
-      "gameAccessibilityTagLabels": [],
-      "deals": [],
-      "isOnlyDlc": true
+      "softwareDeveloper": null,
+      "softwarePublisher": "Nintendo",
+      "waysToPlay": [],
+      "waysToPlayLabels": [],
+      "gameAccessibilityTags": [
+        {
+          "label": "Pode ser jogado sem necessidade de manter botões pressionados",
+          "code": "PLAYABLE_WITHOUT_BUTTON_HOLDS",
+          "combined": "PLAYABLE_WITHOUT_BUTTON_HOLDS::Pode ser jogado sem necessidade de manter botões pressionados"
+        },
+        {
+          "label": "Pode ser jogado sem controles de movimento",
+          "code": "PLAYABLE_WITHOUT_MOTION_CONTROLS",
+          "combined": "PLAYABLE_WITHOUT_MOTION_CONTROLS::Pode ser jogado sem controles de movimento"
+        },
+        {
+          "label": "Pode ser jogado sem necessidade de pressionar botões rapidamente",
+          "code": "PLAYABLE_WITHOUT_RAPID_BUTTON_PRESSES",
+          "combined": "PLAYABLE_WITHOUT_RAPID_BUTTON_PRESSES::Pode ser jogado sem necessidade de pressionar botões rapidamente"
+        },
+        "… +3"
+      ],
+      "gameAccessibilityTagLabels": [
+        "Pode ser jogado sem necessidade de manter botões pressionados",
+        "Pode ser jogado sem controles de movimento",
+        "Pode ser jogado sem necessidade de pressionar botões rapidamente",
+        "… +3"
+      ],
+      "deals": []
     },
     "priceApi": {
-      "title_id": 70010000088586,
+      "title_id": 70010000115831,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 19,99",
+        "amount": "R$ 15,99",
         "currency": "BRL",
-        "raw_value": "19.99"
+        "raw_value": "15.99"
       },
       "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-12-11T08:00:00Z",
-        "end_datetime": "2027-01-02T07:59:59Z"
+        "start_datetime": "2026-12-10T17:00:00Z",
+        "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -172,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000088586,
+      "title_id": 70010000115831,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 19,99",
+        "amount": "R$ 15,99",
         "currency": "BRL",
-        "raw_value": "19.99"
+        "raw_value": "15.99"
       },
       "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-12-11T08:00:00Z",
-        "end_datetime": "2027-01-02T07:59:59Z"
+        "start_datetime": "2026-12-10T17:00:00Z",
+        "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -194,193 +232,16 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcProduct": {
-      "id": 1300748014,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "99% Can't Spot It! Common Sense Battle",
-      "slug": "99-cant-spot-it-common-sense-battle",
-      "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "I'm sure I know this\" is exactly where you slip. Can you spot the real thing among four images?\r\n\r\nDo you know which fruit a cashew grows on — and where?\r\n\r\nThe moment you think \"that's just common sense\" is the most dangerous one.\r\nThe mor…",
-      "platform": "Nintendo Switch",
-      "criticScoreSummary": {
-        "url": "/game/99-cant-spot-it-common-sense-battle/critic-reviews/",
-        "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": null,
-        "positiveCount": null,
-        "neutralCount": null,
-        "negativeCount": null,
-        "sentiment": null
-      },
-      "releaseDate": "2026-07-16",
-      "releaseDateText": "2026-07-16",
-      "production": {
-        "companies": [
-          {
-            "id": 4000128964,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "Mask",
-            "url": "/company/mask/"
-          },
-          {
-            "id": 4000128964,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Mask",
-            "url": "/company/mask/"
-          }
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "6-1-1257454-52",
-          "filename": "6-1-1257454-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1257454-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        },
-        {
-          "id": "6-1-1257454-52",
-          "filename": "6-1-1257454-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1257454-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        }
-      ],
-      "video": null,
-      "genres": [
-        {
-          "id": 2300739925,
-          "name": "Trivia"
-        }
-      ],
-      "rating": "E",
-      "countries": [
-        "North America",
-        "Japan",
-        "Europe"
-      ],
-      "platforms": [
-        {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
-          "criticScoreSummary": {
-            "url": "/game/99-cant-spot-it-common-sense-battle/critic-reviews/?platform=nintendo-switch",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400928179,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-07-16",
-          "slug": "nintendo-switch"
-        }
-      ],
-      "gameTaxonomy": {
-        "franchises": [],
-        "family": {
-          "id": 1200739925,
-          "name": "99% Can't Spot It! Common Sense Battle"
-        },
-        "title": {
-          "id": 1300748014,
-          "name": "99% Can't Spot It! Common Sense Battle"
-        },
-        "game": {
-          "id": 1400928179,
-          "name": "99% Can't Spot It! Common Sense Battle"
-        },
-        "platform": {
-          "id": 1500000124,
-          "name": "Nintendo Switch"
-        }
-      }
-    },
-    "mcUser": {
-      "id": "1400928183",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/detective-mind-training-mystery-choices/user-reviews/?platform=nintendo-switch"
-    },
-    "mcUserPlatform": {
-      "id": "1400916316",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/tilt-it-golf/user-reviews/?platform=nintendo-switch"
     }
   },
-  "warnings": [
-    "00:15:30 eShop EUA: 1153 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (dlcType:\"Individual\")) AND (hasDlc:true)); usando ordenações alternativas.",
-    "00:15:32 eShop EUA: 1543 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (dlcType:\"Individual\")) AND (hasDlc:true)); usando ordenações alternativas.",
-    "00:15:33 eShop EUA: 1295 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (dlcType:\"Individual\")) AND (hasDlc:true)); usando ordenações alternativas.",
-    "00:15:35 eShop EUA: 1010 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (dlcType:\"Individual\")) AND (hasDlc:true)); usando ordenações alternativas.",
-    "00:15:36 eShop EUA: 2361 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (NOT dlcType:\"Individual\")) AND (NOT hasDlc:true)); usando ordenações alternativas.",
-    "00:15:39 eShop EUA: 1440 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (NOT dlcType:\"Individual\")) AND (NOT hasDlc:true)); usando ordenações alternativas.",
-    "00:15:41 eShop EUA: 2664 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (NOT dlcType:\"Individual\")) AND (NOT hasDlc:true)); usando ordenações alternativas.",
-    "00:15:42 eShop EUA: 1800 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (NOT dlcType:\"Individual\")) AND (NOT hasDlc:true)); usando ordenações alternativas.",
-    "00:15:44 eShop EUA: 2016 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (NOT dlcType:\"Individual\")) AND (NOT hasDlc:true)); usando ordenações alternativas."
-  ],
+  "warnings": [],
   "semProduto": {
-    "antes": 742,
-    "depois": 736,
+    "antes": 740,
+    "depois": 733,
     "eua": {
-      "conferidos": 549,
+      "conferidos": 0,
       "aVenda": 0
     },
-    "dlc": 6
+    "dlc": 7
   }
 }
