@@ -90,22 +90,24 @@
     let b = bit;
     const has = (x) => m[`s${x}m`] !== undefined || m[`s${x}u`] !== undefined;
     if (!has(b)) b = has(2) ? 2 : has(1) ? 1 : 0;
+    // Nota com zero avaliações (o Metacritic às vezes manda 0) conta como "sem nota".
+    const sc = (val, n) => (val === null || val === undefined || n === 0 ? null : val);
     const v = b
       ? {
           bit: b,
-          meta: m[`s${b}m`] ?? null,
+          meta: sc(m[`s${b}m`], m[`s${b}mc`]),
           metaN: m[`s${b}mc`] ?? 0,
           metaD: m[`s${b}md`] || null,
-          user: m[`s${b}u`] ?? null,
+          user: sc(m[`s${b}u`], m[`s${b}uc`]),
           userN: m[`s${b}uc`] ?? 0,
           userD: m[`s${b}ud`] || null,
         }
       : { bit: 0, meta: null, metaN: 0, metaD: null, user: null, userN: 0, userD: null };
     v.approx = !!m.x;
-    v.gMeta = m.gm ?? null;
+    v.gMeta = sc(m.gm, m.gmc);
     v.gMetaN = m.gmc ?? 0;
     v.gMetaD = m.gmd || null;
-    v.gUser = m.gu ?? null;
+    v.gUser = sc(m.gu, m.guc);
     v.gUserN = m.guc ?? 0;
     v.gUserD = m.gud || null;
     v.lead = m.l || '';

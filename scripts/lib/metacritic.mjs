@@ -66,7 +66,9 @@ export async function userScore(slug, platformSlug) {
   const it = r?.data?.item;
   if (!it) return null;
   const score = num(it.score);
-  return { s: score === null ? null : Math.round(score * 10) / 10, c: int(it.reviewCount) ?? 0, d: distribution(it) };
+  const c = int(it.reviewCount) ?? 0;
+  // Sem nenhuma nota de usuário o Metacritic devolve 0: isso é "sem nota", não nota zero.
+  return { s: score === null || !c ? null : Math.round(score * 10) / 10, c, d: c ? distribution(it) : undefined };
 }
 
 function pickImage(images) {

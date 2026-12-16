@@ -1,6 +1,6 @@
 /* Radar Switch — app (ES module). Depende de js/shared.js (window.RS). */
 const RS = window.RS;
-const APP_VERSION = '1.2.2';
+const APP_VERSION = '1.2.3';
 
 // ------------------------------------------------------------------ utilidades
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -219,7 +219,8 @@ const hideOwned = () => state.prefs.ownedMode === 'hide';
 // ------------------------------------------------------------------ notas conforme a base escolhida
 function baseScore(m, bit, kind, strict = false) {
   if (!m) return { score: null, n: 0 };
-  if (state.prefs.base === 'global') return kind === 'm' ? { score: m.gm ?? null, n: m.gmc || 0 } : { score: m.gu ?? null, n: m.guc || 0 };
+  if (state.prefs.base === 'global')
+    return kind === 'm' ? { score: m.gmc === 0 ? null : m.gm ?? null, n: m.gmc || 0 } : { score: m.guc === 0 ? null : m.gu ?? null, n: m.guc || 0 };
   const v = RS.versionScores(m, bit);
   if (strict && v.bit !== bit) return { score: null, n: 0 }; // "Só Switch 2" + versão: sem cair na nota do Switch
   return kind === 'm' ? { score: v.meta, n: v.metaN } : { score: v.user, n: v.userN };
@@ -239,7 +240,7 @@ function scoreRows(tab) {
     if (f.plat !== 'ambos' && !(m.on & bit)) continue;
     const { score, n } = baseScore(m, bit, kind, f.plat !== 'ambos');
     if (score === undefined || score === null) continue;
-    if (n < f.min) continue;
+    if (n < f.min && q.length < 2) continue; // buscando pelo nome, o mínimo de avaliações não esconde o jogo
     const prod = productFor(m, bit, f.promo);
     if (f.eshop && !prod) continue;
     if (f.promo && !(prod && prod.pr && prod.pr.sale !== null)) continue;
@@ -343,6 +344,15 @@ function ownedRows() {
   return entryRows(state.owned, f).sort(ENTRY_SORTERS[f.ordem] || ENTRY_SORTERS.nome);
 }
 
+/** Produtos da eShop Brasil cujo nome contém q (menos os que `skip` recusar), do mais parecido ao menos. */
+function catalogMatches(q, skip = () => false, limit = 30) {
+  if (q.length < 2) return [];
+  const out = [];
+  for (const g of state.idx.games) if (g.k !== 'u' && g._n.includes(q) && !skip(g)) out.push(g);
+  const rank = (g) => (g._n === q ? 0 : g._n.startsWith(q) ? 1 : 2) * 1e6 - (g.s ? state.idx.mc[g.s]?.gmc || 0 : 0);
+  return out.sort((a, b) => rank(a) - rank(b) || a.t.localeCompare(b.t, 'pt-BR')).slice(0, limit);
+}
+
 function searchRows() {
   const q = RS.norm(state.filters.buscar.q);
   if (q.length < 2) return [];
@@ -421,6 +431,7 @@ function actionButtons(vm) {
 }
 
 function card(vm) {
+  if (vm.sep) return `<div class="list-sep">${esc(vm.sep)}</div>`;
   const extra = [];
   if (vm.owned && state.tab !== 'adquiridos') extra.push('<span class="tag ownt">Já possuo</span>');
   if (vm.pre) extra.push(`<span class="tag pre">${esc(preLabel(vm.g))}</span>`);
@@ -567,11 +578,11 @@ ${ownedSel()}
 </div></div>`;
   }
   if (tab === 'desejos') {
-    return `<div class="filters">${baseBar()}${searchBox(f.q, 'Filtrar sua lista')}
+    return `<div class="filters">${baseBar()}${searchBox(f.q, 'Buscar na lista ou adicionar um jogo')}
 <div class="chips">${sel('ordem', f.ordem, [['promo', 'Promoções primeiro'], ['preco', 'Menor preço'], ['nome', 'Nome'], ['lancamento', 'Lançamento'], ['recente', 'Adicionados por último']])}</div></div>`;
   }
   if (tab === 'adquiridos') {
-    return `<div class="filters">${searchBox(f.q, 'Filtrar sua coleção')}
+    return `<div class="filters">${searchBox(f.q, 'Buscar na coleção ou adicionar um jogo')}
 <div class="chips">${sel('ordem', f.ordem, [['nome', 'Nome'], ['valor', 'Maior valor'], ['preco', 'Menor preço hoje'], ['recente', 'Adicionados por último']])}</div></div>`;
   }
   if (tab === 'buscar') return `<div class="filters">${searchBox(f.q, 'Buscar qualquer jogo da eShop ou do Metacritic', true)}</div>`;
@@ -605,7 +616,8 @@ function renderView() {
     return;
   }
   const top = tab === 'desejos' ? `${wishBanner()}<div id="sumBox"></div>` : tab === 'adquiridos' ? '<div id="sumBox"></div>' : '';
-  view.innerHTML = `${filtersFor(tab)}${top}<div class="count-line" id="countLine"></div><div class="list" id="list"></div>`;
+  const hint = tab === 'metascore' || tab === 'userscore' ? '<p class="list-hint" id="listHint"></p>' : '';
+  view.innerHTML = `${filtersFor(tab)}${top}<div class="count-line" id="countLine"></div><div class="list" id="list"></div>${hint}`;
   refreshList();
   if (tab === 'buscar') setTimeout(() => $('.filters input')?.focus(), 50);
 }
@@ -626,9 +638,20 @@ function refreshList() {
   if (tab === 'metascore' || tab === 'userscore') {
     const rows = scoreRows(tab);
     const what = tab === 'metascore' ? 'Metascore' : 'User Score';
-    cl.textContent = `${fmtN(rows.length)} jogos · ${f.ajuste ? `${what} ajustado pela quantidade` : `maior ${what}`} · ${baseTxt()}${detailProgress()}`;
-    mountList(rows, (r, i) => vmFromScoreRow(r, i));
-    if (!rows.length)
+    const q = RS.norm(f.q);
+    // Buscando pelo nome: abaixo da lista, os jogos da eShop que não entram nela (sem nota ou fora dos filtros).
+    const slugs = new Set(rows.map((r) => r.m.slug));
+    const extra = catalogMatches(q, (g) => (g.s && slugs.has(g.s)) || (hideOwned() && isOwned(g, g.s ? state.idx.mc[g.s] : null)));
+    const list = extra.length ? [...rows, { sep: `Na eShop Brasil, sem ${what} nesta lista` }, ...extra.map((g) => ({ g }))] : rows;
+    cl.textContent = q.length >= 2
+      ? `${fmtN(rows.length)} com ${what}${extra.length ? ` · ${fmtN(extra.length)} sem` : ''} · busca pelo nome mostra qualquer quantidade de avaliações`
+      : `${fmtN(rows.length)} jogos · ${f.ajuste ? `${what} ajustado pela quantidade` : `maior ${what}`} · ${baseTxt()}${detailProgress()}`;
+    mountList(list, (r, i) => (r.sep ? r : r.m ? vmFromScoreRow(r, i) : vmFromGame(r.g)));
+    const hint = $('#listHint');
+    if (hint)
+      hint.textContent =
+        q.length >= 2 ? '' : `Não achou algum jogo? Aqui só entram jogos com pelo menos ${f.min} ${tab === 'metascore' ? 'críticas' : 'notas de usuários'} na nota escolhida. Digite o nome no filtro acima para ver qualquer jogo.`;
+    if (!list.length)
       $('#list').innerHTML = detailProgress()
         ? emptyMsg('As notas ainda estão chegando', 'O servidor está coletando as notas de cada plataforma. Enquanto isso, tente diminuir o mínimo de avaliações.')
         : emptyMsg('Nenhum jogo com esses filtros', 'Tente diminuir o mínimo de avaliações, trocar a plataforma ou a nota (versão/global).');
@@ -646,8 +669,13 @@ function refreshList() {
     const sale = rows.filter((r) => r.g && r.g.pr && r.g.pr.sale !== null).length;
     const pre = rows.filter((r) => r.pre).length;
     cl.textContent = rows.length ? `${rows.length} jogo${rows.length > 1 ? 's' : ''} · ${sale} em promoção agora${pre ? ` · ${pre} em pré-venda` : ''}` : '';
-    mountList(rows, vmFromEntry);
-    if (!rows.length)
+    const qd = RS.norm(f.q);
+    const inWish = new Set(rows.all.map((r) => r.g && r.g.n).filter(Boolean));
+    const addW = catalogMatches(qd, (g) => inWish.has(g.n) || !!state.wishlist[`n:${g.n}`] || isOwned(g, g.s ? state.idx.mc[g.s] : null));
+    mountList(addW.length ? [...rows, { sep: 'Adicionar à lista de desejos (toque no ♡)' }, ...addW.map((g) => ({ g }))] : rows, (r) =>
+      r.sep ? r : r.w ? vmFromEntry(r) : vmFromGame(r.g)
+    );
+    if (!rows.length && !addW.length)
       $('#list').innerHTML = rows.all.length
         ? emptyMsg(f.escopo === 'so' ? 'Nenhuma pré-venda na sua lista' : 'Nada encontrado', f.escopo === 'so' ? 'Os jogos em pré-venda que você adicionar aparecem aqui.' : 'Tente outro filtro.')
         : emptyMsg('Sua lista de desejos está vazia', 'Toque no ♡ de qualquer jogo para acompanhar o preço e ser avisado quando entrar em promoção.');
@@ -655,8 +683,12 @@ function refreshList() {
     const rows = ownedRows();
     renderOwnedSummary(rows);
     cl.textContent = rows.length ? `${rows.length} jogo${rows.length > 1 ? 's' : ''} na sua coleção` : '';
-    mountList(rows, vmFromEntry);
-    if (!rows.length)
+    const qa = RS.norm(f.q);
+    const addO = catalogMatches(qa, (g) => isOwned(g, g.s ? state.idx.mc[g.s] : null));
+    mountList(addO.length ? [...rows, { sep: 'Adicionar à coleção (toque no ✓)' }, ...addO.map((g) => ({ g }))] : rows, (r) =>
+      r.sep ? r : r.w ? vmFromEntry(r) : vmFromGame(r.g)
+    );
+    if (!rows.length && !addO.length)
       $('#list').innerHTML = emptyMsg(
         Object.keys(state.owned).length ? 'Nada encontrado' : 'Nenhum jogo adquirido ainda',
         'Toque no ✓ de qualquer jogo (ou em "Já possuo" nos detalhes) para montar sua coleção e ver quanto ela vale.'

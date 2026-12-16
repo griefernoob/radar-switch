@@ -466,6 +466,8 @@ function mcOut(c) {
     }
     if (d.pl?.length > 1) o.pl = d.pl;
     if (d.g?.length) o.g = d.g;
+    // Nota sem nenhuma avaliação (o Metacritic manda 0) não é nota.
+    for (const [sk, ck] of [['gm', 'gmc'], ['gu', 'guc'], ['s1m', 's1mc'], ['s1u', 's1uc'], ['s2m', 's2mc'], ['s2u', 's2uc']]) if (o[ck] === 0) delete o[sk];
     return prune(o);
   }
   const o = { t: c.t, r: c.r, i: c.i, on: c.on, x: 1 };
