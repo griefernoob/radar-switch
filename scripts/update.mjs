@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { log, warn, readJSON, writeJSON, hash, pool, deadlineIn, diag } from './lib/util.mjs';
 import * as eshop from './lib/eshop.mjs';
 import * as mc from './lib/metacritic.mjs';
-import { buildMatcher, guessSlug } from './lib/match.mjs';
+import { buildMatcher, guessSlug, norm, urlTitle } from './lib/match.mjs';
 import { parsePushConfig } from './lib/webpush.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -43,6 +43,7 @@ const MC_BUDGET = Number(process.env.MC_BUDGET_MIN) || (hasCache ? 25 : 6);
 
 // ------------------------------------------------------------------ eShop
 let items = [];
+let dlcItems = [];
 try {
   const hits = await eshop.crawlCatalog();
   if (hits[0]) log('Amostra de campos (Algolia):', Object.keys(hits[0]).sort().join(', '));
@@ -50,6 +51,8 @@ try {
   const byKind = items.reduce((a, x) => ((a[x.kind] = (a[x.kind] || 0) + 1), a), {});
   log(`eShop: tipos → jogos ${byKind.g || 0}, pacotes ${byKind.b || 0}, melhorias ${byKind.u || 0}, DLC ${byKind.d || 0}`);
   log('Amostra normalizada:', JSON.stringify(items.find((x) => x.kind === 'g') || items[0]));
+  // DLC fica de fora do catálogo; só entra se for o próprio "jogo" de uma página do Metacritic (ex.: expansões).
+  dlcItems = items.filter((x) => x.kind === 'd' && x.reg !== null && x.buy !== false);
   items = items.filter((x) => x.kind !== 'd');
   // Remove duplicatas pelo nsuid (o índice às vezes repete o mesmo produto).
   const byId = new Map();
@@ -78,6 +81,47 @@ try {
   }));
 }
 
+// ------------------------------------------------------------------ Loja dos EUA
+// O índice da loja brasileira não lista todos os jogos à venda no Brasil (ex.: Big Walk) e traduz muitos nomes
+// ("Indiana Jones e o Grande Círculo"). A loja dos EUA usa os mesmos códigos (nsuid) das Américas: dá o nome em
+// inglês dos itens brasileiros e revela jogos que faltam no índice brasileiro, conferidos depois na API oficial
+// de preços do Brasil. A varredura dos EUA roda uma vez por dia; o resultado fica em state.
+state.usAlt ||= {};
+state.usOnly ||= {};
+let usCandidates = null; // itens dos EUA fora do índice brasileiro (só nas execuções com varredura dos EUA)
+const usDue = sources.eshop === 'ok' && (FULL || !state.usAt || now - Date.parse(state.usAt) > 20 * HOUR);
+if (usDue) {
+  try {
+    const usHits = await eshop.crawlCatalog({ index: eshop.US_INDEX, label: 'eShop EUA' });
+    const us = usHits.map(eshop.normalizeHit).filter((x) => x.title && x.nsuid);
+    const brIds = new Set([...items, ...dlcItems].map((x) => x.nsuid).filter(Boolean));
+    const byId = new Map(us.map((x) => [x.nsuid, x]));
+    const alt = {};
+    for (const it of items) {
+      const u = it.nsuid && byId.get(it.nsuid);
+      if (u && norm(u.title) !== norm(it.title) && norm(u.title) !== urlTitle(it.url)) alt[it.nsuid] = u.title;
+    }
+    state.usAlt = alt;
+    usCandidates = us.filter((u) => !brIds.has(u.nsuid) && (u.kind === 'g' || u.kind === 'b'));
+    state.usAt = nowISO;
+    sources.eua = 'ok';
+    log(`eShop EUA: ${us.length} itens; ${Object.keys(alt).length} nomes em inglês diferentes; ${usCandidates.length} jogos fora do índice brasileiro`);
+  } catch (e) {
+    warn(`eShop EUA indisponível: ${e.message}`);
+    sources.eua = 'erro';
+  }
+}
+for (const it of items) if (it.nsuid && state.usAlt[it.nsuid]) it.alt = state.usAlt[it.nsuid];
+// Jogos achados pela loja dos EUA e confirmados à venda no Brasil em execuções anteriores.
+const brIdsNow = new Set(items.map((x) => x.nsuid).filter(Boolean));
+for (const [n, o] of Object.entries(state.usOnly)) {
+  if (brIdsNow.has(n)) {
+    delete state.usOnly[n]; // passou a aparecer no índice brasileiro
+    continue;
+  }
+  items.push({ oid: n, nsuid: n, title: o.t, url: o.u, plat: o.p, img: o.i, rd: o.r, kind: o.k || 'g', reg: null, sale: null, dealFlag: false, buy: true, src: 'us' });
+}
+
 // ------------------------------------------------------------------ Preços oficiais
 const fullPriceSync = FULL || !state.priceSyncAt || now - Date.parse(state.priceSyncAt) > 20 * HOUR;
 const needApi = items.filter(
@@ -95,15 +139,20 @@ try {
 
 const prices = {};
 const events = [];
-for (const it of items) {
+/** Calcula o preço do item (API oficial > catálogo > execução anterior) e registra promoção e histórico. */
+function applyPrice(it, apiMap) {
   const id = it.nsuid || it.oid;
-  let a = it.nsuid ? api.get(it.nsuid) : null;
+  let a = it.nsuid ? apiMap.get(it.nsuid) : null;
+  if (a && a.reg === null && a.status === 'sales_termination') {
+    it.buy = false; // a loja encerrou a venda: nada de preço antigo
+    return false;
+  }
   if (a && a.reg === null) a = null; // produto sem preço na API: usa o do catálogo
   const pe = prevPrices[id];
   let reg = a?.reg ?? it.reg ?? pe?.[0] ?? null;
   let sale = a ? a.sale : it.sale;
   let end = a?.end || (sale !== null && pe?.length > 3 && pe[3] === sale ? pe[4] : '');
-  if (reg === null || reg === undefined) continue;
+  if (reg === null || reg === undefined) return false;
   if (sale !== null && (sale >= reg || (end && Date.parse(end) < now))) {
     sale = null;
     end = '';
@@ -139,7 +188,16 @@ for (const it of items) {
   const entry = [reg, state.low[id][0], state.low[id][1]];
   if (sale !== null) entry.push(sale, end || '', state.seen[id]);
   prices[id] = entry;
+  return true;
 }
+for (const it of items) applyPrice(it, api);
+// Jogos vindos da loja dos EUA que deixaram de ser vendidos no Brasil saem do catálogo.
+items = items.filter((it) => {
+  if (it.src !== 'us') return true;
+  const ok = !!prices[it.nsuid] && api.has(it.nsuid);
+  if (!ok && sources.precos === 'ok') delete state.usOnly[it.nsuid];
+  return ok || sources.precos !== 'ok';
+});
 const onSale = (id) => (prices[id]?.length || 0) > 3;
 log(`Preços: ${Object.keys(prices).length} itens, ${Object.keys(prices).filter(onSale).length} em promoção, ${events.length} novidades`);
 
@@ -314,6 +372,66 @@ if (guessed) {
   matched = matchAll();
   log(`Palpites de slug: +${guessed} jogos; cruzamento agora ${matched}/${items.length}`);
 }
+// ------------------------------------------------------------------ Jogos do Metacritic sem produto na eShop BR
+// 1) jogos que faltam no índice brasileiro: procura na loja dos EUA e confirma o preço do Brasil na API oficial;
+// 2) expansões que o Metacritic lista como jogo: liga ao DLC da loja brasileira (só com nome idêntico).
+{
+  const scoredSlugs = new Set(Object.entries(cache).filter(([, c]) => c.t && !c.miss && hasScore(c)).map(([slug]) => slug));
+  const linkedSlugs = () => new Set(items.filter((x) => x.slug && x.kind !== 'u').map((x) => x.slug));
+  let linked = linkedSlugs();
+  const before = [...scoredSlugs].filter((s) => !linked.has(s)).length;
+  const check = [];
+  if (usCandidates?.length) {
+    for (const u of usCandidates) {
+      const slug = matcher(u);
+      if (slug && scoredSlugs.has(slug) && !linked.has(slug)) check.push(Object.assign(u, { slug, src: 'us' }));
+    }
+  }
+  const dlcCands = [];
+  for (const d of dlcItems) {
+    const slug = matcher(d, { exact: true });
+    if (slug && scoredSlugs.has(slug) && !linked.has(slug)) dlcCands.push(Object.assign(d, { slug }));
+  }
+  let addedUs = 0;
+  let addedDlc = 0;
+  if (check.length || dlcCands.length) {
+    let api2 = new Map();
+    try {
+      api2 = await eshop.fetchPrices([...check, ...dlcCands].map((x) => x.nsuid));
+    } catch (e) {
+      warn(`conferência de preços falhou: ${e.message}`);
+    }
+    for (const u of check) {
+      const a = api2.get(u.nsuid);
+      if (!a || a.reg === null) continue; // não é vendido no Brasil
+      u.reg = null;
+      u.sale = null;
+      u.buy = true;
+      if (applyPrice(u, api2)) {
+        items.push(u);
+        state.usOnly[u.nsuid] = { t: u.title, u: u.url, i: u.img, r: u.rd, p: u.plat, k: u.kind };
+        addedUs++;
+      }
+    }
+    linked = linkedSlugs();
+    for (const d of dlcCands) {
+      if (linked.has(d.slug)) continue;
+      if (applyPrice(d, api2)) {
+        items.push(d);
+        linked.add(d.slug);
+        addedDlc++;
+      }
+    }
+  }
+  linked = linkedSlugs();
+  const after = [...scoredSlugs].filter((s) => !linked.has(s)).length;
+  log(
+    `Jogos com nota sem produto na eShop BR: ${before} → ${after}` +
+      ` (+${addedUs} achados pela loja dos EUA de ${check.length} conferidos, +${addedDlc} expansões)`
+  );
+  diag.semProduto = { antes: before, depois: after, eua: { conferidos: check.length, aVenda: addedUs }, dlc: addedDlc };
+}
+
 // Limpa tentativas antigas para o estado não crescer sem limite.
 for (const [k, v] of Object.entries(state.tried)) if (now - Date.parse(v) > 45 * DAY) delete state.tried[k];
 
@@ -369,6 +487,7 @@ const games = items
       r: it.rd,
       k: it.kind === 'g' ? undefined : it.kind,
       s: it.slug && mcData[it.slug] ? it.slug : undefined,
+      x: it.buy === false && !prices[it.nsuid || it.oid] ? 1 : undefined, // na loja, mas fora de venda
     })
   )
   .sort((a, b) => (a.t < b.t ? -1 : a.t > b.t ? 1 : 0));

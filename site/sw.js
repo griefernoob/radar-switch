@@ -1,7 +1,7 @@
 /* Service worker do Radar Switch: funciona offline, atualiza em segundo plano e mostra notificações. */
 importScripts('js/shared.js');
 
-const VERSION = '1.1.1';
+const VERSION = '1.1.2';
 const SHELL = `radar-shell-${VERSION}`;
 const SHELL_FILES = [
   './',

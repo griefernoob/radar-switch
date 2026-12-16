@@ -1,6 +1,6 @@
 /* Radar Switch — app (ES module). Depende de js/shared.js (window.RS). */
 const RS = window.RS;
-const APP_VERSION = '1.1.1';
+const APP_VERSION = '1.1.2';
 
 // ------------------------------------------------------------------ utilidades
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -362,7 +362,7 @@ function priceLine(g, m) {
   const p = g.pr;
   if (!p) {
     const future = g.r && Date.parse(g.r) > Date.now();
-    return `<div class="pline"><span class="na">${future ? 'Em breve na eShop' : 'Sem preço na eShop'}</span></div>`;
+    return `<div class="pline"><span class="na">${g.x ? 'Fora de venda na eShop BR' : future ? 'Em breve na eShop' : 'Sem preço na eShop'}</span></div>`;
   }
   const tracked = state.meta && state.meta.since && Date.now() - Date.parse(state.meta.since) > 30 * 864e5;
   if (p.sale !== null) {
@@ -389,6 +389,7 @@ function card(vm) {
   if (vm.owned) extra.push('<span class="tag ownt">Já possuo</span>');
   if (vm.kind === 'u') extra.push('<span class="tag">Pacote de melhoria</span>');
   else if (vm.kind === 'b') extra.push('<span class="tag">Pacote</span>');
+  else if (vm.kind === 'd') extra.push('<span class="tag">Conteúdo extra</span>');
   if (vm.endTxt) extra.push(`<span class="tag">${esc(vm.endTxt)}</span>`);
   const dim = vm.owned && state.prefs.ownedMode === 'dim' && state.tab !== 'carrinho';
   return `<article class="card${dim ? ' owned' : ''}" data-open="${esc(vm.key)}">
@@ -828,10 +829,12 @@ function openDetails(key) {
 ${g.r ? `<dt>Lançamento</dt><dd>${fmtDate(g.r)}</dd>` : ''}</dl>
 <h4>Evolução do preço</h4><div id="priceChart" class="chart-box">${state.chartCache.get(g.n) || '<p class="note">Carregando histórico…</p>'}</div></div>`;
     } else {
-      price = `<div class="section"><h3>Preço na eShop Brasil</h3><p class="note">Sem preço no momento (pré-venda ainda não aberta ou fora de venda).</p></div>`;
+      price = `<div class="section"><h3>Preço na eShop Brasil</h3><p class="note">${
+        g.x ? 'O jogo aparece na loja brasileira, mas não está à venda no momento.' : 'Sem preço no momento (pré-venda ainda não aberta ou fora de venda).'
+      }</p></div>`;
     }
   } else if (m) {
-    price = `<div class="section"><h3>Preço na eShop Brasil</h3><p class="note">Não encontrado na eShop brasileira. Pode estar só em mídia física, ter outro nome na loja ou não ser vendido no Brasil.</p></div>`;
+    price = `<div class="section"><h3>Preço na eShop Brasil</h3><p class="note">Não está à venda na eShop Brasil. A conferência usa o catálogo da loja brasileira e, pelo código de cada jogo, a loja dos EUA com a tabela oficial de preços do Brasil. Pode estar só em mídia física ou ter saído de venda.</p></div>`;
   }
 
   let scores = '';
@@ -880,7 +883,7 @@ ${table}${m.x ? '<p class="note">Dados preliminares: as notas por plataforma che
 
   showSheet(`<div class="grab"><button class="icon-btn" data-action="close-sheet" aria-label="Fechar">${ICON.close}</button></div>
 ${hero ? `<img class="hero${g ? '' : ' square'}" src="${esc(hero)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}
-<div class="sheet-body"><h2>${esc(title)}</h2><div class="sub">${platBadges(g ? g.p : m.on)}${g && g.k === 'u' ? '<span class="tag">Pacote de melhoria</span>' : ''}${owned ? '<span class="tag ownt">Já possuo</span>' : ''}</div>
+<div class="sheet-body"><h2>${esc(title)}</h2><div class="sub">${platBadges(g ? g.p : m.on)}${g && g.k === 'u' ? '<span class="tag">Pacote de melhoria</span>' : ''}${g && g.k === 'd' ? '<span class="tag">Conteúdo extra</span>' : ''}${owned ? '<span class="tag ownt">Já possuo</span>' : ''}</div>
 ${acts}${links}${price}${scores}${otherList}${target}</div>`);
   if (g && g.pr && !state.chartCache.has(g.n)) fillPriceChart(g);
 }

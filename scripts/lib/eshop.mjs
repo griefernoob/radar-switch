@@ -7,6 +7,8 @@ const APP_ID = 'U3B6GR4UA3';
 const KEYS = [process.env.ALGOLIA_KEY, 'a29c6927638bfd8cee23993e51e721c9'].filter(Boolean);
 const ALGOLIA = process.env.ALGOLIA_BASE || `https://${APP_ID.toLowerCase()}-dsn.algolia.net`;
 export const INDEX = process.env.ESHOP_INDEX || 'store_game_pt_br';
+// Loja dos EUA: mesmos códigos (nsuid) das Américas; usada para achar jogos que faltam no índice brasileiro.
+export const US_INDEX = process.env.ESHOP_US_INDEX || 'store_game_en_us';
 const PRICE_API = process.env.NINTENDO_PRICE_BASE || 'https://api.ec.nintendo.com';
 const CAP = 1000; // limite de resultados por consulta do Algolia
 
@@ -47,23 +49,53 @@ export async function algolia(index, params) {
 }
 
 const priceFilter = (lo, hi) => [`price.regPrice>=${lo}`, `price.regPrice<${hi}`];
+const and = (a, b) => (a && b ? `(${a}) AND (${b})` : a || b || '');
+
+// Divisões por faceta para quando um mesmo preço (ex.: grátis) tem mais de 1000 itens.
+const FACET_SPLITS = [
+  ['platform:"Nintendo Switch"', 'platform:"Nintendo Switch 2"', 'NOT platform:"Nintendo Switch" AND NOT platform:"Nintendo Switch 2"'],
+  ['dlcType:"Individual"', 'NOT dlcType:"Individual"'],
+  ['hasDlc:true', 'NOT hasDlc:true'],
+];
 
 /**
- * Percorre o índice inteiro contornando o limite de 1000 resultados:
- * divide por faixas de preço (price.regPrice) até cada faixa caber numa consulta.
+ * Percorre um índice inteiro contornando o limite de 1000 resultados por consulta:
+ * divide por faixas de preço (price.regPrice) e, quando não dá mais, por facetas.
+ * Usa distinct: false — com o padrão do índice, centenas de produtos ficam escondidos.
+ * Itens sem preço numérico (ex.: jogos fora de venda) vêm pela marca "não comprável".
  */
-export async function crawlCatalog({ filters = '' } = {}) {
+export async function crawlCatalog({ index = INDEX, filters = '', label = 'eShop' } = {}) {
   const seen = new Map();
   const add = (hits) => {
     for (const h of hits || []) if (h && h.objectID && !seen.has(h.objectID)) seen.set(h.objectID, h);
   };
-  const count = async (numericFilters, index = INDEX) =>
-    (await algolia(index, { hitsPerPage: 0, filters, numericFilters })).nbHits ?? 0;
-  const fetchAll = async (numericFilters, index = INDEX) =>
-    (await algolia(index, { hitsPerPage: CAP, filters, numericFilters, attributesToHighlight: [], attributesToSnippet: [] })).hits || [];
+  const base = { distinct: false, attributesToHighlight: [], attributesToSnippet: [] };
+  const count = async (numericFilters, f = filters, idx = index) =>
+    (await algolia(idx, { ...base, hitsPerPage: 0, filters: f, numericFilters })).nbHits ?? 0;
+  const fetchAll = async (numericFilters, f = filters, idx = index) =>
+    (await algolia(idx, { ...base, hitsPerPage: CAP, filters: f, numericFilters })).hits || [];
+
+  // Partição recursiva por facetas; no fim, se ainda não couber, junta ordenações diferentes.
+  async function byFacets(numericFilters, f, depth = 0, known = null) {
+    const n = known ?? (await count(numericFilters, f));
+    if (!n) return;
+    if (n <= CAP) return add(await fetchAll(numericFilters, f));
+    if (depth >= FACET_SPLITS.length) {
+      warn(`${label}: ${n} itens não cabem numa consulta (${f}); usando ordenações alternativas.`);
+      for (const idx of [index, `${index}_title_asc`, `${index}_title_des`, `${index}_release_des`]) {
+        try {
+          add(await fetchAll(numericFilters, f, idx));
+        } catch (e) {
+          warn(`índice ${idx}: ${e.message}`);
+        }
+      }
+      return;
+    }
+    for (const part of FACET_SPLITS[depth]) await byFacets(numericFilters, and(f, part), depth + 1);
+  }
 
   const total = await count([]);
-  log(`eShop: ${total} itens no índice${filters ? ` (${filters})` : ''}`);
+  log(`${label}: ${total} itens no índice${filters ? ` (${filters})` : ''}`);
   if (total <= CAP) {
     add(await fetchAll([]));
     return [...seen.values()];
@@ -91,7 +123,7 @@ export async function crawlCatalog({ filters = '' } = {}) {
       add(hits);
       if (hits.length < n && hits.length < cap && hi - lo > 0.011) {
         cap = Math.max(50, hits.length);
-        warn(`eShop: o índice entrega no máximo ${cap} itens por consulta; dividindo as faixas de preço.`);
+        warn(`${label}: o índice entrega no máximo ${cap} itens por consulta; dividindo as faixas de preço.`);
         inRanges -= n;
         const mid = round2(lo + (hi - lo) / 2);
         queue.unshift([lo, mid], [mid, hi]);
@@ -99,15 +131,8 @@ export async function crawlCatalog({ filters = '' } = {}) {
       continue;
     }
     if (hi - lo <= 0.011) {
-      // Um único preço com mais de 1000 jogos: junta ordenações diferentes.
-      warn(`eShop: ${n} itens com o mesmo preço (R$ ${lo}). Usando ordenações alternativas.`);
-      for (const idx of [INDEX, `${INDEX}_title_asc`, `${INDEX}_title_des`, `${INDEX}_release_des`]) {
-        try {
-          add(await fetchAll(nf, idx));
-        } catch (e) {
-          warn(`índice ${idx}: ${e.message}`);
-        }
-      }
+      log(`${label}: ${n} itens com o mesmo preço (${lo}); dividindo por plataforma e tipo.`);
+      await byFacets(nf, filters, 0, n);
       continue;
     }
     inRanges -= n; // será recontado nas metades
@@ -115,23 +140,25 @@ export async function crawlCatalog({ filters = '' } = {}) {
     queue.unshift([lo, mid], [mid, hi]);
   }
 
-  // Itens sem preço (ex.: pré-lançamentos) não entram em nenhuma faixa numérica.
+  // Itens sem preço numérico (fora de venda, pré-lançamentos) não entram em nenhuma faixa.
   const missing = total - inRanges;
   if (missing > 0) {
-    log(`eShop: ${missing} itens sem preço numérico; buscando separadamente`);
-    const extra = filters ? `(${filters}) AND NOT price.regPrice:0 TO 10000000` : 'NOT price.regPrice:0 TO 10000000';
+    const before = seen.size;
     try {
-      add((await algolia(INDEX, { hitsPerPage: CAP, filters: extra, attributesToHighlight: [] })).hits);
+      await byFacets(['eshopDetails.isPurchasable=0'], filters);
     } catch (e) {
-      warn(`consulta de itens sem preço falhou: ${e.message}`);
+      warn(`${label}: consulta de itens não compráveis falhou: ${e.message}`);
     }
-    try {
-      add(await fetchAll([], `${INDEX}_release_des`));
-    } catch (e) {
-      warn(`índice por lançamento indisponível: ${e.message}`);
+    for (const a of ['Em breve', 'Reserve', 'Coming soon', 'Pre-order']) {
+      try {
+        await byFacets([], and(filters, `availability:"${a}"`));
+      } catch {
+        /* faceta inexistente neste índice */
+      }
     }
+    log(`${label}: ${missing} itens sem preço numérico; ${seen.size - before} coletados à parte`);
   }
-  log(`eShop: ${seen.size} itens coletados (${requests} consultas ao Algolia)`);
+  log(`${label}: ${seen.size} itens coletados (${requests} consultas ao Algolia até agora)`);
   return [...seen.values()];
 }
 
@@ -177,19 +204,26 @@ export function compactImage(img, nsuid) {
 function compactUrl(url) {
   if (!url) return '';
   const u = String(url).replace(/^https?:\/\/www\.nintendo\.com/, '');
-  const m = u.match(/^\/pt-br\/store\/products\/([^?#]+?)\/?$/);
+  const m = u.match(/^(?:\/[a-z]{2}-[a-z]{2})?(?:\/us)?\/store\/products\/([^?#/]+)\/?$/);
   return m ? m[1] : u;
 }
 
 const DLC_TITLE = /\b(dlc|season pass|passe de temporada|expansion pass|passe de expans[aã]o|pacote de expans[aã]o|soundtrack|trilha sonora|moedas|coins|gems|gemas|currency|costume|skin|outfit|traje)\b/i;
 const UPGRADE_TITLE = /(pacote de melhoria|pacote de upgrade|upgrade pack|nintendo switch 2 edition upgrade)/i;
 
+const BUNDLE_TITLE = /\b(bundle|pacote|pack|collection|cole[cç][aã]o|trilogy|trilogia|set|conjunto|double|duplo|duo)\b/i;
+
 export function classify(hit) {
   const tl = (hit.topLevelFilters || []).map(String);
   const t = String(hit.title || '');
   if (tl.includes(LABEL.upgrade) || UPGRADE_TITLE.test(t)) return 'u';
-  const dlcType = hit.dlcType || hit.dlc_type;
-  if (tl.includes(LABEL.dlc) || (dlcType && String(dlcType).toLowerCase() !== 'none')) return 'd';
+  const dlcType = String(hit.dlcType || hit.dlc_type || '').toLowerCase();
+  // "ROM Bundle" traz o jogo: é como a loja vende edições ("Edição Padrão", "Deluxe Edition") e pacotes de jogos.
+  // Vários jogos só existem à venda assim (ex.: Tony Hawk's Pro Skater 3 + 4, Call of Duty, Just Dance).
+  if (dlcType === 'rom bundle') return BUNDLE_TITLE.test(t) ? 'b' : 'g';
+  if (dlcType && dlcType !== 'none') return 'd'; // DLC avulso, passe de expansão, pacote de DLC
+  if (hit.eshopDetails?.productType === 'ADD_ON_CONTENT') return 'd';
+  if (tl.includes(LABEL.dlc)) return 'd';
   const cat = String(hit.topLevelCategory || hit.topLevelCategoryCode || hit.productType || '').toLowerCase();
   if (/dlc|add[- ]?on|conte[uú]do/.test(cat)) return 'd';
   if (DLC_TITLE.test(t) && !/\b(edition|edi[cç][aã]o|bundle|pacote)\b/i.test(t)) return 'd';
@@ -218,7 +252,7 @@ export function normalizeHit(hit) {
     oid: String(hit.objectID),
     nsuid,
     title: cleanTitle(hit.title),
-    url: compactUrl(hit.url),
+    url: hit.urlKey ? String(hit.urlKey) : compactUrl(hit.url),
     plat: platformFlags(hit),
     img: compactImage(rawImage(hit), nsuid),
     rd: dateOnly(hit.releaseDate || hit.releaseDateDisplay),
@@ -226,6 +260,7 @@ export function normalizeHit(hit) {
     reg,
     sale,
     dealFlag: tl.includes(LABEL.deals) || sale !== null,
+    buy: hit.eshopDetails ? hit.eshopDetails.isPurchasable !== false : true,
     pub: cleanTitle(hit.softwarePublisher || hit.publishers?.[0] || ''),
   };
 }
