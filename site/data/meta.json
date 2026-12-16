@@ -3,8 +3,8 @@
   "cv": "fc803b5731d0",
   "pv": "ed8a60d549c8",
   "hv": "046c37380f2d",
-  "updatedAt": "2026-12-16T01:15:50.400Z",
-  "pricesAt": "2026-12-16T01:15:50.400Z",
+  "updatedAt": "2026-12-16T01:28:41.865Z",
+  "pricesAt": "2026-12-16T01:28:41.865Z",
   "catalogAt": "2026-12-16T01:15:50.400Z",
   "mcListsAt": "2026-12-16T00:21:46.949Z",
   "counts": {
@@ -21,5 +21,5 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "since": "2026-12-15",
-  "run": 14
+  "run": 15
 }
