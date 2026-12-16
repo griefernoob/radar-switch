@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-16T00:12:29.035Z",
-  "segundos": 50,
+  "at": "2026-12-16T00:15:22.523Z",
+  "segundos": 90,
   "contagens": {
     "eshop": 20712,
     "deals": 3126,
-    "scored": 2505,
-    "matched": 2382,
-    "detailed": 2505,
-    "detailedV2": 2505
+    "scored": 2549,
+    "matched": 2428,
+    "detailed": 2549,
+    "detailedV2": 2549
   },
   "fontes": {
     "eshop": "ok",
@@ -16,7 +16,7 @@
     "metacritic": "ok"
   },
   "algoliaRequests": 586,
-  "metacriticRequests": 102,
+  "metacriticRequests": 109,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -148,19 +148,19 @@
       "isOnlyDlc": true
     },
     "priceApi": {
-      "title_id": 70010000115831,
+      "title_id": 70010000088586,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 15,99",
+        "amount": "R$ 19,99",
         "currency": "BRL",
-        "raw_value": "15.99"
+        "raw_value": "19.99"
       },
       "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-12-10T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "start_datetime": "2026-12-11T08:00:00Z",
+        "end_datetime": "2027-01-02T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -172,19 +172,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000115831,
+      "title_id": 70010000088586,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 15,99",
+        "amount": "R$ 19,99",
         "currency": "BRL",
-        "raw_value": "15.99"
+        "raw_value": "19.99"
       },
       "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-12-10T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "start_datetime": "2026-12-11T08:00:00Z",
+        "end_datetime": "2027-01-02T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -196,17 +196,17 @@
       }
     },
     "mcProduct": {
-      "id": 1300759433,
+      "id": 1300748014,
       "type": "game-title",
       "typeId": 13,
-      "title": "Hot Spring Beauties Japanese Inn Date Memory",
-      "slug": "hot-spring-beauties-japanese-inn-date-memory",
+      "title": "99% Can't Spot It! Common Sense Battle",
+      "slug": "99-cant-spot-it-common-sense-battle",
       "mustPlay": false,
       "premiereYear": 2026,
-      "description": "Memorize the perfect ryokan moment! A quick photo memory challenge How many details can you remember?\r\n\r\nTake a good look at photos set in a relaxing Japanese hot spring inn and try to remember every detail before time runs out!\r\n\r\nFrom ope…",
+      "description": "I'm sure I know this\" is exactly where you slip. Can you spot the real thing among four images?\r\n\r\nDo you know which fruit a cashew grows on — and where?\r\n\r\nThe moment you think \"that's just common sense\" is the most dangerous one.\r\nThe mor…",
       "platform": "Nintendo Switch",
       "criticScoreSummary": {
-        "url": "/game/hot-spring-beauties-japanese-inn-date-memory/critic-reviews/",
+        "url": "/game/99-cant-spot-it-common-sense-battle/critic-reviews/",
         "max": 100,
         "score": null,
         "normalizedScore": null,
@@ -216,8 +216,8 @@
         "negativeCount": null,
         "sentiment": null
       },
-      "releaseDate": "2026-10-29",
-      "releaseDateText": "2026-10-29",
+      "releaseDate": "2026-07-16",
+      "releaseDateText": "2026-07-16",
       "production": {
         "companies": [
           {
@@ -240,8 +240,8 @@
       },
       "images": [
         {
-          "id": "6-1-1277163-52",
-          "filename": "6-1-1277163-52.jpg",
+          "id": "6-1-1257454-52",
+          "filename": "6-1-1257454-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -254,17 +254,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 1600,
-          "height": 900,
+          "width": 1024,
+          "height": 1024,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1277163-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-1257454-52.jpg",
           "mediaType": null,
           "provider": "6"
         },
         {
-          "id": "6-1-1277163-52",
-          "filename": "6-1-1277163-52.jpg",
+          "id": "6-1-1257454-52",
+          "filename": "6-1-1257454-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -277,11 +277,11 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 1600,
-          "height": 900,
+          "width": 1024,
+          "height": 1024,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1277163-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-1257454-52.jpg",
           "mediaType": null,
           "provider": "6"
         }
@@ -289,11 +289,11 @@
       "video": null,
       "genres": [
         {
-          "id": 2300751314,
-          "name": "Puzzle"
+          "id": 2300739925,
+          "name": "Trivia"
         }
       ],
-      "rating": "T",
+      "rating": "E",
       "countries": [
         "North America",
         "Japan",
@@ -304,7 +304,7 @@
           "id": 1500000124,
           "name": "Nintendo Switch",
           "criticScoreSummary": {
-            "url": "/game/hot-spring-beauties-japanese-inn-date-memory/critic-reviews/?platform=nintendo-switch",
+            "url": "/game/99-cant-spot-it-common-sense-battle/critic-reviews/?platform=nintendo-switch",
             "max": 100,
             "score": null,
             "normalizedScore": null,
@@ -314,25 +314,25 @@
             "negativeCount": null,
             "sentiment": null
           },
-          "relatedGameId": 1400944011,
+          "relatedGameId": 1400928179,
           "isLeadPlatform": true,
-          "releaseDate": "2026-10-29",
+          "releaseDate": "2026-07-16",
           "slug": "nintendo-switch"
         }
       ],
       "gameTaxonomy": {
         "franchises": [],
         "family": {
-          "id": 1200751314,
-          "name": "Hot Spring Beauties Japanese Inn Date Memory"
+          "id": 1200739925,
+          "name": "99% Can't Spot It! Common Sense Battle"
         },
         "title": {
-          "id": 1300759433,
-          "name": "Hot Spring Beauties Japanese Inn Date Memory"
+          "id": 1300748014,
+          "name": "99% Can't Spot It! Common Sense Battle"
         },
         "game": {
-          "id": 1400944011,
-          "name": "Hot Spring Beauties Japanese Inn Date Memory"
+          "id": 1400928179,
+          "name": "99% Can't Spot It! Common Sense Battle"
         },
         "platform": {
           "id": 1500000124,
@@ -341,7 +341,7 @@
       }
     },
     "mcUser": {
-      "id": "1400944011",
+      "id": "1400928183",
       "max": 10,
       "score": 0,
       "reviewCount": 0,
@@ -349,10 +349,10 @@
       "neutralCount": 0,
       "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/hot-spring-beauties-japanese-inn-date-memory/user-reviews/?platform=nintendo-switch"
+      "url": "/game/detective-mind-training-mystery-choices/user-reviews/?platform=nintendo-switch"
     },
     "mcUserPlatform": {
-      "id": "1400955811",
+      "id": "1400916316",
       "max": 10,
       "score": 0,
       "reviewCount": 0,
@@ -360,26 +360,26 @@
       "neutralCount": 0,
       "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/toycrafter/user-reviews/?platform=nintendo-switch"
+      "url": "/game/tilt-it-golf/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [
-    "00:12:33 eShop EUA: 1153 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (dlcType:\"Individual\")) AND (hasDlc:true)); usando ordenações alternativas.",
-    "00:12:34 eShop EUA: 1543 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (dlcType:\"Individual\")) AND (hasDlc:true)); usando ordenações alternativas.",
-    "00:12:35 eShop EUA: 1295 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (dlcType:\"Individual\")) AND (hasDlc:true)); usando ordenações alternativas.",
-    "00:12:36 eShop EUA: 1010 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (dlcType:\"Individual\")) AND (hasDlc:true)); usando ordenações alternativas.",
-    "00:12:36 eShop EUA: 2361 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (NOT dlcType:\"Individual\")) AND (NOT hasDlc:true)); usando ordenações alternativas.",
-    "00:12:38 eShop EUA: 1440 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (NOT dlcType:\"Individual\")) AND (NOT hasDlc:true)); usando ordenações alternativas.",
-    "00:12:39 eShop EUA: 2664 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (NOT dlcType:\"Individual\")) AND (NOT hasDlc:true)); usando ordenações alternativas.",
-    "00:12:40 eShop EUA: 1800 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (NOT dlcType:\"Individual\")) AND (NOT hasDlc:true)); usando ordenações alternativas.",
-    "00:12:41 eShop EUA: 2016 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (NOT dlcType:\"Individual\")) AND (NOT hasDlc:true)); usando ordenações alternativas."
+    "00:15:30 eShop EUA: 1153 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (dlcType:\"Individual\")) AND (hasDlc:true)); usando ordenações alternativas.",
+    "00:15:32 eShop EUA: 1543 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (dlcType:\"Individual\")) AND (hasDlc:true)); usando ordenações alternativas.",
+    "00:15:33 eShop EUA: 1295 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (dlcType:\"Individual\")) AND (hasDlc:true)); usando ordenações alternativas.",
+    "00:15:35 eShop EUA: 1010 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (dlcType:\"Individual\")) AND (hasDlc:true)); usando ordenações alternativas.",
+    "00:15:36 eShop EUA: 2361 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (NOT dlcType:\"Individual\")) AND (NOT hasDlc:true)); usando ordenações alternativas.",
+    "00:15:39 eShop EUA: 1440 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (NOT dlcType:\"Individual\")) AND (NOT hasDlc:true)); usando ordenações alternativas.",
+    "00:15:41 eShop EUA: 2664 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (NOT dlcType:\"Individual\")) AND (NOT hasDlc:true)); usando ordenações alternativas.",
+    "00:15:42 eShop EUA: 1800 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (NOT dlcType:\"Individual\")) AND (NOT hasDlc:true)); usando ordenações alternativas.",
+    "00:15:44 eShop EUA: 2016 itens não cabem numa consulta (((platform:\"Nintendo Switch\") AND (NOT dlcType:\"Individual\")) AND (NOT hasDlc:true)); usando ordenações alternativas."
   ],
   "semProduto": {
-    "antes": 775,
+    "antes": 742,
     "depois": 736,
     "eua": {
-      "conferidos": 585,
-      "aVenda": 35
+      "conferidos": 549,
+      "aVenda": 0
     },
     "dlc": 6
   }
