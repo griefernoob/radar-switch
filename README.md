@@ -20,7 +20,7 @@ compara preços e envia push         ──────────────�
 - **Detalhes** (toque em qualquer cartão): comparação das notas por versão com o selo, distribuição das avaliações (positivas, mistas e negativas) de críticos e usuários, gráfico da evolução do preço, botões para a Nintendo eShop BR e o Metacritic e o botão **Compartilhar** (abre o menu do Android para mandar preço, desconto e notas pelo WhatsApp).
 - **Adquiridos**: marque com ✓ os jogos que você tem. Eles vão para a aba Adquiridos, que soma quanto a coleção custaria hoje (com as promoções em vigor) e sem descontos. Nas outras listas ficam esmaecidos ou ocultos (você escolhe) e saem dos alertas.
 - **Pré-venda**: na aba Promoções, o seletor "Pré-venda" lista os jogos em pré-venda na eShop Brasil, por data de lançamento.
-- **Lista de desejos**: fica salva no celular, com preço-alvo por jogo e a soma para comprar tudo agora. A soma pode incluir tudo, deixar as pré-vendas de fora ou mostrar só as pré-vendas.
+- **Lista de desejos**: fica salva no celular, com preço-alvo por jogo e a soma para comprar tudo agora. A soma pode incluir tudo, deixar as pré-vendas de fora ou mostrar só as pré-vendas, e dá para comparar com um orçamento.
 - **Backup em JSON**: exporta e importa desejos, jogos que você possui, preferências e o histórico de preços desses jogos (Ajustes → Backup).
 - **Temas**: automático, claro, escuro e **OLED** (preto absoluto em tudo, ideal para telas AMOLED).
 - **Atualização**: o servidor coleta a cada 2 horas; o app busca dados novos quando você abre e em segundo plano.

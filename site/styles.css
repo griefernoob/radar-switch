@@ -1567,3 +1567,23 @@ ol.steps code {
   font-size: 11px;
   color: var(--faint);
 }
+
+/* ---------- orçamento da lista de desejos ---------- */
+.budget-row {
+  margin-top: 12px;
+}
+.budget-bar {
+  height: 10px;
+  border-radius: 5px;
+  background: var(--card-2);
+  overflow: hidden;
+  margin-top: 12px;
+}
+.budget-bar i {
+  display: block;
+  height: 100%;
+  background: var(--good);
+}
+.budget-bar i.over {
+  background: var(--bad);
+}

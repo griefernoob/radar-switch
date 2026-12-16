@@ -1,6 +1,6 @@
 /* Radar Switch — app (ES module). Depende de js/shared.js (window.RS). */
 const RS = window.RS;
-const APP_VERSION = '1.2.1';
+const APP_VERSION = '1.2.2';
 
 // ------------------------------------------------------------------ utilidades
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -119,6 +119,7 @@ const state = {
   ownS: new Set(),
   notified: {},
   localHist: {},
+  budget: null, // orçamento da lista de desejos (opcional)
   histCache: new Map(),
   chartCache: new Map(),
   tab: 'metascore',
@@ -703,6 +704,32 @@ const gamesTxt = (n) => `${n} jogo${n === 1 ? '' : 's'}`;
 const missingNote = (s, what = 'Fora da soma') =>
   s.missing.length ? `<p class="note">${what} (sem preço na eShop BR): ${s.missing.map(esc).join(', ')}.</p>` : '';
 
+/** Orçamento: compara com o total que está sendo mostrado (tudo, sem pré-vendas ou só pré-vendas). */
+function budgetBlock(total, escopo) {
+  const b = state.budget;
+  let bar = '';
+  if (b) {
+    const used = Math.min(100, Math.round((100 * total) / b));
+    const diff = Math.round((b - total) * 100) / 100;
+    const what = { tudo: 'comprar tudo', sem: 'comprar os já lançados', so: 'comprar as pré-vendas' }[escopo] || 'comprar tudo';
+    bar = `<div class="budget-bar" role="img" aria-label="${used}% do orçamento"><i style="width:${used}%" class="${diff < 0 ? 'over' : ''}"></i></div>
+<p class="note">${
+      diff >= 0 ? `Para ${what}, sobram <b>${brl(diff)}</b> do orçamento de ${brl(b)}.` : `Para ${what}, passa <b>${brl(-diff)}</b> do orçamento de ${brl(b)}.`
+    }</p>`;
+  }
+  return `<div class="target-row budget-row"><input type="number" inputmode="decimal" min="0" step="1" placeholder="Orçamento (opcional), ex.: 300" value="${b ?? ''}" id="budgetInput" aria-label="Orçamento"><button class="btn small" data-action="save-budget">Salvar</button></div>
+${bar}`;
+}
+async function saveBudget() {
+  const el = $('#budgetInput');
+  if (!el) return;
+  const v = parseFloat(String(el.value).replace(',', '.')); // campo numérico: o valor já vem com ponto decimal
+  state.budget = v > 0 ? Math.round(v * 100) / 100 : null;
+  await RS.kv.set('budget', state.budget);
+  toast(state.budget ? `Orçamento: ${brl(state.budget)}` : 'Orçamento removido');
+  refreshList();
+}
+
 /** Soma da lista de desejos: tudo, sem as pré-vendas ou só as pré-vendas (escolha no topo da caixa). */
 function renderWishSummary(all) {
   const box = $('#sumBox');
@@ -744,6 +771,7 @@ ${
 }
 ${cur.soonest ? `<dt>Promoção que acaba antes</dt><dd>${esc(cur.soonest.t)} · ${fmtDate(cur.soonest.end, true)}</dd>` : ''}</dl>
 ${missingNote(sAll)}
+${budgetBlock(cur.total, escopo)}
 <div class="actions"><button class="btn wide" data-action="share-wish">${ICON.share} Compartilhar a lista</button></div>
 </div>`;
 }
@@ -1435,6 +1463,7 @@ async function buildBackup() {
     exportadoEm: new Date().toISOString(),
     desejos: state.wishlist,
     possuo: state.owned,
+    orcamento: state.budget,
     preferencias: { ...state.prefs, tema: readTheme(), alertas: state.settings },
     historicoDePrecos: history,
   };
@@ -1477,6 +1506,10 @@ async function importJSON(text) {
       }
     }
     await RS.kv.set(name, dst);
+  }
+  if (j.orcamento && !state.budget) {
+    state.budget = Number(j.orcamento) || null;
+    await RS.kv.set('budget', state.budget);
   }
   let pts = 0;
   for (const [n, h] of Object.entries(j.historicoDePrecos || {})) {
@@ -1720,6 +1753,7 @@ document.addEventListener('click', async (e) => {
       }
       return shareTextOut(lines.join('\n'));
     }
+    if (a === 'save-budget') return saveBudget();
     if (a === 'gen-push') {
       act.disabled = true;
       try {
@@ -1786,6 +1820,10 @@ document.addEventListener('change', async (e) => {
 });
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && state.sheetOpen) closeSheet();
+  if (e.key === 'Enter' && e.target.id === 'budgetInput') {
+    e.preventDefault();
+    saveBudget();
+  }
 });
 
 $('#btnSearch').addEventListener('click', () => (location.hash = '#buscar'));
@@ -1899,7 +1937,7 @@ setInterval(renderFresh, 60_000);
   route();
   registerSW();
   try {
-    const [s, w, n, p, c, o, h] = await Promise.all([
+    const [s, w, n, p, c, o, h, bg] = await Promise.all([
       RS.kv.get('settings'),
       RS.kv.get('wishlist'),
       RS.kv.get('notified'),
@@ -1907,6 +1945,7 @@ setInterval(renderFresh, 60_000);
       RS.kv.get('cart'),
       RS.kv.get('owned'),
       RS.kv.get('hist'),
+      RS.kv.get('budget'),
     ]);
     state.settings = { ...RS.DEFAULT_SETTINGS, ...(s || {}) };
     state.wishlist = w || {};
@@ -1914,6 +1953,7 @@ setInterval(renderFresh, 60_000);
     state.pushCfg = p || null;
     state.owned = o || {};
     state.localHist = h || {};
+    state.budget = Number(bg) > 0 ? Number(bg) : null;
     // A aba Carrinho saiu: o que estava nele passa para a lista de desejos.
     if (c && Object.keys(c).length) {
       for (const [k, e] of Object.entries(c)) if (!state.wishlist[k]) state.wishlist[k] = e;
