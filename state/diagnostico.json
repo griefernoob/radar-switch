@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-16T16:57:10.623Z",
-  "segundos": 31,
+  "at": "2026-12-16T18:59:24.154Z",
+  "segundos": 30,
   "contagens": {
-    "eshop": 20718,
-    "deals": 3103,
-    "scored": 2436,
-    "matched": 2313,
-    "detailed": 2645,
-    "detailedV2": 2645
+    "eshop": 20721,
+    "deals": 3284,
+    "scored": 2445,
+    "matched": 2326,
+    "detailed": 2683,
+    "detailedV2": 2683
   },
   "fontes": {
     "eshop": "ok",
@@ -15,7 +15,7 @@
     "metacritic": "ok"
   },
   "algoliaRequests": 170,
-  "metacriticRequests": 122,
+  "metacriticRequests": 116,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000075493,
+      "title_id": 70010000082814,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 19,99",
+        "amount": "R$ 15,00",
         "currency": "BRL",
-        "raw_value": "19.99"
+        "raw_value": "15"
       },
       "discount_price": {
-        "amount": "R$ 13,39",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "13.39",
-        "start_datetime": "2026-12-09T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-11-27T08:00:00Z",
+        "end_datetime": "2026-12-19T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000075493,
+      "title_id": 70010000082814,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 19,99",
+        "amount": "R$ 15,00",
         "currency": "BRL",
-        "raw_value": "19.99"
+        "raw_value": "15"
       },
       "discount_price": {
-        "amount": "R$ 13,39",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "13.39",
-        "start_datetime": "2026-12-09T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-11-27T08:00:00Z",
+        "end_datetime": "2026-12-19T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -234,43 +234,43 @@
       }
     },
     "mcProduct": {
-      "id": 1300628379,
+      "id": 1300716491,
       "type": "game-title",
       "typeId": 13,
-      "title": "Echo Weaver",
-      "slug": "echo-weaver",
+      "title": "Titanium Court",
+      "slug": "titanium-court",
       "mustPlay": false,
       "premiereYear": 2026,
-      "description": "Echo Weaver is a time loop metroidBRAINia where time is your best resource and secrets are your only upgrades. \r\n\r\nYou're the last of the Weavers, a remnant of a ruined society trapped in a glitching time loop. The Congregation set out to e…",
+      "description": "Welcome to Titanium Court! Table for one? You have a reservation I assume? You don’t!? Ah, I see. Just minding your own business before stumbling into a realm of magic and faeries, were you? Not to worry, happens all the time. Tell you what…",
       "platform": "PC",
       "criticScoreSummary": {
-        "url": "/game/echo-weaver/critic-reviews/",
+        "url": "/game/titanium-court/critic-reviews/",
         "max": 100,
-        "score": 81,
-        "normalizedScore": 81.2857,
-        "reviewCount": 6,
-        "positiveCount": 5,
-        "neutralCount": 0,
+        "score": 85,
+        "normalizedScore": 85.4211,
+        "reviewCount": 16,
+        "positiveCount": 11,
+        "neutralCount": 2,
         "negativeCount": 0,
         "sentiment": "Generally favorable"
       },
-      "releaseDate": "2026-10-08",
-      "releaseDateText": "2026-10-08",
+      "releaseDate": "2026-04-23",
+      "releaseDateText": "2026-04-23",
       "production": {
         "companies": [
           {
-            "id": 4000139299,
+            "id": 4000130266,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Moonlight Kids",
-            "url": "/company/moonlight-kids/"
+            "name": "AP Thomson",
+            "url": null
           },
           {
-            "id": 4000123366,
+            "id": 4000132400,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Akupara Games",
-            "url": "/company/akupara-games/"
+            "name": "Fellow Traveller",
+            "url": "/company/fellow-traveller/"
           }
         ],
         "officialSite": null,
@@ -278,8 +278,8 @@
       },
       "images": [
         {
-          "id": "7-1791504254",
-          "filename": "7-1791504254.jpg",
+          "id": "7-1776880976",
+          "filename": "7-1776880976.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -292,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 1495,
-          "height": 840,
+          "width": 460,
+          "height": 215,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1791504254.jpg",
+          "bucketPath": "/provider/7/2/7-1776880976.jpg",
           "mediaType": null,
           "provider": "7"
         },
         {
-          "id": "7-1791504266",
-          "filename": "7-1791504266.jpg",
+          "id": "7-1776880984",
+          "filename": "7-1776880984.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -315,11 +315,11 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 343,
-          "height": 521,
+          "width": 445,
+          "height": 590,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1791504266.jpg",
+          "bucketPath": "/provider/7/2/7-1776880984.jpg",
           "mediaType": null,
           "provider": "7"
         }
@@ -327,42 +327,41 @@
       "video": null,
       "genres": [
         {
-          "id": 2300620897,
-          "name": "Metroidvania"
+          "id": 2300708525,
+          "name": "Strategy"
         }
       ],
       "rating": null,
       "countries": [
         "North America",
-        "Japan",
         "Europe",
-        "… +2"
+        "Australia"
       ],
       "platforms": [
         {
           "id": 1500000019,
           "name": "PC",
           "criticScoreSummary": {
-            "url": "/game/echo-weaver/critic-reviews/?platform=pc",
+            "url": "/game/titanium-court/critic-reviews/?platform=pc",
             "max": 100,
-            "score": 81,
-            "normalizedScore": 81.2857,
-            "reviewCount": 6,
-            "positiveCount": 5,
-            "neutralCount": 0,
+            "score": 85,
+            "normalizedScore": 85.4211,
+            "reviewCount": 16,
+            "positiveCount": 11,
+            "neutralCount": 2,
             "negativeCount": 0,
             "sentiment": "Generally favorable"
           },
-          "relatedGameId": 1400757758,
+          "relatedGameId": 1400882872,
           "isLeadPlatform": true,
-          "releaseDate": "2026-10-08",
+          "releaseDate": "2026-04-23",
           "slug": "pc"
         },
         {
-          "id": 1500000129,
-          "name": "Xbox Series X",
+          "id": 1500000124,
+          "name": "Nintendo Switch",
           "criticScoreSummary": {
-            "url": "/game/echo-weaver/critic-reviews/?platform=xbox-series-x",
+            "url": "/game/titanium-court/critic-reviews/?platform=nintendo-switch",
             "max": 100,
             "score": null,
             "normalizedScore": null,
@@ -372,45 +371,45 @@
             "negativeCount": null,
             "sentiment": null
           },
-          "relatedGameId": 1400841654,
+          "relatedGameId": 1400961303,
           "isLeadPlatform": false,
-          "releaseDate": "2026-10-08",
-          "slug": "xbox-series-x"
+          "releaseDate": "2026-10-29",
+          "slug": "nintendo-switch"
         },
         {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2",
+          "id": 1500000112,
+          "name": "iOS (iPhone/iPad)",
           "criticScoreSummary": {
-            "url": "/game/echo-weaver/critic-reviews/?platform=nintendo-switch-2",
+            "url": "/game/titanium-court/critic-reviews/?platform=ios-iphoneipad",
             "max": 100,
             "score": null,
             "normalizedScore": null,
             "reviewCount": 2,
-            "positiveCount": 1,
-            "neutralCount": 1,
+            "positiveCount": 2,
+            "neutralCount": 0,
             "negativeCount": 0,
             "sentiment": null
           },
-          "relatedGameId": 1400841868,
+          "relatedGameId": 1400961301,
           "isLeadPlatform": false,
-          "releaseDate": "2026-10-08",
-          "slug": "nintendo-switch-2"
+          "releaseDate": "2026-10-29",
+          "slug": "ios-iphoneipad"
         },
         "… +2"
       ],
       "gameTaxonomy": {
         "franchises": [],
         "family": {
-          "id": 1200620897,
-          "name": "Echo Weaver"
+          "id": 1200708525,
+          "name": "Titanium Court"
         },
         "title": {
-          "id": 1300628379,
-          "name": "Echo Weaver"
+          "id": 1300716491,
+          "name": "Titanium Court"
         },
         "game": {
-          "id": 1400757758,
-          "name": "Echo Weaver"
+          "id": 1400882872,
+          "name": "Titanium Court"
         },
         "platform": {
           "id": 1500000019,
@@ -419,18 +418,18 @@
       }
     },
     "mcUser": {
-      "id": "1400927390",
+      "id": "1400882872",
       "max": 10,
-      "score": 9.6,
-      "reviewCount": 5,
-      "positiveCount": 5,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": "Universal acclaim",
-      "url": "/game/montabi/user-reviews/?platform=nintendo-switch-2"
+      "score": 6.1,
+      "reviewCount": 27,
+      "positiveCount": 15,
+      "neutralCount": 3,
+      "negativeCount": 9,
+      "sentiment": "Mixed or average",
+      "url": "/game/titanium-court/user-reviews/?platform=pc"
     },
     "mcUserPlatform": {
-      "id": "1400927391",
+      "id": "1400961303",
       "max": 10,
       "score": 0,
       "reviewCount": 0,
@@ -438,7 +437,7 @@
       "neutralCount": 0,
       "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/montabi/user-reviews/?platform=nintendo-switch"
+      "url": "/game/titanium-court/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
