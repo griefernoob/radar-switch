@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-16T09:11:58.138Z",
-  "segundos": 14,
+  "at": "2026-12-16T11:02:25.456Z",
+  "segundos": 45,
   "contagens": {
-    "eshop": 20707,
-    "deals": 3066,
-    "scored": 2402,
-    "matched": 2275,
-    "detailed": 2555,
-    "detailedV2": 2555
+    "eshop": 20718,
+    "deals": 3101,
+    "scored": 2420,
+    "matched": 2294,
+    "detailed": 2602,
+    "detailedV2": 2602
   },
   "fontes": {
     "eshop": "ok",
     "precos": "ok",
-    "metacritic": "indisponível (mantidos os dados anteriores)"
+    "metacritic": "ok"
   },
   "algoliaRequests": 170,
-  "metacriticRequests": 9,
+  "metacriticRequests": 129,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -232,6 +232,191 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300479650,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Nonograms Prophecy",
+      "slug": "nonograms-prophecy",
+      "mustPlay": false,
+      "premiereYear": null,
+      "description": "A well-known nonogram puzzle: figure out the positions of the filled pixels in a grid to complete a picture. Choose the small-sized puzzle for casual, instant fun or a bigger one for a serious challenge.\r\n",
+      "platform": "PC",
+      "criticScoreSummary": {
+        "url": "/game/nonograms-prophecy/critic-reviews/",
+        "max": 100,
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": null,
+        "positiveCount": null,
+        "neutralCount": null,
+        "negativeCount": null,
+        "sentiment": null
+      },
+      "releaseDate": null,
+      "releaseDateText": "TBA",
+      "production": {
+        "companies": [
+          {
+            "id": 4000139923,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "No Gravity Games",
+            "url": "/company/no-gravity-games/"
+          },
+          {
+            "id": 4000139923,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "No Gravity Games",
+            "url": "/company/no-gravity-games/"
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "6-1-658423-52",
+          "filename": "6-1-658423-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 460,
+          "height": 215,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-658423-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "6-1-658423-52",
+          "filename": "6-1-658423-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 460,
+          "height": 215,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-658423-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        }
+      ],
+      "video": null,
+      "genres": [
+        {
+          "id": 2300476318,
+          "name": "Logic Puzzle"
+        }
+      ],
+      "rating": null,
+      "countries": [
+        "North America",
+        "Europe"
+      ],
+      "platforms": [
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/nonograms-prophecy/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400534317,
+          "isLeadPlatform": true,
+          "releaseDate": null,
+          "slug": "pc"
+        },
+        {
+          "id": 1500000124,
+          "name": "Nintendo Switch",
+          "criticScoreSummary": {
+            "url": "/game/nonograms-prophecy/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400582872,
+          "isLeadPlatform": false,
+          "releaseDate": "2019-11-22",
+          "slug": "nintendo-switch"
+        }
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200476318,
+          "name": "Nonograms Prophecy"
+        },
+        "title": {
+          "id": 1300479650,
+          "name": "Nonograms Prophecy"
+        },
+        "game": {
+          "id": 1400534317,
+          "name": "Nonograms Prophecy"
+        },
+        "platform": {
+          "id": 1500000019,
+          "name": "PC"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400534317",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 1,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 1,
+      "sentiment": null,
+      "url": "/game/nonograms-prophecy/user-reviews/?platform=pc"
+    },
+    "mcUserPlatform": {
+      "id": "1400582872",
+      "max": 10,
+      "score": 5.4,
+      "reviewCount": 12,
+      "positiveCount": 5,
+      "neutralCount": 2,
+      "negativeCount": 5,
+      "sentiment": "Mixed or average",
+      "url": "/game/nonograms-prophecy/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
