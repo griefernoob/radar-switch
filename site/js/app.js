@@ -1,6 +1,6 @@
 /* Radar Switch — app (ES module). Depende de js/shared.js (window.RS). */
 const RS = window.RS;
-const APP_VERSION = '1.2.0';
+const APP_VERSION = '1.2.1';
 
 // ------------------------------------------------------------------ utilidades
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -66,14 +66,13 @@ const metaCls = (v) => (v === null || v === undefined ? 'none' : v >= 75 ? 'good
 const userCls = (v) => (v === null || v === undefined ? 'none' : v >= 7.5 ? 'good' : v >= 5 ? 'mixed' : 'bad');
 
 // ------------------------------------------------------------------ estado
-const TABS = ['metascore', 'userscore', 'promocoes', 'desejos', 'carrinho', 'adquiridos', 'ajustes', 'buscar'];
-const ALIAS = { criticos: 'metascore', usuarios: 'userscore' };
+const TABS = ['metascore', 'userscore', 'promocoes', 'desejos', 'adquiridos', 'ajustes', 'buscar'];
+const ALIAS = { criticos: 'metascore', usuarios: 'userscore', carrinho: 'desejos' };
 const DEFAULT_FILTERS = {
   metascore: { plat: 'ambos', min: 10, ajuste: false, eshop: false, promo: false, q: '' },
   userscore: { plat: 'ambos', min: 50, ajuste: false, eshop: false, promo: false, q: '' },
   promocoes: { modo: 'ofertas', plat: 'ambos', ordem: 'desconto', ordemPre: 'lancamento', minMeta: 0, max: 0, nota: true, melhoria: true, q: '' },
   desejos: { ordem: 'promo', escopo: 'tudo', q: '' },
-  carrinho: { q: '' },
   adquiridos: { ordem: 'nome', q: '' },
   buscar: { q: '' },
 };
@@ -115,11 +114,9 @@ const state = {
   settings: { ...RS.DEFAULT_SETTINGS },
   prefs: { ...DEFAULT_PREFS, ...readLS('rs-prefs', {}) },
   wishlist: {},
-  cart: {},
   owned: {},
   ownN: new Set(),
   ownS: new Set(),
-  budget: null,
   notified: {},
   localHist: {},
   histCache: new Map(),
@@ -344,7 +341,6 @@ function ownedRows() {
   const f = state.filters.adquiridos;
   return entryRows(state.owned, f).sort(ENTRY_SORTERS[f.ordem] || ENTRY_SORTERS.nome);
 }
-const cartRows = () => entryRows(state.cart, state.filters.carrinho).sort((a, b) => (a.w.at || '').localeCompare(b.w.at || ''));
 
 function searchRows() {
   const q = RS.norm(state.filters.buscar.q);
@@ -419,9 +415,6 @@ function actionButtons(vm) {
   const k = esc(vm.key);
   const wish = `<button class="act wish${state.wishlist[vm.key] ? ' on' : ''}" type="button" data-wish="${k}" aria-label="Lista de desejos">${ICON.heart}</button>`;
   const own = `<button class="act own${vm.owned ? ' on' : ''}" type="button" data-own="${k}" aria-label="Já possuo">${ICON.check}</button>`;
-  const ck = vm.cartKey || (vm.g ? `n:${vm.g.n}` : null);
-  const cart = ck ? `<button class="act cartb${state.cart[ck] ? ' on' : ''}" type="button" data-cart="${esc(ck)}" aria-label="${state.tab === 'carrinho' ? 'Tirar do carrinho' : 'Carrinho'}">${ICON.cart}</button>` : '';
-  if (state.tab === 'carrinho') return cart + wish;
   if (state.tab === 'adquiridos') return own; // tirar da coleção
   return wish + own; // inclusive na lista de desejos: coração (tirar da lista) e ✓ (já comprei)
 }
@@ -434,7 +427,7 @@ function card(vm) {
   else if (vm.kind === 'b') extra.push('<span class="tag">Pacote</span>');
   else if (vm.kind === 'd') extra.push('<span class="tag">Conteúdo extra</span>');
   if (vm.endTxt) extra.push(`<span class="tag">${esc(vm.endTxt)}</span>`);
-  const dim = vm.owned && state.prefs.ownedMode === 'dim' && state.tab !== 'carrinho' && state.tab !== 'adquiridos';
+  const dim = vm.owned && state.prefs.ownedMode === 'dim' && state.tab !== 'adquiridos';
   return `<article class="card${dim ? ' owned' : ''}" data-open="${esc(vm.key)}">
 <div class="cover">${vm.img ? `<img src="${esc(vm.img)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}${vm.rank ? `<span class="rank">${vm.rank}</span>` : ''}</div>
 <div class="main"><h3 class="title">${esc(vm.title)}</h3><div class="sub">${platBadges(vm.bits)}${vm.year ? `<span>${vm.year}</span>` : ''}${extra.join('')}</div>${priceLine(vm.g, vm.m)}</div>
@@ -484,8 +477,7 @@ function vmFromMc(m) {
 }
 function vmFromEntry(r) {
   const vm = r.g ? vmFromGame(r.g) : r.m ? vmFromMc(r.m) : { key: r.w.k, title: r.w.t, bits: 0, v: null };
-  if (state.tab === 'carrinho') vm.cartKey = r.w.k;
-  else vm.key = r.w.k;
+  vm.key = r.w.k;
   if (r.w.target) vm.endTxt = `alvo ${RS.money(r.w.target)}${vm.endTxt ? ' · ' + vm.endTxt : ''}`;
   return vm;
 }
@@ -611,7 +603,7 @@ function renderView() {
     view.innerHTML = state.meta && state.meta.status === 'pending' ? pendingScreen() : filtersFor(tab) + skeleton();
     return;
   }
-  const top = tab === 'desejos' ? `${wishBanner()}<div id="sumBox"></div>` : tab === 'carrinho' || tab === 'adquiridos' ? '<div id="sumBox"></div>' : '';
+  const top = tab === 'desejos' ? `${wishBanner()}<div id="sumBox"></div>` : tab === 'adquiridos' ? '<div id="sumBox"></div>' : '';
   view.innerHTML = `${filtersFor(tab)}${top}<div class="count-line" id="countLine"></div><div class="list" id="list"></div>`;
   refreshList();
   if (tab === 'buscar') setTimeout(() => $('.filters input')?.focus(), 50);
@@ -668,13 +660,6 @@ function refreshList() {
         Object.keys(state.owned).length ? 'Nada encontrado' : 'Nenhum jogo adquirido ainda',
         'Toque no ✓ de qualquer jogo (ou em "Já possuo" nos detalhes) para montar sua coleção e ver quanto ela vale.'
       );
-  } else if (tab === 'carrinho') {
-    const rows = cartRows();
-    renderCartSummary(rows);
-    cl.textContent = rows.length ? `${rows.length} jogo${rows.length > 1 ? 's' : ''} no carrinho` : '';
-    mountList(rows, vmFromEntry);
-    if (!rows.length)
-      $('#list').innerHTML = emptyMsg('Seu carrinho está vazio', 'Abra um jogo e toque em "Carrinho" para simular quanto custaria comprar agora.');
   } else if (tab === 'buscar') {
     const rows = searchRows();
     cl.textContent = RS.norm(f.q).length < 2 ? 'Digite pelo menos 2 letras' : `${rows.length} resultado${rows.length === 1 ? '' : 's'}`;
@@ -689,7 +674,7 @@ function wishBanner() {
   return `<div class="banner">${ICON.bell}<div class="grow"><b>Receba alertas de preço</b><br>Avisamos quando um jogo da lista entrar em promoção.</div><button class="btn small primary" data-action="enable-notif">Ativar</button></div>`;
 }
 
-// ------------------------------------------------------------------ somas (carrinho, desejos e coleção)
+// ------------------------------------------------------------------ somas (desejos e coleção)
 function sums(rows) {
   const s = { n: 0, total: 0, regular: 0, onSale: 0, missing: [], soonest: null };
   for (const r of rows) {
@@ -717,36 +702,6 @@ const pctOf = (part, whole) => (whole > 0 ? ` (${Math.round((100 * part) / whole
 const gamesTxt = (n) => `${n} jogo${n === 1 ? '' : 's'}`;
 const missingNote = (s, what = 'Fora da soma') =>
   s.missing.length ? `<p class="note">${what} (sem preço na eShop BR): ${s.missing.map(esc).join(', ')}.</p>` : '';
-
-function renderCartSummary(rows) {
-  const box = $('#sumBox');
-  if (!box) return;
-  if (!rows.length) {
-    box.innerHTML = '';
-    return;
-  }
-  const s = sums(rows);
-  const budget = state.budget;
-  let budgetHTML = '';
-  if (budget) {
-    const used = Math.min(100, Math.round((100 * s.total) / budget));
-    const diff = budget - s.total;
-    budgetHTML = `<div class="budget-bar"><i style="width:${used}%" class="${diff < 0 ? 'over' : ''}"></i></div><p class="note">${
-      diff >= 0 ? `Sobram <b>${brl(diff)}</b> do orçamento.` : `Passa <b>${brl(-diff)}</b> do orçamento.`
-    }</p>`;
-  }
-  box.innerHTML = `<div class="section cart-sum">
-<div class="cart-total"><span>Total se comprar agora</span><b>${brl(s.total)}</b></div>
-<dl class="kv"><dt>Preço normal somado</dt><dd>${brl(s.regular)}</dd>
-<dt>Você economiza</dt><dd class="save">${brl(s.save)}${pctOf(s.save, s.regular)}</dd>
-<dt>Em promoção</dt><dd>${s.onSale} de ${s.n}</dd>
-${s.soonest ? `<dt>Promoção que acaba antes</dt><dd>${esc(s.soonest.t)} · ${fmtDate(s.soonest.end, true)}</dd>` : ''}</dl>
-${missingNote(s)}
-<div class="target-row"><input type="number" inputmode="decimal" min="0" step="1" placeholder="Orçamento (opcional), ex.: 300" value="${budget ?? ''}" id="budgetInput"><button class="btn small" data-action="save-budget">Salvar</button></div>
-${budgetHTML}
-<div class="actions"><button class="btn" data-action="share-cart">${ICON.share} Compartilhar</button><button class="btn" data-action="clear-cart">${ICON.trash} Esvaziar</button></div>
-</div>`;
-}
 
 /** Soma da lista de desejos: tudo, sem as pré-vendas ou só as pré-vendas (escolha no topo da caixa). */
 function renderWishSummary(all) {
@@ -959,12 +914,10 @@ function openDetails(key) {
   const others = slug ? (state.idx.bySlug.get(slug) || []).filter((x) => x !== g) : [];
   const owned = isOwned(g, m);
   const inWish = !!state.wishlist[k];
-  const inCart = g ? !!state.cart[`n:${g.n}`] : false;
   state.sheetKey = k;
 
   const acts = `<div class="dact">
 <button class="dbtn${inWish ? ' on' : ''}" data-wish="${esc(k)}" data-in-sheet="1">${ICON.heart}<span>${inWish ? 'Na lista' : 'Desejos'}</span></button>
-<button class="dbtn${inCart ? ' on' : ''}" ${g ? `data-cart="n:${esc(g.n)}"` : 'disabled'} data-in-sheet="1">${ICON.cart}<span>${inCart ? 'No carrinho' : 'Carrinho'}</span></button>
 <button class="dbtn${owned ? ' on' : ''}" data-own="${esc(k)}" data-in-sheet="1">${ICON.check}<span>${owned ? 'Já possuo' : 'Já possuo?'}</span></button>
 <button class="dbtn" data-action="share" data-key="${esc(k)}">${ICON.share}<span>Compartilhar</span></button>
 </div>`;
@@ -1132,7 +1085,7 @@ async function shareTextOut(text) {
   a.remove();
 }
 
-// ------------------------------------------------------------------ desejos, carrinho, já possuo
+// ------------------------------------------------------------------ desejos e já possuo
 function entryFor(key) {
   const { g, m } = resolve(key);
   if (key.startsWith('n:') && g) return { k: key, n: g.n, s: g.s, t: g.t, at: new Date().toISOString() };
@@ -1142,12 +1095,9 @@ function entryFor(key) {
 function rerenderAfterChange(key) {
   updateBadges();
   if ($('.sheet') && state.sheetKey) openDetails(state.sheetKey);
-  if (['desejos', 'carrinho'].includes(state.tab) || (hideOwned() && state.tab !== 'ajustes')) refreshList();
-  else {
-    // atualiza só os botões dos cartões visíveis
-    $$(`[data-wish="${CSS.escape(key)}"]`).forEach((b) => b.classList.toggle('on', !!state.wishlist[key]));
-    $$(`[data-cart="${CSS.escape(key)}"]`).forEach((b) => b.classList.toggle('on', !!state.cart[key]));
-  }
+  if (state.tab === 'desejos' || (hideOwned() && state.tab !== 'ajustes')) refreshList();
+  // nas outras abas, só os botões dos cartões visíveis mudam
+  else $$(`[data-wish="${CSS.escape(key)}"]`).forEach((b) => b.classList.toggle('on', !!state.wishlist[key]));
 }
 
 async function toggleWish(key) {
@@ -1179,22 +1129,6 @@ async function toggleWish(key) {
   } else if (added) toast('Adicionado à lista de desejos ❤️');
 }
 
-async function toggleCart(key) {
-  if (state.cart[key]) {
-    delete state.cart[key];
-    toast('Removido do carrinho');
-  } else {
-    if (!state.idx || !key.startsWith('n:')) return;
-    const e = entryFor(key);
-    if (!e) return;
-    state.cart[key] = e;
-    navigator.vibrate?.(12);
-    toast('Adicionado ao carrinho 🛒', 'Ver', () => (location.hash = '#carrinho'), 4000);
-  }
-  await RS.kv.set('cart', state.cart);
-  rerenderAfterChange(key);
-}
-
 async function toggleOwned(key) {
   if (!state.idx) return;
   const { g, m } = resolve(key);
@@ -1208,19 +1142,17 @@ async function toggleOwned(key) {
     const e = entryFor(key);
     if (!e) return;
     state.owned[key] = e;
-    // Se você já tem o jogo, ele sai da lista de desejos e do carrinho.
+    // Se você já tem o jogo, ele sai da lista de desejos.
     let moved = 0;
-    for (const store of [state.wishlist, state.cart]) {
-      for (const [k, o] of Object.entries(store)) {
-        if ((g && o.n === g.n) || (slug && o.s === slug && (!o.n || !g || o.n === g.n))) {
-          delete store[k];
-          moved++;
-        }
+    for (const [k, o] of Object.entries(state.wishlist)) {
+      if ((g && o.n === g.n) || (slug && o.s === slug && (!o.n || !g || o.n === g.n))) {
+        delete state.wishlist[k];
+        moved++;
       }
     }
-    if (moved) await Promise.all([RS.kv.set('wishlist', state.wishlist), RS.kv.set('cart', state.cart)]);
+    if (moved) await RS.kv.set('wishlist', state.wishlist);
     navigator.vibrate?.(12);
-    toast(`Adicionado aos adquiridos${moved ? ' e tirado das suas listas' : ''}`, state.tab === 'adquiridos' ? null : 'Ver', () => (location.hash = '#adquiridos'), 4500);
+    toast(`Adicionado aos adquiridos${moved ? ' e tirado da lista de desejos' : ''}`, state.tab === 'adquiridos' ? null : 'Ver', () => (location.hash = '#adquiridos'), 4500);
   }
   refreshOwnedSets();
   await RS.kv.set('owned', state.owned);
@@ -1234,15 +1166,11 @@ async function toggleOwned(key) {
 }
 
 function updateBadges() {
-  for (const tab of ['desejos', 'carrinho']) {
-    const a = $(`.tabbar a[data-tab="${tab}"]`);
-    if (!a) continue;
-    a.querySelector('.dot')?.remove();
-    let n = 0;
-    if (tab === 'desejos' && state.idx) n = entryRows(state.wishlist, { q: '' }).filter((r) => r.g && r.g.pr && r.g.pr.sale !== null).length;
-    if (tab === 'carrinho') n = Object.keys(state.cart).length;
-    if (n) a.insertAdjacentHTML('beforeend', `<span class="dot">${n}</span>`);
-  }
+  const a = $('.tabbar a[data-tab="desejos"]');
+  if (!a) return;
+  a.querySelector('.dot')?.remove();
+  const n = state.idx ? entryRows(state.wishlist, { q: '' }).filter((r) => r.g && r.g.pr && r.g.pr.sale !== null).length : 0;
+  if (n) a.insertAdjacentHTML('beforeend', `<span class="dot">${n}</span>`);
 }
 
 // ------------------------------------------------------------------ notificações
@@ -1409,7 +1337,7 @@ ${seg('data-owned-mode', state.prefs.ownedMode, [['dim', 'Esmaecer'], ['hide', '
 <div id="pushOut">${cfg ? pushInstructions(cfg) : ''}</div></div>
 
 <div class="section"><h3>Backup (JSON)</h3>
-<p class="note" style="margin-top:0">Lista de desejos, carrinho, jogos que você já possui, preferências e o histórico de preços desses jogos, num arquivo .json. Use para levar tudo a outro aparelho.</p>
+<p class="note" style="margin-top:0">Lista de desejos, jogos que você já possui, preferências e o histórico de preços desses jogos, num arquivo .json. Use para levar tudo a outro aparelho.</p>
 <div class="actions"><button class="btn primary" data-action="export-json">${ICON.download} Exportar JSON</button><button class="btn" data-action="import-json">${ICON.upload} Importar JSON</button>
 <button class="btn wide" data-action="copy-json">${ICON.copy} Copiar JSON</button></div>
 <input type="file" id="importFile" accept="application/json,.json" hidden></div>
@@ -1491,7 +1419,7 @@ async function afterSettings() {
 // ------------------------------------------------------------------ backup JSON
 async function buildBackup() {
   const ids = new Set(
-    [...Object.values(state.wishlist), ...Object.values(state.cart), ...Object.values(state.owned)].map((e) => e.n).filter(Boolean)
+    [...Object.values(state.wishlist), ...Object.values(state.owned)].map((e) => e.n).filter(Boolean)
   );
   const history = {};
   await Promise.all(
@@ -1502,13 +1430,11 @@ async function buildBackup() {
   );
   return {
     app: 'radar-switch',
-    formato: 2,
+    formato: 3,
     versao: APP_VERSION,
     exportadoEm: new Date().toISOString(),
     desejos: state.wishlist,
-    carrinho: state.cart,
     possuo: state.owned,
-    orcamento: state.budget,
     preferencias: { ...state.prefs, tema: readTheme(), alertas: state.settings },
     historicoDePrecos: history,
   };
@@ -1536,9 +1462,9 @@ async function importJSON(text) {
     return toast('Arquivo inválido: não é um JSON');
   }
   if (!j || (j.app && j.app !== 'radar-switch')) return toast('Este arquivo não é um backup do Radar Switch');
+  // Backups antigos tinham "carrinho": os jogos dele entram na lista de desejos.
   const lists = [
-    ['wishlist', j.desejos || j.wishlist || {}],
-    ['cart', j.carrinho || {}],
+    ['wishlist', { ...(j.carrinho || {}), ...(j.desejos || j.wishlist || {}) }],
     ['owned', j.possuo || {}],
   ];
   let added = 0;
@@ -1551,10 +1477,6 @@ async function importJSON(text) {
       }
     }
     await RS.kv.set(name, dst);
-  }
-  if (j.orcamento && !state.budget) {
-    state.budget = Number(j.orcamento) || null;
-    await RS.kv.set('budget', state.budget);
   }
   let pts = 0;
   for (const [n, h] of Object.entries(j.historicoDePrecos || {})) {
@@ -1711,12 +1633,6 @@ document.addEventListener('click', async (e) => {
     e.stopPropagation();
     return toggleWish(wishBtn.dataset.wish);
   }
-  const cartBtn = t.closest('[data-cart]');
-  if (cartBtn) {
-    e.preventDefault();
-    e.stopPropagation();
-    return toggleCart(cartBtn.dataset.cart);
-  }
   const ownBtn = t.closest('[data-own]');
   if (ownBtn) {
     e.preventDefault();
@@ -1788,18 +1704,6 @@ document.addEventListener('click', async (e) => {
       if (g || m) return shareTextOut(shareText(g, m));
       return;
     }
-    if (a === 'share-cart') {
-      const rows = cartRows();
-      let total = 0;
-      const lines = ['🛒 Meu carrinho no Radar Switch'];
-      for (const r of rows) {
-        const p = r.g && r.g.pr;
-        if (p) total += p.final;
-        lines.push(`• ${r.w.t}: ${p ? `${RS.money(p.final)}${p.sale !== null ? ` (−${p.pct}%)` : ''}` : 'sem preço'}`);
-      }
-      lines.push(`Total: ${brl(total)}`);
-      return shareTextOut(lines.join('\n'));
-    }
     if (a === 'share-wish' || a === 'share-owned') {
       const owned = a === 'share-owned';
       const rows = owned ? ownedRows() : wishRows().all;
@@ -1815,20 +1719,6 @@ document.addEventListener('click', async (e) => {
         lines.push(`Total agora: ${brl(s.total)}${pre.n ? ` (pré-vendas: ${brl(pre.total)})` : ''}`);
       }
       return shareTextOut(lines.join('\n'));
-    }
-    if (a === 'clear-cart') {
-      if (!confirm('Esvaziar o carrinho?')) return;
-      state.cart = {};
-      await RS.kv.set('cart', state.cart);
-      updateBadges();
-      return refreshList();
-    }
-    if (a === 'save-budget') {
-      const v = parseFloat(String($('#budgetInput').value).replace(',', '.'));
-      state.budget = v > 0 ? Math.round(v * 100) / 100 : null;
-      await RS.kv.set('budget', state.budget);
-      toast(state.budget ? `Orçamento: ${RS.money(state.budget)}` : 'Orçamento removido');
-      return refreshList();
     }
     if (a === 'gen-push') {
       act.disabled = true;
@@ -2009,24 +1899,27 @@ setInterval(renderFresh, 60_000);
   route();
   registerSW();
   try {
-    const [s, w, n, p, c, o, b, h] = await Promise.all([
+    const [s, w, n, p, c, o, h] = await Promise.all([
       RS.kv.get('settings'),
       RS.kv.get('wishlist'),
       RS.kv.get('notified'),
       RS.kv.get('pushcfg'),
       RS.kv.get('cart'),
       RS.kv.get('owned'),
-      RS.kv.get('budget'),
       RS.kv.get('hist'),
     ]);
     state.settings = { ...RS.DEFAULT_SETTINGS, ...(s || {}) };
     state.wishlist = w || {};
     state.notified = n || {};
     state.pushCfg = p || null;
-    state.cart = c || {};
     state.owned = o || {};
-    state.budget = b || null;
     state.localHist = h || {};
+    // A aba Carrinho saiu: o que estava nele passa para a lista de desejos.
+    if (c && Object.keys(c).length) {
+      for (const [k, e] of Object.entries(c)) if (!state.wishlist[k]) state.wishlist[k] = e;
+      await RS.kv.set('wishlist', state.wishlist);
+      await RS.kv.set('cart', {});
+    }
     refreshOwnedSets();
   } catch (e) {
     console.warn('IndexedDB indisponível', e);

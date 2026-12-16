@@ -632,8 +632,8 @@ svg {
   bottom: 0;
   z-index: 30;
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  padding: 6px 2px calc(6px + env(safe-area-inset-bottom));
+  grid-template-columns: repeat(5, 1fr);
+  padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
   background: var(--bar);
   backdrop-filter: saturate(1.6) blur(16px);
   -webkit-backdrop-filter: saturate(1.6) blur(16px);
@@ -646,12 +646,11 @@ svg {
   align-items: center;
   gap: 3px;
   padding: 5px 0 3px;
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 600;
   color: var(--faint);
   text-decoration: none;
   white-space: nowrap;
-  letter-spacing: -0.1px;
 }
 .tabbar a svg {
   width: 24px;
@@ -1137,12 +1136,6 @@ ol.steps code {
 .act.own.on svg path {
   stroke: var(--bg);
 }
-.act.cartb.on {
-  color: var(--blue);
-}
-.act.cartb.on svg path {
-  fill: color-mix(in srgb, currentColor 25%, transparent);
-}
 .act.pop svg {
   animation: pop 0.35s ease;
 }
@@ -1271,7 +1264,7 @@ ol.steps code {
 /* ---------- detalhes ---------- */
 .dact {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 8px;
   margin: 14px 0 0;
 }
@@ -1301,10 +1294,6 @@ ol.steps code {
 .dbtn.on[data-own] {
   border-color: var(--good);
   color: var(--good);
-}
-.dbtn.on[data-cart] {
-  border-color: var(--blue);
-  color: var(--blue);
 }
 .dbtn:disabled {
   opacity: 0.4;
@@ -1462,7 +1451,7 @@ ol.steps code {
   fill: var(--good);
 }
 
-/* ---------- carrinho ---------- */
+/* ---------- somas (desejos e adquiridos) ---------- */
 .cart-sum {
   margin: 10px 10px 0;
 }
@@ -1483,21 +1472,6 @@ ol.steps code {
 }
 .kv dd.save {
   color: var(--good);
-}
-.budget-bar {
-  height: 10px;
-  border-radius: 5px;
-  background: var(--card-2);
-  overflow: hidden;
-  margin-top: 12px;
-}
-.budget-bar i {
-  display: block;
-  height: 100%;
-  background: var(--good);
-}
-.budget-bar i.over {
-  background: var(--bad);
 }
 
 .cmp-table thead th small {

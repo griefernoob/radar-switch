@@ -19,7 +19,6 @@
   "shortcuts": [
     { "name": "Promoções", "url": "./#promocoes", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
     { "name": "Lista de desejos", "url": "./#desejos", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
-    { "name": "Carrinho", "url": "./#carrinho", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
     { "name": "Adquiridos", "url": "./#adquiridos", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
   ]
 }

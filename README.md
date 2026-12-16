@@ -14,15 +14,14 @@ lê o Metacritic (notas por plataforma)      + o app (site/)                 (fu
 compara preços e envia push         ─────────────── push ──────────────►   notificação
 ```
 
-- **Abas**: **Metascore**, **User Score**, **Promoções**, **Desejos**, **Carrinho** e **Adquiridos**. Busca e Ajustes ficam no topo.
+- **Abas**: **Metascore**, **User Score**, **Promoções**, **Desejos** e **Adquiridos**. Busca e Ajustes ficam no topo.
 - **Versão Switch 2 × nota global**: um seletor no topo das listas escolhe qual nota ordena e filtra: a da versão de Nintendo Switch 2 (ou de Switch, quando não há versão de Switch 2) ou a nota global do jogo. Cada cartão mostra as duas lado a lado, com o número exato de críticas e de notas de usuários e o **selo de consistência**.
 - **Promoções**: ordenáveis por maior desconto %, menor preço R$, maior Metascore, maior User Score e término mais próximo.
 - **Detalhes** (toque em qualquer cartão): comparação das notas por versão com o selo, distribuição das avaliações (positivas, mistas e negativas) de críticos e usuários, gráfico da evolução do preço, botões para a Nintendo eShop BR e o Metacritic e o botão **Compartilhar** (abre o menu do Android para mandar preço, desconto e notas pelo WhatsApp).
 - **Adquiridos**: marque com ✓ os jogos que você tem. Eles vão para a aba Adquiridos, que soma quanto a coleção custaria hoje (com as promoções em vigor) e sem descontos. Nas outras listas ficam esmaecidos ou ocultos (você escolhe) e saem dos alertas.
 - **Pré-venda**: na aba Promoções, o seletor "Pré-venda" lista os jogos em pré-venda na eShop Brasil, por data de lançamento.
-- **Carrinho**: separado da lista de desejos, soma quanto custaria comprar agora, quanto você economiza com as promoções e compara com um orçamento opcional.
 - **Lista de desejos**: fica salva no celular, com preço-alvo por jogo e a soma para comprar tudo agora. A soma pode incluir tudo, deixar as pré-vendas de fora ou mostrar só as pré-vendas.
-- **Backup em JSON**: exporta e importa desejos, carrinho, jogos que você possui, preferências e o histórico de preços desses jogos (Ajustes → Backup).
+- **Backup em JSON**: exporta e importa desejos, jogos que você possui, preferências e o histórico de preços desses jogos (Ajustes → Backup).
 - **Temas**: automático, claro, escuro e **OLED** (preto absoluto em tudo, ideal para telas AMOLED).
 - **Atualização**: o servidor coleta a cada 2 horas; o app busca dados novos quando você abre e em segundo plano.
 - **Notificações**: jogo da lista de desejos em promoção, queda de preço, preço-alvo atingido e promoções novas bem avaliadas.
