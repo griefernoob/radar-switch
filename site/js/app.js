@@ -1,6 +1,6 @@
 /* Radar Switch — app (ES module). Depende de js/shared.js (window.RS). */
 const RS = window.RS;
-const APP_VERSION = '1.1.2';
+const APP_VERSION = '1.2.0';
 
 // ------------------------------------------------------------------ utilidades
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -66,14 +66,15 @@ const metaCls = (v) => (v === null || v === undefined ? 'none' : v >= 75 ? 'good
 const userCls = (v) => (v === null || v === undefined ? 'none' : v >= 7.5 ? 'good' : v >= 5 ? 'mixed' : 'bad');
 
 // ------------------------------------------------------------------ estado
-const TABS = ['metascore', 'userscore', 'promocoes', 'desejos', 'carrinho', 'ajustes', 'buscar'];
+const TABS = ['metascore', 'userscore', 'promocoes', 'desejos', 'carrinho', 'adquiridos', 'ajustes', 'buscar'];
 const ALIAS = { criticos: 'metascore', usuarios: 'userscore' };
 const DEFAULT_FILTERS = {
   metascore: { plat: 'ambos', min: 10, ajuste: false, eshop: false, promo: false, q: '' },
   userscore: { plat: 'ambos', min: 50, ajuste: false, eshop: false, promo: false, q: '' },
-  promocoes: { plat: 'ambos', ordem: 'desconto', minMeta: 0, max: 0, nota: true, melhoria: true, q: '' },
-  desejos: { ordem: 'promo', q: '' },
+  promocoes: { modo: 'ofertas', plat: 'ambos', ordem: 'desconto', ordemPre: 'lancamento', minMeta: 0, max: 0, nota: true, melhoria: true, q: '' },
+  desejos: { ordem: 'promo', escopo: 'tudo', q: '' },
   carrinho: { q: '' },
+  adquiridos: { ordem: 'nome', q: '' },
   buscar: { q: '' },
 };
 const DEFAULT_PREFS = { base: 'versao', ownedMode: 'dim' };
@@ -191,6 +192,15 @@ function resolve(key) {
   return { g: m ? productFor(m, m.on & 2 ? 2 : 1) : null, m };
 }
 
+// ---------- pré-venda: tem preço e ainda não foi lançado (a loja marca "pv"; a data futura também vale)
+function isPre(g) {
+  if (!g || !g.pr) return false;
+  const today = localDate();
+  if (g.r && g.r <= today) return false;
+  return g.pv === 1 || !!(g.r && g.r > today);
+}
+const preLabel = (g) => `Pré-venda${g.r ? ` · lança ${fmtDate(g.r).slice(0, 6)}${fmtDate(g.r).slice(8)}` : ''}`;
+
 // ---------- "já possuo"
 function refreshOwnedSets() {
   state.ownN = new Set();
@@ -246,8 +256,32 @@ function scoreRows(tab) {
   return rows;
 }
 
+function preorderRows() {
+  const f = state.filters.promocoes;
+  const q = RS.norm(f.q);
+  const rows = [];
+  for (const g of state.idx.games) {
+    if (!isPre(g) || g.k === 'u' || g.k === 'd') continue;
+    if (f.plat === 's2' && !(g.p & 2)) continue;
+    if (f.plat === 's1' && !(g.p & 1)) continue;
+    if (f.max && g.pr.final > f.max) continue;
+    const m = g.s ? state.idx.mc[g.s] : null;
+    if (hideOwned() && isOwned(g, m)) continue;
+    if (q && !g._n.includes(q)) continue;
+    rows.push({ g, p: g.pr, rd: g.r || '9999' });
+  }
+  const sorters = {
+    lancamento: (a, b) => a.rd.localeCompare(b.rd) || a.p.final - b.p.final,
+    preco: (a, b) => a.p.final - b.p.final || a.rd.localeCompare(b.rd),
+    desconto: (a, b) => (b.p.sale !== null ? b.p.pct : 0) - (a.p.sale !== null ? a.p.pct : 0) || a.rd.localeCompare(b.rd),
+  };
+  rows.sort(sorters[f.ordemPre] || sorters.lancamento);
+  return rows;
+}
+
 function dealRows() {
   const f = state.filters.promocoes;
+  if (f.modo === 'prevenda') return preorderRows();
   const q = RS.norm(f.q);
   const rows = [];
   for (const g of state.idx.games) {
@@ -290,18 +324,25 @@ function entryRows(store, f) {
   }
   return rows;
 }
+const ENTRY_SORTERS = {
+  promo: (a, b) => (b.g?.pr?.sale != null ? b.g.pr.pct : -1) - (a.g?.pr?.sale != null ? a.g.pr.pct : -1) || a.w.t.localeCompare(b.w.t, 'pt-BR'),
+  nome: (a, b) => a.w.t.localeCompare(b.w.t, 'pt-BR'),
+  preco: (a, b) => (a.g?.pr?.final ?? 1e9) - (b.g?.pr?.final ?? 1e9),
+  valor: (a, b) => (b.g?.pr?.reg ?? -1) - (a.g?.pr?.reg ?? -1) || a.w.t.localeCompare(b.w.t, 'pt-BR'),
+  lancamento: (a, b) => (a.g?.r || '9999').localeCompare(b.g?.r || '9999') || a.w.t.localeCompare(b.w.t, 'pt-BR'),
+  recente: (a, b) => (b.w.at || '').localeCompare(a.w.at || ''),
+};
+/** Lista de desejos inteira (para as somas) e a parte visível conforme o escopo escolhido. */
 function wishRows() {
   const f = state.filters.desejos;
-  const rows = entryRows(state.wishlist, f);
-  const onSale = (r) => (r.g && r.g.pr && r.g.pr.sale !== null ? r.g.pr.pct : -1);
-  const sorters = {
-    promo: (a, b) => onSale(b) - onSale(a) || a.w.t.localeCompare(b.w.t, 'pt-BR'),
-    nome: (a, b) => a.w.t.localeCompare(b.w.t, 'pt-BR'),
-    preco: (a, b) => (a.g?.pr?.final ?? 1e9) - (b.g?.pr?.final ?? 1e9),
-    recente: (a, b) => (b.w.at || '').localeCompare(a.w.at || ''),
-  };
-  rows.sort(sorters[f.ordem] || sorters.promo);
-  return rows;
+  const all = entryRows(state.wishlist, f).sort(ENTRY_SORTERS[f.ordem] || ENTRY_SORTERS.promo);
+  for (const r of all) r.pre = isPre(r.g);
+  const shown = f.escopo === 'sem' ? all.filter((r) => !r.pre) : f.escopo === 'so' ? all.filter((r) => r.pre) : all;
+  return Object.assign(shown, { all });
+}
+function ownedRows() {
+  const f = state.filters.adquiridos;
+  return entryRows(state.owned, f).sort(ENTRY_SORTERS[f.ordem] || ENTRY_SORTERS.nome);
 }
 const cartRows = () => entryRows(state.cart, state.filters.carrinho).sort((a, b) => (a.w.at || '').localeCompare(b.w.at || ''));
 
@@ -380,19 +421,20 @@ function actionButtons(vm) {
   const own = `<button class="act own${vm.owned ? ' on' : ''}" type="button" data-own="${k}" aria-label="Já possuo">${ICON.check}</button>`;
   const ck = vm.cartKey || (vm.g ? `n:${vm.g.n}` : null);
   const cart = ck ? `<button class="act cartb${state.cart[ck] ? ' on' : ''}" type="button" data-cart="${esc(ck)}" aria-label="${state.tab === 'carrinho' ? 'Tirar do carrinho' : 'Carrinho'}">${ICON.cart}</button>` : '';
-  if (state.tab === 'desejos') return wish + cart;
   if (state.tab === 'carrinho') return cart + wish;
-  return wish + own;
+  if (state.tab === 'adquiridos') return own; // tirar da coleção
+  return wish + own; // inclusive na lista de desejos: coração (tirar da lista) e ✓ (já comprei)
 }
 
 function card(vm) {
   const extra = [];
-  if (vm.owned) extra.push('<span class="tag ownt">Já possuo</span>');
+  if (vm.owned && state.tab !== 'adquiridos') extra.push('<span class="tag ownt">Já possuo</span>');
+  if (vm.pre) extra.push(`<span class="tag pre">${esc(preLabel(vm.g))}</span>`);
   if (vm.kind === 'u') extra.push('<span class="tag">Pacote de melhoria</span>');
   else if (vm.kind === 'b') extra.push('<span class="tag">Pacote</span>');
   else if (vm.kind === 'd') extra.push('<span class="tag">Conteúdo extra</span>');
   if (vm.endTxt) extra.push(`<span class="tag">${esc(vm.endTxt)}</span>`);
-  const dim = vm.owned && state.prefs.ownedMode === 'dim' && state.tab !== 'carrinho';
+  const dim = vm.owned && state.prefs.ownedMode === 'dim' && state.tab !== 'carrinho' && state.tab !== 'adquiridos';
   return `<article class="card${dim ? ' owned' : ''}" data-open="${esc(vm.key)}">
 <div class="cover">${vm.img ? `<img src="${esc(vm.img)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}${vm.rank ? `<span class="rank">${vm.rank}</span>` : ''}</div>
 <div class="main"><h3 class="title">${esc(vm.title)}</h3><div class="sub">${platBadges(vm.bits)}${vm.year ? `<span>${vm.year}</span>` : ''}${extra.join('')}</div>${priceLine(vm.g, vm.m)}</div>
@@ -415,6 +457,7 @@ function vmFromScoreRow(r, rank) {
     m,
     kind: prod && prod.k,
     owned: isOwned(prod, m),
+    pre: isPre(prod),
     endTxt: prod && prod.pr && prod.pr.sale !== null ? endsLabel(prod.pr.end) : '',
   };
 }
@@ -431,6 +474,7 @@ function vmFromGame(g) {
     m,
     kind: g.k,
     owned: isOwned(g, m),
+    pre: isPre(g),
     endTxt: g.pr && g.pr.sale !== null ? endsLabel(g.pr.end) : '',
   };
 }
@@ -474,7 +518,7 @@ function appendMore() {
 }
 
 // ------------------------------------------------------------------ telas
-const FILTER_LABEL = { plat: 'Plataforma', min: 'Mínimo de avaliações', ordem: 'Ordenar por', minMeta: 'Metascore mínimo', max: 'Preço máximo', ownedMode: 'Jogos que já possuo' };
+const FILTER_LABEL = { plat: 'Plataforma', min: 'Mínimo de avaliações', ordem: 'Ordenar por', ordemPre: 'Ordenar por', minMeta: 'Metascore mínimo', max: 'Preço máximo', ownedMode: 'Jogos que já possuo' };
 function sel(name, value, options, attr = 'data-f') {
   return `<label class="chip sel"><select ${attr}="${name}" aria-label="${FILTER_LABEL[name] || name}">${options
     .map(([v, l]) => `<option value="${v}"${String(v) === String(value) ? ' selected' : ''}>${esc(l)}</option>`)
@@ -487,6 +531,10 @@ const baseBar = () =>
   `<div class="seg seg-base" role="group" aria-label="Qual nota usar"><button type="button" data-base="versao" class="${state.prefs.base === 'versao' ? 'on' : ''}">Versão Switch 2</button><button type="button" data-base="global" class="${
     state.prefs.base === 'global' ? 'on' : ''
   }">Nota global</button></div>`;
+const modeBar = (modo) =>
+  `<div class="seg seg-base" role="group" aria-label="O que mostrar"><button type="button" data-modo="ofertas" class="${modo !== 'prevenda' ? 'on' : ''}">Promoções</button><button type="button" data-modo="prevenda" class="${
+    modo === 'prevenda' ? 'on' : ''
+  }">Pré-venda</button></div>`;
 const ownedSel = () => sel('ownedMode', state.prefs.ownedMode, [['dim', 'Já possuo: esmaecer'], ['hide', 'Já possuo: ocultar'], ['show', 'Já possuo: mostrar']], 'data-pref');
 
 function filtersFor(tab) {
@@ -504,8 +552,17 @@ ${tog('promo', f.promo, 'Em promoção')}
 ${ownedSel()}
 </div></div>`;
   }
+  if (tab === 'promocoes' && f.modo === 'prevenda') {
+    return `<div class="filters">${modeBar(f.modo)}${searchBox(f.q, 'Filtrar pré-vendas por nome')}
+<div class="chips">
+${sel('ordemPre', f.ordemPre, [['lancamento', 'Lançamento mais próximo'], ['preco', 'Menor preço R$'], ['desconto', 'Com desconto primeiro']])}
+${sel('plat', f.plat, [['ambos', 'Switch 2 + Switch'], ['s2', 'Só Switch 2'], ['s1', 'Só Switch']])}
+${sel('max', f.max, [[0, 'Qualquer preço'], [50, 'Até R$ 50'], [100, 'Até R$ 100'], [200, 'Até R$ 200'], [300, 'Até R$ 300']])}
+${ownedSel()}
+</div></div>`;
+  }
   if (tab === 'promocoes') {
-    return `<div class="filters">${baseBar()}${searchBox(f.q, 'Filtrar promoções por nome')}
+    return `<div class="filters">${modeBar(f.modo)}${baseBar()}${searchBox(f.q, 'Filtrar promoções por nome')}
 <div class="chips">
 ${sel('ordem', f.ordem, [['desconto', 'Maior desconto %'], ['preco', 'Menor preço R$'], ['nota', 'Maior Metascore'], ['usuarios', 'Maior User Score'], ['fim', 'Terminando antes']])}
 ${sel('plat', f.plat, [['ambos', 'Switch 2 + Switch'], ['s2', 'Só Switch 2'], ['s1', 'Só Switch']])}
@@ -518,7 +575,11 @@ ${ownedSel()}
   }
   if (tab === 'desejos') {
     return `<div class="filters">${baseBar()}${searchBox(f.q, 'Filtrar sua lista')}
-<div class="chips">${sel('ordem', f.ordem, [['promo', 'Promoções primeiro'], ['preco', 'Menor preço'], ['nome', 'Nome'], ['recente', 'Adicionados por último']])}</div></div>`;
+<div class="chips">${sel('ordem', f.ordem, [['promo', 'Promoções primeiro'], ['preco', 'Menor preço'], ['nome', 'Nome'], ['lancamento', 'Lançamento'], ['recente', 'Adicionados por último']])}</div></div>`;
+  }
+  if (tab === 'adquiridos') {
+    return `<div class="filters">${searchBox(f.q, 'Filtrar sua coleção')}
+<div class="chips">${sel('ordem', f.ordem, [['nome', 'Nome'], ['valor', 'Maior valor'], ['preco', 'Menor preço hoje'], ['recente', 'Adicionados por último']])}</div></div>`;
   }
   if (tab === 'buscar') return `<div class="filters">${searchBox(f.q, 'Buscar qualquer jogo da eShop ou do Metacritic', true)}</div>`;
   return '';
@@ -550,7 +611,7 @@ function renderView() {
     view.innerHTML = state.meta && state.meta.status === 'pending' ? pendingScreen() : filtersFor(tab) + skeleton();
     return;
   }
-  const top = tab === 'desejos' ? wishBanner() : tab === 'carrinho' ? '<div id="cartSummary"></div>' : '';
+  const top = tab === 'desejos' ? `${wishBanner()}<div id="sumBox"></div>` : tab === 'carrinho' || tab === 'adquiridos' ? '<div id="sumBox"></div>' : '';
   view.innerHTML = `${filtersFor(tab)}${top}<div class="count-line" id="countLine"></div><div class="list" id="list"></div>`;
   refreshList();
   if (tab === 'buscar') setTimeout(() => $('.filters input')?.focus(), 50);
@@ -580,18 +641,32 @@ function refreshList() {
         : emptyMsg('Nenhum jogo com esses filtros', 'Tente diminuir o mínimo de avaliações, trocar a plataforma ou a nota (versão/global).');
   } else if (tab === 'promocoes') {
     const rows = dealRows();
-    cl.textContent = `${fmtN(rows.length)} promoções na eShop Brasil${f.ordem === 'nota' || f.ordem === 'usuarios' ? ` · ${baseTxt()}` : ''}`;
+    if (f.modo === 'prevenda') cl.textContent = `${fmtN(rows.length)} jogos em pré-venda na eShop Brasil`;
+    else cl.textContent = `${fmtN(rows.length)} promoções na eShop Brasil${f.ordem === 'nota' || f.ordem === 'usuarios' ? ` · ${baseTxt()}` : ''}`;
     mountList(rows, (r) => vmFromGame(r.g));
-    if (!rows.length) $('#list').innerHTML = emptyMsg('Nenhuma promoção com esses filtros', 'Ajuste os filtros acima.');
+    if (!rows.length)
+      $('#list').innerHTML =
+        f.modo === 'prevenda' ? emptyMsg('Nenhuma pré-venda com esses filtros', 'Ajuste os filtros acima.') : emptyMsg('Nenhuma promoção com esses filtros', 'Ajuste os filtros acima.');
   } else if (tab === 'desejos') {
     const rows = wishRows();
+    renderWishSummary(rows.all);
     const sale = rows.filter((r) => r.g && r.g.pr && r.g.pr.sale !== null).length;
-    cl.textContent = rows.length ? `${rows.length} jogo${rows.length > 1 ? 's' : ''} · ${sale} em promoção agora` : '';
+    const pre = rows.filter((r) => r.pre).length;
+    cl.textContent = rows.length ? `${rows.length} jogo${rows.length > 1 ? 's' : ''} · ${sale} em promoção agora${pre ? ` · ${pre} em pré-venda` : ''}` : '';
+    mountList(rows, vmFromEntry);
+    if (!rows.length)
+      $('#list').innerHTML = rows.all.length
+        ? emptyMsg(f.escopo === 'so' ? 'Nenhuma pré-venda na sua lista' : 'Nada encontrado', f.escopo === 'so' ? 'Os jogos em pré-venda que você adicionar aparecem aqui.' : 'Tente outro filtro.')
+        : emptyMsg('Sua lista de desejos está vazia', 'Toque no ♡ de qualquer jogo para acompanhar o preço e ser avisado quando entrar em promoção.');
+  } else if (tab === 'adquiridos') {
+    const rows = ownedRows();
+    renderOwnedSummary(rows);
+    cl.textContent = rows.length ? `${rows.length} jogo${rows.length > 1 ? 's' : ''} na sua coleção` : '';
     mountList(rows, vmFromEntry);
     if (!rows.length)
       $('#list').innerHTML = emptyMsg(
-        Object.keys(state.wishlist).length ? 'Nada encontrado' : 'Sua lista de desejos está vazia',
-        'Toque no ♡ de qualquer jogo para acompanhar o preço e ser avisado quando entrar em promoção.'
+        Object.keys(state.owned).length ? 'Nada encontrado' : 'Nenhum jogo adquirido ainda',
+        'Toque no ✓ de qualquer jogo (ou em "Já possuo" nos detalhes) para montar sua coleção e ver quanto ela vale.'
       );
   } else if (tab === 'carrinho') {
     const rows = cartRows();
@@ -599,7 +674,7 @@ function refreshList() {
     cl.textContent = rows.length ? `${rows.length} jogo${rows.length > 1 ? 's' : ''} no carrinho` : '';
     mountList(rows, vmFromEntry);
     if (!rows.length)
-      $('#list').innerHTML = emptyMsg('Seu carrinho está vazio', 'Abra um jogo e toque em "Carrinho" (ou use o 🛒 na lista de desejos) para simular quanto custaria comprar agora.');
+      $('#list').innerHTML = emptyMsg('Seu carrinho está vazio', 'Abra um jogo e toque em "Carrinho" para simular quanto custaria comprar agora.');
   } else if (tab === 'buscar') {
     const rows = searchRows();
     cl.textContent = RS.norm(f.q).length < 2 ? 'Digite pelo menos 2 letras' : `${rows.length} resultado${rows.length === 1 ? '' : 's'}`;
@@ -614,54 +689,130 @@ function wishBanner() {
   return `<div class="banner">${ICON.bell}<div class="grow"><b>Receba alertas de preço</b><br>Avisamos quando um jogo da lista entrar em promoção.</div><button class="btn small primary" data-action="enable-notif">Ativar</button></div>`;
 }
 
-// ------------------------------------------------------------------ carrinho
+// ------------------------------------------------------------------ somas (carrinho, desejos e coleção)
+function sums(rows) {
+  const s = { n: 0, total: 0, regular: 0, onSale: 0, missing: [], soonest: null };
+  for (const r of rows) {
+    const p = r.g && r.g.pr;
+    if (!p) {
+      s.missing.push(r.w.t);
+      continue;
+    }
+    s.n++;
+    s.total += p.final;
+    s.regular += p.reg;
+    if (p.sale !== null) {
+      s.onSale++;
+      if (p.end && (!s.soonest || Date.parse(p.end) < Date.parse(s.soonest.end))) s.soonest = { t: r.g.t, end: p.end };
+    }
+  }
+  s.total = Math.round(s.total * 100) / 100;
+  s.regular = Math.round(s.regular * 100) / 100;
+  s.save = Math.round((s.regular - s.total) * 100) / 100;
+  return s;
+}
+const BRL = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
+const brl = (v) => BRL.format(v || 0); // somas: "R$ 0,00", nunca "Grátis"
+const pctOf = (part, whole) => (whole > 0 ? ` (${Math.round((100 * part) / whole)}%)` : '');
+const gamesTxt = (n) => `${n} jogo${n === 1 ? '' : 's'}`;
+const missingNote = (s, what = 'Fora da soma') =>
+  s.missing.length ? `<p class="note">${what} (sem preço na eShop BR): ${s.missing.map(esc).join(', ')}.</p>` : '';
+
 function renderCartSummary(rows) {
-  const box = $('#cartSummary');
+  const box = $('#sumBox');
   if (!box) return;
   if (!rows.length) {
     box.innerHTML = '';
     return;
   }
-  let total = 0;
-  let regular = 0;
-  let onSale = 0;
-  let priced = 0;
-  let soonest = null;
-  const missing = [];
-  for (const r of rows) {
-    const p = r.g && r.g.pr;
-    if (!p) {
-      missing.push(r.w.t);
-      continue;
-    }
-    priced++;
-    total += p.final;
-    regular += p.reg;
-    if (p.sale !== null) {
-      onSale++;
-      if (p.end && (!soonest || Date.parse(p.end) < Date.parse(soonest.end))) soonest = { t: r.g.t, end: p.end };
-    }
-  }
-  const save = regular - total;
+  const s = sums(rows);
   const budget = state.budget;
   let budgetHTML = '';
   if (budget) {
-    const used = Math.min(100, Math.round((100 * total) / budget));
-    const diff = budget - total;
+    const used = Math.min(100, Math.round((100 * s.total) / budget));
+    const diff = budget - s.total;
     budgetHTML = `<div class="budget-bar"><i style="width:${used}%" class="${diff < 0 ? 'over' : ''}"></i></div><p class="note">${
-      diff >= 0 ? `Sobram <b>${RS.money(diff)}</b> do orçamento.` : `Passa <b>${RS.money(-diff)}</b> do orçamento.`
+      diff >= 0 ? `Sobram <b>${brl(diff)}</b> do orçamento.` : `Passa <b>${brl(-diff)}</b> do orçamento.`
     }</p>`;
   }
   box.innerHTML = `<div class="section cart-sum">
-<div class="cart-total"><span>Total se comprar agora</span><b>${RS.money(total)}</b></div>
-<dl class="kv"><dt>Preço normal somado</dt><dd>${RS.money(regular)}</dd>
-<dt>Você economiza</dt><dd class="save">${RS.money(save)}${regular > 0 ? ` (${Math.round((100 * save) / regular)}%)` : ''}</dd>
-<dt>Em promoção</dt><dd>${onSale} de ${priced}</dd>
-${soonest ? `<dt>Promoção que acaba antes</dt><dd>${esc(soonest.t)} · ${fmtDate(soonest.end, true)}</dd>` : ''}</dl>
-${missing.length ? `<p class="note">Fora do total (sem preço na eShop BR): ${missing.map(esc).join(', ')}.</p>` : ''}
+<div class="cart-total"><span>Total se comprar agora</span><b>${brl(s.total)}</b></div>
+<dl class="kv"><dt>Preço normal somado</dt><dd>${brl(s.regular)}</dd>
+<dt>Você economiza</dt><dd class="save">${brl(s.save)}${pctOf(s.save, s.regular)}</dd>
+<dt>Em promoção</dt><dd>${s.onSale} de ${s.n}</dd>
+${s.soonest ? `<dt>Promoção que acaba antes</dt><dd>${esc(s.soonest.t)} · ${fmtDate(s.soonest.end, true)}</dd>` : ''}</dl>
+${missingNote(s)}
 <div class="target-row"><input type="number" inputmode="decimal" min="0" step="1" placeholder="Orçamento (opcional), ex.: 300" value="${budget ?? ''}" id="budgetInput"><button class="btn small" data-action="save-budget">Salvar</button></div>
 ${budgetHTML}
 <div class="actions"><button class="btn" data-action="share-cart">${ICON.share} Compartilhar</button><button class="btn" data-action="clear-cart">${ICON.trash} Esvaziar</button></div>
+</div>`;
+}
+
+/** Soma da lista de desejos: tudo, sem as pré-vendas ou só as pré-vendas (escolha no topo da caixa). */
+function renderWishSummary(all) {
+  const box = $('#sumBox');
+  if (!box) return;
+  if (!all.length) {
+    box.innerHTML = '';
+    return;
+  }
+  const f = state.filters.desejos;
+  const pre = all.filter((r) => r.pre);
+  const out = all.filter((r) => !r.pre);
+  const sAll = sums(all);
+  const sPre = sums(pre);
+  const sOut = sums(out);
+  const escopo = pre.length ? f.escopo : 'tudo';
+  const cur = escopo === 'sem' ? sOut : escopo === 'so' ? sPre : sAll;
+  const head = { tudo: 'Para comprar tudo agora', sem: 'Sem as pré-vendas', so: 'Só as pré-vendas' }[escopo];
+  const seg = pre.length
+    ? `<div class="seg seg-sum" role="group" aria-label="O que somar">${[
+        ['tudo', 'Tudo'],
+        ['sem', 'Sem pré-venda'],
+        ['so', 'Só pré-venda'],
+      ]
+        .map(([v, l]) => `<button type="button" data-escopo="${v}" class="${escopo === v ? 'on' : ''}">${l}</button>`)
+        .join('')}</div>`
+    : '';
+  box.innerHTML = `<div class="section cart-sum wish-sum">
+${seg}
+<div class="cart-total"><span>${head}</span><b>${brl(cur.total)}</b></div>
+<dl class="kv"><dt>Preço normal somado</dt><dd>${brl(cur.regular)}</dd>
+${cur.save > 0 ? `<dt>Você economiza</dt><dd class="save">${brl(cur.save)}${pctOf(cur.save, cur.regular)}</dd>` : ''}
+<dt>Em promoção</dt><dd>${cur.onSale} de ${cur.n}</dd>
+${
+  pre.length
+    ? `<span class="kv-sep"></span><dt>Já lançados · ${gamesTxt(sOut.n)}</dt><dd>${brl(sOut.total)}</dd>
+<dt>Pré-venda · ${gamesTxt(sPre.n)}</dt><dd>${brl(sPre.total)}</dd>
+<dt><b>Total geral · ${gamesTxt(sAll.n)}</b></dt><dd><b>${brl(sAll.total)}</b></dd>`
+    : ''
+}
+${cur.soonest ? `<dt>Promoção que acaba antes</dt><dd>${esc(cur.soonest.t)} · ${fmtDate(cur.soonest.end, true)}</dd>` : ''}</dl>
+${missingNote(sAll)}
+<div class="actions"><button class="btn wide" data-action="share-wish">${ICON.share} Compartilhar a lista</button></div>
+</div>`;
+}
+
+/** Valor da coleção: preços de hoje (com as promoções em vigor) e sem descontos (preço normal). */
+function renderOwnedSummary(rows) {
+  const box = $('#sumBox');
+  if (!box) return;
+  if (!rows.length) {
+    box.innerHTML = '';
+    return;
+  }
+  const s = sums(rows);
+  const when = state.meta && state.meta.updatedAt ? ` (preços de ${fmtDate(state.meta.updatedAt, true)})` : '';
+  box.innerHTML = `<div class="section cart-sum owned-sum">
+<div class="sum-duo">
+<div><span>Coleção hoje</span><b>${brl(s.total)}</b><small>com as promoções em vigor</small></div>
+<div><span>Sem descontos</span><b>${brl(s.regular)}</b><small>preço normal da eShop</small></div>
+</div>
+<dl class="kv"><dt>Jogos somados</dt><dd>${s.n} de ${rows.length}</dd>
+<dt>Em promoção agora</dt><dd>${s.onSale}${s.save > 0 ? ` · ${brl(s.save)} a menos` : ''}</dd></dl>
+<p class="note">Quanto custaria comprar hoje, na eShop Brasil, todos os jogos que você marcou como adquiridos${esc(when)}.</p>
+${missingNote(s)}
+<div class="actions"><button class="btn wide" data-action="share-owned">${ICON.share} Compartilhar a coleção</button></div>
 </div>`;
 }
 
@@ -824,6 +975,7 @@ function openDetails(key) {
     if (p) {
       price = `<div class="section"><h3>Preço na eShop Brasil</h3>
 <div class="big-price${p.sale !== null ? ' sale' : ''}"><b>${RS.money(p.final)}</b>${p.sale !== null ? `<span class="pct">−${p.pct}%</span><s>${RS.money(p.reg)}</s>` : ''}</div>
+${isPre(g) ? `<p class="pre-note">Pré-venda${g.r ? ` · lançamento em ${fmtDate(g.r)}` : ''}. Na lista de desejos dá para somar com ou sem as pré-vendas.</p>` : ''}
 <dl class="kv">${p.sale !== null && p.end ? `<dt>Promoção termina</dt><dd>${fmtDate(p.end, true)}</dd>` : ''}
 <dt>Preço normal</dt><dd>${RS.money(p.reg)}</dd>
 <dt>Menor preço registrado</dt><dd>${RS.money(p.low)}${p.lowD ? ` · ${fmtDate(p.lowD)}` : ''}</dd>
@@ -1051,7 +1203,7 @@ async function toggleOwned(key) {
   if (was) {
     const pack = g && g.k === 'u';
     for (const [k, o] of Object.entries(state.owned)) if ((g && o.n === g.n) || (!pack && slug && o.s === slug) || k === key) delete state.owned[k];
-    toast('Desmarcado como "já possuo"');
+    toast('Tirado dos adquiridos');
   } else {
     const e = entryFor(key);
     if (!e) return;
@@ -1068,7 +1220,7 @@ async function toggleOwned(key) {
     }
     if (moved) await Promise.all([RS.kv.set('wishlist', state.wishlist), RS.kv.set('cart', state.cart)]);
     navigator.vibrate?.(12);
-    toast(`Marcado como "já possuo"${moved ? ' e removido das suas listas' : ''}`);
+    toast(`Adicionado aos adquiridos${moved ? ' e tirado das suas listas' : ''}`, state.tab === 'adquiridos' ? null : 'Ver', () => (location.hash = '#adquiridos'), 4500);
   }
   refreshOwnedSets();
   await RS.kv.set('owned', state.owned);
@@ -1228,7 +1380,7 @@ ${seg('data-theme-btn', theme, [['auto', 'Automático'], ['light', 'Claro'], ['d
 <div class="section"><h3>Notas</h3>
 <div class="setting"><div class="txt"><b>Nota usada nas listas</b><small>Ordena e destaca pela nota da versão Switch 2 (ou Switch, quando não há versão de Switch 2) ou pela nota global do jogo.</small></div></div>
 ${seg('data-base', state.prefs.base, [['versao', 'Versão Switch 2'], ['global', 'Global']])}
-<div class="setting"><div class="txt"><b>Jogos que já possuo</b><small>Marque com ✓ nos cartões ou nos detalhes do jogo.</small></div></div>
+<div class="setting"><div class="txt"><b>Jogos que já possuo</b><small>Marque com ✓ nos cartões ou nos detalhes do jogo. Eles vão para a aba Adquiridos, que mostra o valor da coleção. Nas outras listas eles podem ficar:</small></div></div>
 ${seg('data-owned-mode', state.prefs.ownedMode, [['dim', 'Esmaecer'], ['hide', 'Ocultar'], ['show', 'Mostrar']])}
 <p class="note">${Object.keys(state.owned).length} jogo(s) marcados como "já possuo".</p></div>
 
@@ -1579,6 +1731,19 @@ document.addEventListener('click', async (e) => {
     if (state.tab !== 'ajustes') refreshList();
     return;
   }
+  const escBtn = t.closest('[data-escopo]');
+  if (escBtn) {
+    state.filters.desejos.escopo = escBtn.dataset.escopo;
+    saveFilters();
+    return refreshList();
+  }
+  const modoBtn = t.closest('[data-modo]');
+  if (modoBtn) {
+    state.filters.promocoes.modo = modoBtn.dataset.modo;
+    saveFilters();
+    renderView();
+    return;
+  }
   const omBtn = t.closest('[data-owned-mode]');
   if (omBtn) {
     state.prefs.ownedMode = omBtn.dataset.ownedMode;
@@ -1632,7 +1797,23 @@ document.addEventListener('click', async (e) => {
         if (p) total += p.final;
         lines.push(`• ${r.w.t}: ${p ? `${RS.money(p.final)}${p.sale !== null ? ` (−${p.pct}%)` : ''}` : 'sem preço'}`);
       }
-      lines.push(`Total: ${RS.money(total)}`);
+      lines.push(`Total: ${brl(total)}`);
+      return shareTextOut(lines.join('\n'));
+    }
+    if (a === 'share-wish' || a === 'share-owned') {
+      const owned = a === 'share-owned';
+      const rows = owned ? ownedRows() : wishRows().all;
+      const s = sums(rows);
+      const lines = [owned ? '🎮 Minha coleção de Nintendo Switch' : '❤️ Minha lista de desejos'];
+      for (const r of rows) {
+        const p = r.g && r.g.pr;
+        lines.push(`• ${r.w.t}: ${p ? `${RS.money(p.final)}${p.sale !== null ? ` (−${p.pct}%)` : ''}${!owned && r.pre ? ' · pré-venda' : ''}` : 'sem preço na eShop BR'}`);
+      }
+      if (owned) lines.push(`Valor hoje: ${brl(s.total)} · sem descontos: ${brl(s.regular)}`);
+      else {
+        const pre = sums(rows.filter((r) => r.pre));
+        lines.push(`Total agora: ${brl(s.total)}${pre.n ? ` (pré-vendas: ${brl(pre.total)})` : ''}`);
+      }
       return shareTextOut(lines.join('\n'));
     }
     if (a === 'clear-cart') {

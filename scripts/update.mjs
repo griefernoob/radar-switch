@@ -119,7 +119,7 @@ for (const [n, o] of Object.entries(state.usOnly)) {
     delete state.usOnly[n]; // passou a aparecer no índice brasileiro
     continue;
   }
-  items.push({ oid: n, nsuid: n, title: o.t, url: o.u, plat: o.p, img: o.i, rd: o.r, kind: o.k || 'g', reg: null, sale: null, dealFlag: false, buy: true, src: 'us' });
+  items.push({ oid: n, nsuid: n, title: o.t, url: o.u, plat: o.p, img: o.i, rd: o.r, kind: o.k || 'g', reg: null, sale: null, dealFlag: false, buy: true, pre: !!o.v, src: 'us' });
 }
 
 // ------------------------------------------------------------------ Preços oficiais
@@ -411,7 +411,7 @@ if (guessed) {
       u.buy = true;
       if (applyPrice(u, api2)) {
         items.push(u);
-        state.usOnly[u.nsuid] = { t: u.title, u: u.url, i: u.img, r: u.rd, p: u.plat, k: u.kind };
+        state.usOnly[u.nsuid] = { t: u.title, u: u.url, i: u.img, r: u.rd, p: u.plat, k: u.kind, v: u.pre ? 1 : undefined };
         addedUs++;
       }
     }
@@ -530,6 +530,7 @@ const games = items
       s: it.slug && mcData[it.slug] ? it.slug : undefined,
       x: it.buy === false && !prices[it.nsuid || it.oid] ? 1 : undefined, // na loja, mas fora de venda
       a: it.alias?.size ? [...it.alias] : undefined, // outras páginas do Metacritic do mesmo jogo
+      pv: it.pre && (!it.rd || it.rd >= today) ? 1 : undefined, // em pré-venda
     })
   )
   .sort((a, b) => (a.t < b.t ? -1 : a.t > b.t ? 1 : 0));

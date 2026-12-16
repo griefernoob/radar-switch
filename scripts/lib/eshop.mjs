@@ -277,6 +277,8 @@ export function normalizeHit(hit) {
     sale,
     dealFlag: tl.includes(LABEL.deals) || sale !== null,
     buy: hit.eshopDetails ? hit.eshopDetails.isPurchasable !== false : true,
+    // Pré-venda: a loja marca como "reservável" (ou disponibilidade "Reserve"/"Pré-venda").
+    pre: hit.eshopDetails?.isPreorderable === true || (hit.availability || []).some((a) => /^(reserve|pr[eé][- ]?venda|pre-?order)$/i.test(String(a).trim())),
     pub: cleanTitle(hit.softwarePublisher || hit.publishers?.[0] || ''),
   };
 }
