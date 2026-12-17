@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-17T09:04:07.762Z",
-  "segundos": 49,
+  "at": "2026-12-17T10:56:59.106Z",
+  "segundos": 35,
   "contagens": {
-    "eshop": 20727,
-    "deals": 3277,
-    "scored": 2454,
-    "matched": 2348,
-    "detailed": 2724,
-    "detailedV2": 2724
+    "eshop": 20742,
+    "deals": 3424,
+    "scored": 2467,
+    "matched": 2375,
+    "detailed": 2767,
+    "detailedV2": 2767
   },
   "fontes": {
     "eshop": "ok",
@@ -15,7 +15,7 @@
     "metacritic": "ok"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 130,
+  "metacriticRequests": 135,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000014526,
+      "title_id": 70010000134091,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 14,99",
+        "amount": "R$ 18,99",
         "currency": "BRL",
-        "raw_value": "14.99"
+        "raw_value": "18.99"
       },
       "discount_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 12,72",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-11T08:00:00Z",
-        "end_datetime": "2027-01-10T07:59:59Z"
+        "raw_value": "12.72",
+        "start_datetime": "2026-12-16T17:00:00Z",
+        "end_datetime": "2027-01-15T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000014526,
+      "title_id": 70010000134091,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 14,99",
+        "amount": "R$ 18,99",
         "currency": "BRL",
-        "raw_value": "14.99"
+        "raw_value": "18.99"
       },
       "discount_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 12,72",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-11T08:00:00Z",
-        "end_datetime": "2027-01-10T07:59:59Z"
+        "raw_value": "12.72",
+        "start_datetime": "2026-12-16T17:00:00Z",
+        "end_datetime": "2027-01-15T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -234,17 +234,17 @@
       }
     },
     "mcProduct": {
-      "id": 1300619611,
+      "id": 1300639484,
       "type": "game-title",
       "typeId": 13,
-      "title": "Valkyrie Saga",
-      "slug": "valkyrie-saga",
+      "title": "Doodle Hunt: Search Hidden Items",
+      "slug": "doodle-hunt-search-hidden-items",
       "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "Valkyrie Saga is an indie, retro platformer styled after PSX classics, giving you a chance to embark on an epic odyssey! \r\n\r\nPlay as Roll the Valkyrie, a divine warrior tasked by the gods with one mission: Stopping a floating island from cr…",
+      "premiereYear": 2024,
+      "description": "Doodle Hunt is a delightful seek-and-find game set in hand-drawn cityscapes. Explore charming maps, locate hidden items, and watch them come to life in color! An enchanting adventure for all ages.\r\n",
       "platform": "PC",
       "criticScoreSummary": {
-        "url": "/game/valkyrie-saga/critic-reviews/",
+        "url": "/game/doodle-hunt-search-hidden-items/critic-reviews/",
         "max": 100,
         "score": null,
         "normalizedScore": null,
@@ -254,22 +254,22 @@
         "negativeCount": null,
         "sentiment": null
       },
-      "releaseDate": "2026-01-26",
-      "releaseDateText": "2026-01-26",
+      "releaseDate": "2024-06-24",
+      "releaseDateText": "2024-06-24",
       "production": {
         "companies": [
           {
-            "id": 4000180016,
+            "id": 4000001559,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Public Void",
+            "name": "Revolt Games",
             "url": null
           },
           {
-            "id": 4000180016,
+            "id": 4000001559,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Public Void",
+            "name": "Revolt Games",
             "url": null
           }
         ],
@@ -278,8 +278,8 @@
       },
       "images": [
         {
-          "id": "6-1-989486-52",
-          "filename": "6-1-989486-52.jpg",
+          "id": "6-1-1030800-52",
+          "filename": "6-1-1030800-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -296,13 +296,13 @@
           "height": 215,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-989486-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-1030800-52.jpg",
           "mediaType": null,
           "provider": "6"
         },
         {
-          "id": "6-1-989486-52",
-          "filename": "6-1-989486-52.jpg",
+          "id": "6-1-1030800-52",
+          "filename": "6-1-1030800-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -319,7 +319,7 @@
           "height": 215,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-989486-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-1030800-52.jpg",
           "mediaType": null,
           "provider": "6"
         }
@@ -327,8 +327,8 @@
       "video": null,
       "genres": [
         {
-          "id": 2300612699,
-          "name": "3D Platformer"
+          "id": 2300631903,
+          "name": "Hidden Object"
         }
       ],
       "rating": null,
@@ -342,7 +342,7 @@
           "id": 1500000019,
           "name": "PC",
           "criticScoreSummary": {
-            "url": "/game/valkyrie-saga/critic-reviews/?platform=pc",
+            "url": "/game/doodle-hunt-search-hidden-items/critic-reviews/?platform=pc",
             "max": 100,
             "score": null,
             "normalizedScore": null,
@@ -352,35 +352,16 @@
             "negativeCount": null,
             "sentiment": null
           },
-          "relatedGameId": 1400745103,
+          "relatedGameId": 1400773438,
           "isLeadPlatform": true,
-          "releaseDate": "2026-01-26",
+          "releaseDate": "2024-06-24",
           "slug": "pc"
-        },
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2",
-          "criticScoreSummary": {
-            "url": "/game/valkyrie-saga/critic-reviews/?platform=nintendo-switch-2",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400929663,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-07-30",
-          "slug": "nintendo-switch-2"
         },
         {
           "id": 1500000124,
           "name": "Nintendo Switch",
           "criticScoreSummary": {
-            "url": "/game/valkyrie-saga/critic-reviews/?platform=nintendo-switch",
+            "url": "/game/doodle-hunt-search-hidden-items/critic-reviews/?platform=nintendo-switch",
             "max": 100,
             "score": null,
             "normalizedScore": null,
@@ -390,25 +371,30 @@
             "negativeCount": null,
             "sentiment": null
           },
-          "relatedGameId": 1400958717,
+          "relatedGameId": 1400780711,
           "isLeadPlatform": false,
-          "releaseDate": "2026-10-15",
+          "releaseDate": "2024-07-25",
           "slug": "nintendo-switch"
         }
       ],
       "gameTaxonomy": {
-        "franchises": [],
+        "franchises": [
+          {
+            "id": 1100010367,
+            "name": "Doodle Hunt"
+          }
+        ],
         "family": {
-          "id": 1200612699,
-          "name": "Valkyrie Saga"
+          "id": 1200631903,
+          "name": "Doodle Hunt: Search Hidden Items"
         },
         "title": {
-          "id": 1300619611,
-          "name": "Valkyrie Saga"
+          "id": 1300639484,
+          "name": "Doodle Hunt: Search Hidden Items"
         },
         "game": {
-          "id": 1400745103,
-          "name": "Valkyrie Saga"
+          "id": 1400773438,
+          "name": "Doodle Hunt: Search Hidden Items"
         },
         "platform": {
           "id": 1500000019,
@@ -417,7 +403,7 @@
       }
     },
     "mcUser": {
-      "id": "1400745103",
+      "id": "1400773438",
       "max": 10,
       "score": 0,
       "reviewCount": 0,
@@ -425,10 +411,10 @@
       "neutralCount": 0,
       "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/valkyrie-saga/user-reviews/?platform=pc"
+      "url": "/game/doodle-hunt-search-hidden-items/user-reviews/?platform=pc"
     },
     "mcUserPlatform": {
-      "id": "1400958717",
+      "id": "1400780711",
       "max": 10,
       "score": 0,
       "reviewCount": 0,
@@ -436,13 +422,13 @@
       "neutralCount": 0,
       "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/valkyrie-saga/user-reviews/?platform=nintendo-switch"
+      "url": "/game/doodle-hunt-search-hidden-items/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 744,
-    "depois": 737,
+    "antes": 743,
+    "depois": 736,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
