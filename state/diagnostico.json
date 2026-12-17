@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-17T19:00:25.251Z",
-  "segundos": 33,
+  "at": "2026-12-17T20:54:24.132Z",
+  "segundos": 22,
   "contagens": {
-    "eshop": 20743,
-    "deals": 4084,
+    "eshop": 20773,
+    "deals": 4120,
     "scored": 2503,
     "matched": 2461,
     "detailed": 2848,
@@ -12,10 +12,10 @@
   "fontes": {
     "eshop": "ok",
     "precos": "ok",
-    "metacritic": "ok"
+    "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 143,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,7 +186,7 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000083361,
+      "title_id": 70010000049589,
       "sales_status": "onsale",
       "regular_price": {
         "amount": "R$ 15,99",
@@ -197,8 +197,8 @@
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-12-17T08:00:00Z",
-        "end_datetime": "2027-01-07T07:59:59Z"
+        "start_datetime": "2026-12-17T17:00:00Z",
+        "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,7 +210,7 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000083361,
+      "title_id": 70010000049589,
       "sales_status": "onsale",
       "regular_price": {
         "amount": "R$ 15,99",
@@ -221,8 +221,8 @@
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-12-17T08:00:00Z",
-        "end_datetime": "2027-01-07T07:59:59Z"
+        "start_datetime": "2026-12-17T17:00:00Z",
+        "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,172 +232,6 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcProduct": {
-      "id": 1300784267,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "Solitaire Realms - Dragons",
-      "slug": "solitaire-realms-dragons",
-      "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "A classical Solitaire game with a legendary twist. Play classic Solitaire in an epic, dragon-filled world.\r\n\r\nThis game combines timeless Solitaire gameplay with a majestic, atmospheric presentation filled with rich colors, mythic scenes, a…",
-      "platform": "Nintendo Switch",
-      "criticScoreSummary": {
-        "url": "/game/solitaire-realms-dragons/critic-reviews/",
-        "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": null,
-        "positiveCount": null,
-        "neutralCount": null,
-        "negativeCount": null,
-        "sentiment": null
-      },
-      "releaseDate": "2026-12-10",
-      "releaseDateText": "2026-12-10",
-      "production": {
-        "companies": [
-          {
-            "id": 4000109480,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "TB Games",
-            "url": "/company/tb-games/"
-          },
-          {
-            "id": 4000109480,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "TB Games",
-            "url": "/company/tb-games/"
-          }
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "6-1-1323297-52",
-          "filename": "6-1-1323297-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1323297-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        },
-        {
-          "id": "6-1-1323297-52",
-          "filename": "6-1-1323297-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1323297-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        }
-      ],
-      "video": null,
-      "genres": [
-        {
-          "id": 2300776069,
-          "name": "Board"
-        }
-      ],
-      "rating": null,
-      "countries": [
-        "North America",
-        "Japan"
-      ],
-      "platforms": [
-        {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
-          "criticScoreSummary": {
-            "url": "/game/solitaire-realms-dragons/critic-reviews/?platform=nintendo-switch",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400979931,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-12-10",
-          "slug": "nintendo-switch"
-        }
-      ],
-      "gameTaxonomy": {
-        "franchises": [],
-        "family": {
-          "id": 1200776069,
-          "name": "Solitaire Realms - Dragons"
-        },
-        "title": {
-          "id": 1300784267,
-          "name": "Solitaire Realms - Dragons"
-        },
-        "game": {
-          "id": 1400979931,
-          "name": "Solitaire Realms - Dragons"
-        },
-        "platform": {
-          "id": 1500000124,
-          "name": "Nintendo Switch"
-        }
-      }
-    },
-    "mcUser": {
-      "id": "1400749512",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 1,
-      "positiveCount": 1,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/bloodrush-undying-wish/user-reviews/?platform=pc"
-    },
-    "mcUserPlatform": {
-      "id": "1400841293",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/bloodrush-undying-wish/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
