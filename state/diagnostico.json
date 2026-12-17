@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-17T07:19:10.749Z",
-  "segundos": 15,
+  "at": "2026-12-17T09:04:07.762Z",
+  "segundos": 49,
   "contagens": {
-    "eshop": 20730,
-    "deals": 3291,
-    "scored": 2446,
-    "matched": 2328,
-    "detailed": 2684,
-    "detailedV2": 2684
+    "eshop": 20727,
+    "deals": 3277,
+    "scored": 2454,
+    "matched": 2348,
+    "detailed": 2724,
+    "detailedV2": 2724
   },
   "fontes": {
     "eshop": "ok",
     "precos": "ok",
-    "metacritic": "indisponível (mantidos os dados anteriores)"
+    "metacritic": "ok"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 6,
+  "metacriticRequests": 130,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000133580,
+      "title_id": 70010000014526,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 18,99",
+        "amount": "R$ 14,99",
         "currency": "BRL",
-        "raw_value": "18.99"
+        "raw_value": "14.99"
       },
       "discount_price": {
-        "amount": "R$ 12,72",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "12.72",
-        "start_datetime": "2026-12-10T17:00:00Z",
-        "end_datetime": "2027-01-09T07:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-11T08:00:00Z",
+        "end_datetime": "2027-01-10T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000133580,
+      "title_id": 70010000014526,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 18,99",
+        "amount": "R$ 14,99",
         "currency": "BRL",
-        "raw_value": "18.99"
+        "raw_value": "14.99"
       },
       "discount_price": {
-        "amount": "R$ 12,72",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "12.72",
-        "start_datetime": "2026-12-10T17:00:00Z",
-        "end_datetime": "2027-01-09T07:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-11T08:00:00Z",
+        "end_datetime": "2027-01-10T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,12 +232,217 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300619611,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Valkyrie Saga",
+      "slug": "valkyrie-saga",
+      "mustPlay": false,
+      "premiereYear": 2026,
+      "description": "Valkyrie Saga is an indie, retro platformer styled after PSX classics, giving you a chance to embark on an epic odyssey! \r\n\r\nPlay as Roll the Valkyrie, a divine warrior tasked by the gods with one mission: Stopping a floating island from cr…",
+      "platform": "PC",
+      "criticScoreSummary": {
+        "url": "/game/valkyrie-saga/critic-reviews/",
+        "max": 100,
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": null,
+        "positiveCount": null,
+        "neutralCount": null,
+        "negativeCount": null,
+        "sentiment": null
+      },
+      "releaseDate": "2026-01-26",
+      "releaseDateText": "2026-01-26",
+      "production": {
+        "companies": [
+          {
+            "id": 4000180016,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Public Void",
+            "url": null
+          },
+          {
+            "id": 4000180016,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Public Void",
+            "url": null
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "6-1-989486-52",
+          "filename": "6-1-989486-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 460,
+          "height": 215,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-989486-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "6-1-989486-52",
+          "filename": "6-1-989486-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 460,
+          "height": 215,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-989486-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        }
+      ],
+      "video": null,
+      "genres": [
+        {
+          "id": 2300612699,
+          "name": "3D Platformer"
+        }
+      ],
+      "rating": null,
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe"
+      ],
+      "platforms": [
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/valkyrie-saga/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400745103,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-01-26",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000154,
+          "name": "Nintendo Switch 2",
+          "criticScoreSummary": {
+            "url": "/game/valkyrie-saga/critic-reviews/?platform=nintendo-switch-2",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400929663,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-07-30",
+          "slug": "nintendo-switch-2"
+        },
+        {
+          "id": 1500000124,
+          "name": "Nintendo Switch",
+          "criticScoreSummary": {
+            "url": "/game/valkyrie-saga/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400958717,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-10-15",
+          "slug": "nintendo-switch"
+        }
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200612699,
+          "name": "Valkyrie Saga"
+        },
+        "title": {
+          "id": 1300619611,
+          "name": "Valkyrie Saga"
+        },
+        "game": {
+          "id": 1400745103,
+          "name": "Valkyrie Saga"
+        },
+        "platform": {
+          "id": 1500000019,
+          "name": "PC"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400745103",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/valkyrie-saga/user-reviews/?platform=pc"
+    },
+    "mcUserPlatform": {
+      "id": "1400958717",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/valkyrie-saga/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 743,
-    "depois": 736,
+    "antes": 744,
+    "depois": 737,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
