@@ -1,22 +1,21 @@
 {
-  "at": "2026-12-18T13:12:16.776Z",
-  "segundos": 120,
+  "at": "2026-12-18T14:58:45.254Z",
+  "segundos": 22,
   "contagens": {
-    "eshop": 20779,
-    "deals": 4135,
-    "scored": 2550,
-    "matched": 2514,
+    "eshop": 20781,
+    "deals": 4140,
+    "scored": 2551,
+    "matched": 2515,
     "detailed": 2993,
     "detailedV2": 2993
   },
   "fontes": {
     "eshop": "ok",
-    "eua": "ok",
     "precos": "ok",
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
-  "algoliaRequests": 852,
-  "metacriticRequests": 69,
+  "algoliaRequests": 208,
+  "metacriticRequests": 13,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -187,12 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000056356,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 0,00",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "0"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -227,88 +233,191 @@
         "gift_rate": "0"
       }
     },
-    "mcFinderKeys": [
-      "id",
-      "totalResults",
-      "items",
-      "… +2"
-    ],
-    "mcFinderItem": {
-      "id": 1300679027,
+    "mcProduct": {
+      "id": 1300477052,
       "type": "game-title",
       "typeId": 13,
-      "title": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
-      "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo",
-      "premiereYear": 2025,
-      "releaseDate": "2025-06-05",
-      "rating": "E10+",
-      "rank": 1,
-      "seoUrl": null,
-      "image": {
-        "id": null,
-        "filename": "7-1749776519.jpg",
-        "dateCreated": {
-          "date": null,
-          "timezone": null
-        },
-        "alt": null,
-        "credits": null,
-        "path": null,
-        "cropGravity": null,
-        "crop": null,
-        "caption": null,
-        "typeName": null,
-        "imageUrl": null,
-        "width": 426,
-        "height": 617,
-        "sType": null,
-        "bucketType": "catalog",
-        "bucketPath": "/provider/7/2/7-1749776519.jpg",
-        "mediaType": null,
-        "provider": null
-      },
+      "title": "Fantasy of Eden",
+      "slug": "fantasy-of-eden",
+      "mustPlay": false,
+      "premiereYear": 2017,
+      "description": "This game is 2D open world RPG. You will advance games by clearing quests that occur in towns and others. Battle is a turn-based battle of symbol encounter.\r\n",
+      "platform": "PC",
       "criticScoreSummary": {
-        "url": "/game/the-legend-of-zelda-tears-of-the-kingdom-nintendo/critic-reviews/",
+        "url": "/game/fantasy-of-eden/critic-reviews/",
         "max": 100,
-        "score": 95,
-        "reviewCount": 18,
-        "positiveCount": 18,
-        "neutralCount": 0,
-        "negativeCount": 0,
-        "sentiment": "Universal acclaim"
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": null,
+        "positiveCount": null,
+        "neutralCount": null,
+        "negativeCount": null,
+        "sentiment": null
       },
+      "releaseDate": "2017-11-10",
+      "releaseDateText": "2017-11-10",
+      "production": {
+        "companies": [
+          {
+            "id": 4000019916,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "HUNTERS",
+            "url": "/company/hunters/"
+          },
+          {
+            "id": 4000019916,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "HUNTERS",
+            "url": "/company/hunters/"
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "6-1-652118-52",
+          "filename": "6-1-652118-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 460,
+          "height": 215,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-652118-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "6-1-652118-52",
+          "filename": "6-1-652118-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 460,
+          "height": 215,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-652118-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        }
+      ],
+      "video": null,
       "genres": [
         {
-          "id": null,
-          "name": "Open-World Action"
+          "id": 2300473820,
+          "name": "JRPG"
         }
       ],
-      "numberOfSeasons": 0,
-      "season": null,
-      "network": null,
+      "rating": null,
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe"
+      ],
       "platforms": [
         {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2"
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/fantasy-of-eden/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400530007,
+          "isLeadPlatform": true,
+          "releaseDate": "2017-11-10",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000124,
+          "name": "Nintendo Switch",
+          "criticScoreSummary": {
+            "url": "/game/fantasy-of-eden/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400982836,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-12-17",
+          "slug": "nintendo-switch"
         }
       ],
-      "inTheaters": false,
-      "description": "Upgrade your adventures in Hyrule on the Nintendo Switch 2 system! Jump back into the Legend of Zelda: Breath of the Wild and The Legend of Zelda: Tears of the Kingdom games, now with enhanced resolution, increased frame rates, HDR support,…",
-      "duration": 0,
-      "streamingDates": {
-        "videoClosestPastAvailableDate": null,
-        "videoClosestFutureAvailableDate": null,
-        "videoClosestPastExpiryDate": null,
-        "videoClosestFutureExpiryDate": null,
-        "videoClosestPastAvailableNetworkId": null,
-        "videoClosestFutureAvailableNetworkId": null,
-        "videoClosestPastExpiryNetworkId": null,
-        "videoClosestFutureExpiryNetworkId": null,
-        "networkStreamingDates": null
-      },
-      "userScore": {
-        "score": 8.7
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200473820,
+          "name": "Fantasy of Eden"
+        },
+        "title": {
+          "id": 1300477052,
+          "name": "Fantasy of Eden"
+        },
+        "game": {
+          "id": 1400530007,
+          "name": "Fantasy of Eden"
+        },
+        "platform": {
+          "id": 1500000019,
+          "name": "PC"
+        }
       }
+    },
+    "mcUser": {
+      "id": "1400530007",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 1,
+      "positiveCount": 1,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/fantasy-of-eden/user-reviews/?platform=pc"
+    },
+    "mcUserPlatform": {
+      "id": "1400982836",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/fantasy-of-eden/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
@@ -316,7 +425,7 @@
     "antes": 743,
     "depois": 736,
     "eua": {
-      "conferidos": 561,
+      "conferidos": 0,
       "aVenda": 0
     },
     "dlc": 7
