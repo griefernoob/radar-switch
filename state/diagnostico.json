@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-18T09:02:39.001Z",
-  "segundos": 44,
+  "at": "2026-12-18T10:56:35.748Z",
+  "segundos": 41,
   "contagens": {
-    "eshop": 20770,
-    "deals": 3980,
-    "scored": 2527,
-    "matched": 2488,
-    "detailed": 2958,
-    "detailedV2": 2958
+    "eshop": 20781,
+    "deals": 4135,
+    "scored": 2550,
+    "matched": 2514,
+    "detailed": 2993,
+    "detailedV2": 2993
   },
   "fontes": {
     "eshop": "ok",
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000068760,
+      "title_id": 70010000018222,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 17,89",
+        "amount": "R$ 15,00",
         "currency": "BRL",
-        "raw_value": "17.89"
+        "raw_value": "15"
       },
       "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-12-17T18:00:00Z",
-        "end_datetime": "2027-01-03T17:59:59Z"
+        "start_datetime": "2026-12-18T08:00:00Z",
+        "end_datetime": "2027-01-09T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000068760,
+      "title_id": 70010000018222,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 17,89",
+        "amount": "R$ 15,00",
         "currency": "BRL",
-        "raw_value": "17.89"
+        "raw_value": "15"
       },
       "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-12-17T18:00:00Z",
-        "end_datetime": "2027-01-03T17:59:59Z"
+        "start_datetime": "2026-12-18T08:00:00Z",
+        "end_datetime": "2027-01-09T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -234,50 +234,43 @@
       }
     },
     "mcProduct": {
-      "id": 1300625144,
+      "id": 1300696624,
       "type": "game-title",
       "typeId": 13,
-      "title": "Outbound",
-      "slug": "outbound",
+      "title": "Chillin' by the Fire",
+      "slug": "chillin-by-the-fire",
       "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "Outbound is an open-world exploration game set in a utopian near future. \r\n\r\nStart with an empty camper van and turn it into the home of your dreams - alone or together with your friends. Build and explore at your own pace. Scavenge materia…",
-      "platform": "PC",
+      "premiereYear": 2025,
+      "description": "Campfires. Humanity's oldest social network.\r\n\r\nOnly the faint crackling of firewood fills the night. A quiet, low-poly world, where each player's voice blends with the flickering of the campfire—that's \"Chillin' by the Fire\", the campfire …",
+      "platform": "Nintendo Switch 2",
       "criticScoreSummary": {
-        "url": "/game/outbound/critic-reviews/",
+        "url": "/game/chillin-by-the-fire/critic-reviews/",
         "max": 100,
-        "score": 64,
-        "normalizedScore": 64.16,
-        "reviewCount": 23,
-        "positiveCount": 7,
-        "neutralCount": 12,
-        "negativeCount": 4,
-        "sentiment": "Mixed or average"
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": 2,
+        "positiveCount": 1,
+        "neutralCount": 1,
+        "negativeCount": 0,
+        "sentiment": null
       },
-      "releaseDate": "2026-05-11",
-      "releaseDateText": "2026-05-11",
+      "releaseDate": "2025-07-31",
+      "releaseDateText": "2025-07-31",
       "production": {
         "companies": [
           {
-            "id": 4000183605,
+            "id": 4000236667,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Square Glade Games",
-            "url": null
+            "name": "Oink Games",
+            "url": "/company/oink-games/"
           },
           {
-            "id": 4000231096,
+            "id": 4000236667,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Silver Lining Interactive",
-            "url": null
-          },
-          {
-            "id": 4000183605,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Square Glade Games",
-            "url": null
+            "name": "Oink Games",
+            "url": "/company/oink-games/"
           }
         ],
         "officialSite": null,
@@ -285,8 +278,8 @@
       },
       "images": [
         {
-          "id": "7-1778172242",
-          "filename": "7-1778172242.jpg",
+          "id": "6-1-1147363-59",
+          "filename": "6-1-1147363-59.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -299,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 460,
-          "height": 215,
+          "width": 700,
+          "height": 700,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1778172242.jpg",
+          "bucketPath": "/provider/6/12/6-1-1147363-59.jpg",
           "mediaType": null,
-          "provider": "7"
+          "provider": "6"
         },
         {
-          "id": "7-1778172249",
-          "filename": "7-1778172249.jpg",
+          "id": "6-1-1147363-59",
+          "filename": "6-1-1147363-59.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -322,130 +315,90 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 688,
-          "height": 950,
+          "width": 700,
+          "height": 700,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1778172249.jpg",
+          "bucketPath": "/provider/6/12/6-1-1147363-59.jpg",
           "mediaType": null,
-          "provider": "7"
+          "provider": "6"
         }
       ],
       "video": null,
       "genres": [
         {
-          "id": 2300617761,
-          "name": "Open-World Action"
+          "id": 2300688784,
+          "name": "Simulation"
         }
       ],
-      "rating": null,
+      "rating": "E",
       "countries": [
         "North America",
         "Japan",
-        "Europe",
-        "… +1"
+        "Europe"
       ],
       "platforms": [
         {
-          "id": 1500000019,
-          "name": "PC",
+          "id": 1500000154,
+          "name": "Nintendo Switch 2",
           "criticScoreSummary": {
-            "url": "/game/outbound/critic-reviews/?platform=pc",
-            "max": 100,
-            "score": 64,
-            "normalizedScore": 64.16,
-            "reviewCount": 23,
-            "positiveCount": 7,
-            "neutralCount": 12,
-            "negativeCount": 4,
-            "sentiment": "Mixed or average"
-          },
-          "relatedGameId": 1400753359,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-05-11",
-          "slug": "pc"
-        },
-        {
-          "id": 1500000128,
-          "name": "PlayStation 5",
-          "criticScoreSummary": {
-            "url": "/game/outbound/critic-reviews/?platform=playstation-5",
-            "max": 100,
-            "score": 69,
-            "normalizedScore": 68.5,
-            "reviewCount": 16,
-            "positiveCount": 6,
-            "neutralCount": 10,
-            "negativeCount": 0,
-            "sentiment": "Mixed or average"
-          },
-          "relatedGameId": 1400851964,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-05-14",
-          "slug": "playstation-5"
-        },
-        {
-          "id": 1500000129,
-          "name": "Xbox Series X",
-          "criticScoreSummary": {
-            "url": "/game/outbound/critic-reviews/?platform=xbox-series-x",
+            "url": "/game/chillin-by-the-fire/critic-reviews/?platform=nintendo-switch-2",
             "max": 100,
             "score": null,
             "normalizedScore": null,
-            "reviewCount": 3,
-            "positiveCount": 0,
-            "neutralCount": 3,
+            "reviewCount": 2,
+            "positiveCount": 1,
+            "neutralCount": 1,
             "negativeCount": 0,
             "sentiment": null
           },
-          "relatedGameId": 1400851965,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-05-11",
-          "slug": "xbox-series-x"
-        },
-        "… +2"
+          "relatedGameId": 1400853173,
+          "isLeadPlatform": true,
+          "releaseDate": "2025-07-31",
+          "slug": "nintendo-switch-2"
+        }
       ],
       "gameTaxonomy": {
         "franchises": [],
         "family": {
-          "id": 1200617761,
-          "name": "Outbound"
+          "id": 1200688784,
+          "name": "Chillin' by the Fire"
         },
         "title": {
-          "id": 1300625144,
-          "name": "Outbound"
+          "id": 1300696624,
+          "name": "Chillin' by the Fire"
         },
         "game": {
-          "id": 1400753359,
-          "name": "Outbound"
+          "id": 1400853173,
+          "name": "Chillin' by the Fire"
         },
         "platform": {
-          "id": 1500000019,
-          "name": "PC"
+          "id": 1500000154,
+          "name": "Nintendo Switch 2"
         }
       }
     },
     "mcUser": {
-      "id": "1400753359",
+      "id": "1400853173",
       "max": 10,
-      "score": 5.5,
-      "reviewCount": 26,
-      "positiveCount": 10,
-      "neutralCount": 7,
-      "negativeCount": 9,
+      "score": 5.4,
+      "reviewCount": 5,
+      "positiveCount": 2,
+      "neutralCount": 1,
+      "negativeCount": 2,
       "sentiment": "Mixed or average",
-      "url": "/game/outbound/user-reviews/?platform=pc"
+      "url": "/game/chillin-by-the-fire/user-reviews/?platform=nintendo-switch-2"
     },
     "mcUserPlatform": {
-      "id": "1400881600",
+      "id": "1400896304",
       "max": 10,
       "score": 0,
-      "reviewCount": 0,
+      "reviewCount": 2,
       "positiveCount": 0,
       "neutralCount": 0,
-      "negativeCount": 0,
+      "negativeCount": 2,
       "sentiment": null,
-      "url": "/game/xmas-survivors/user-reviews/?platform=nintendo-switch"
+      "url": "/game/the-relic-first-guardian/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
