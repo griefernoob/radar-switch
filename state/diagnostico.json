@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-18T02:59:04.243Z",
-  "segundos": 34,
+  "at": "2026-12-18T04:59:51.291Z",
+  "segundos": 25,
   "contagens": {
-    "eshop": 20773,
-    "deals": 4128,
+    "eshop": 20772,
+    "deals": 4129,
     "scored": 2524,
-    "matched": 2484,
+    "matched": 2485,
     "detailed": 2920,
     "detailedV2": 2920
   },
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 112,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000049589,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 15,99",
-        "currency": "BRL",
-        "raw_value": "15.99"
-      },
-      "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-17T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000049589,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 15,99",
-        "currency": "BRL",
-        "raw_value": "15.99"
-      },
-      "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-17T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,246 +232,6 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcProduct": {
-      "id": 1300538009,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "A Little To The Left",
-      "slug": "a-little-to-the-left",
-      "mustPlay": false,
-      "premiereYear": 2022,
-      "description": "Sort, stack, and organize household objects into just the right spot in A Little to the Left, a tidy puzzle game with a mischievous cat who likes to shake things up! Which way should the clock hands point? How to arrange the eggs? Who put s…",
-      "platform": "PC",
-      "criticScoreSummary": {
-        "url": "/game/a-little-to-the-left/critic-reviews/",
-        "max": 100,
-        "score": 75,
-        "normalizedScore": 74.8966,
-        "reviewCount": 26,
-        "positiveCount": 18,
-        "neutralCount": 5,
-        "negativeCount": 1,
-        "sentiment": "Generally favorable"
-      },
-      "releaseDate": "2022-11-08",
-      "releaseDateText": "2022-11-08",
-      "production": {
-        "companies": [
-          {
-            "id": 4000159973,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "Max Inferno",
-            "url": null
-          },
-          {
-            "id": 4000160758,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Secret Mode",
-            "url": null
-          }
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "6-1-802446-52",
-          "filename": "6-1-802446-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 460,
-          "height": 215,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-802446-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        },
-        {
-          "id": "6-1-802446-52",
-          "filename": "6-1-802446-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 460,
-          "height": 215,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-802446-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        }
-      ],
-      "video": {
-        "videoId": 10122141,
-        "slug": "a-little-to-the-left",
-        "title": "A Little to the Left - Launch Trailer",
-        "videoTitle": "A Little to the Left - Launch Trailer",
-        "duration": 51,
-        "providerId": null,
-        "type": null,
-        "contentType": null,
-        "contentTypeId": 0,
-        "url": null,
-        "description": null,
-        "originalAirDate": "2022-11-09T10:30:00.000+00:00",
-        "displayDatePublished": {
-          "date": "2022-11-09T10:30:00.000+00:00",
-          "timezone": null
-        },
-        "seasonNumber": null,
-        "episodeNumber": null,
-        "images": [],
-        "jwPlayerId": "blgGpupl",
-        "manifestUrl": "https://cdn.jwplayer.com/manifests/blgGpupl.m3u8",
-        "embedUrl": "https://cdn.jwplayer.com/players/blgGpupl.html",
-        "posterImages": [
-          {
-            "width": 720,
-            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/w7k7mw9i-720.jpg"
-          },
-          {
-            "width": 1280,
-            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/w7k7mw9i-1280.jpg"
-          }
-        ]
-      },
-      "genres": [
-        {
-          "id": 2300532962,
-          "name": "Puzzle"
-        }
-      ],
-      "rating": "E",
-      "countries": [
-        "North America",
-        "Japan",
-        "Europe",
-        "… +1"
-      ],
-      "platforms": [
-        {
-          "id": 1500000019,
-          "name": "PC",
-          "criticScoreSummary": {
-            "url": "/game/a-little-to-the-left/critic-reviews/?platform=pc",
-            "max": 100,
-            "score": 75,
-            "normalizedScore": 74.8966,
-            "reviewCount": 26,
-            "positiveCount": 18,
-            "neutralCount": 5,
-            "negativeCount": 1,
-            "sentiment": "Generally favorable"
-          },
-          "relatedGameId": 1400627732,
-          "isLeadPlatform": true,
-          "releaseDate": "2022-11-08",
-          "slug": "pc"
-        },
-        {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
-          "criticScoreSummary": {
-            "url": "/game/a-little-to-the-left/critic-reviews/?platform=nintendo-switch",
-            "max": 100,
-            "score": 75,
-            "normalizedScore": 74.7,
-            "reviewCount": 8,
-            "positiveCount": 4,
-            "neutralCount": 4,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
-          },
-          "relatedGameId": 1400650196,
-          "isLeadPlatform": false,
-          "releaseDate": "2022-11-09",
-          "slug": "nintendo-switch"
-        },
-        {
-          "id": 1500000129,
-          "name": "Xbox Series X",
-          "criticScoreSummary": {
-            "url": "/game/a-little-to-the-left/critic-reviews/?platform=xbox-series-x",
-            "max": 100,
-            "score": 77,
-            "normalizedScore": 77,
-            "reviewCount": 5,
-            "positiveCount": 2,
-            "neutralCount": 2,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
-          },
-          "relatedGameId": 1400751080,
-          "isLeadPlatform": false,
-          "releaseDate": "2024-02-15",
-          "slug": "xbox-series-x"
-        },
-        "… +5"
-      ],
-      "gameTaxonomy": {
-        "franchises": [],
-        "family": {
-          "id": 1200532962,
-          "name": "A Little To The Left"
-        },
-        "title": {
-          "id": 1300538009,
-          "name": "A Little To The Left"
-        },
-        "game": {
-          "id": 1400627732,
-          "name": "A Little To The Left"
-        },
-        "platform": {
-          "id": 1500000019,
-          "name": "PC"
-        }
-      }
-    },
-    "mcUser": {
-      "id": "1400482677",
-      "max": 10,
-      "score": 6,
-      "reviewCount": 327,
-      "positiveCount": 157,
-      "neutralCount": 57,
-      "negativeCount": 113,
-      "sentiment": "Mixed or average",
-      "url": "/game/ancestors-the-humankind-odyssey/user-reviews/?platform=pc"
-    },
-    "mcUserPlatform": {
-      "id": "1400962317",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/ancestors-the-humankind-odyssey/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
