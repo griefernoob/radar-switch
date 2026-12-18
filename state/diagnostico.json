@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-18T19:03:26.163Z",
-  "segundos": 34,
+  "at": "2026-12-18T20:52:19.051Z",
+  "segundos": 18,
   "contagens": {
-    "eshop": 20778,
-    "deals": 4266,
+    "eshop": 20776,
+    "deals": 4267,
     "scored": 2564,
-    "matched": 2532,
+    "matched": 2531,
     "detailed": 3024,
     "detailedV2": 3024
   },
   "fontes": {
     "eshop": "ok",
     "precos": "ok",
-    "metacritic": "ok"
+    "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 133,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000080825,
+      "title_id": 70070000037703,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 17,00",
+        "amount": "R$ 14,57",
         "currency": "BRL",
-        "raw_value": "17"
+        "raw_value": "14.57"
       },
       "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-12-06T17:00:00Z",
-        "end_datetime": "2026-12-20T07:59:59Z"
+        "start_datetime": "2026-12-07T17:00:00Z",
+        "end_datetime": "2026-12-28T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000080825,
+      "title_id": 70070000037703,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 17,00",
+        "amount": "R$ 14,57",
         "currency": "BRL",
-        "raw_value": "17"
+        "raw_value": "14.57"
       },
       "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-12-06T17:00:00Z",
-        "end_datetime": "2026-12-20T07:59:59Z"
+        "start_datetime": "2026-12-07T17:00:00Z",
+        "end_datetime": "2026-12-28T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,222 +232,6 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcProduct": {
-      "id": 1300741498,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "Sonic Pico Park",
-      "slug": "sonic-pico-park",
-      "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "The latest entry in the PICO PARK series is a collaboration with SEGA's Sonic the Hedgehog!\r\n\r\nSonic the Hedgehog, celebrating its 35th anniversary this year, joins the latest entry in the PICO PARK series, a series that has sold over 8 mil…",
-      "platform": "PlayStation 5",
-      "criticScoreSummary": {
-        "url": "/game/sonic-pico-park/critic-reviews/",
-        "max": 100,
-        "score": 78,
-        "normalizedScore": 78.1818,
-        "reviewCount": 11,
-        "positiveCount": 9,
-        "neutralCount": 2,
-        "negativeCount": 0,
-        "sentiment": "Generally favorable"
-      },
-      "releaseDate": "2026-11-12",
-      "releaseDateText": "2026-11-12",
-      "production": {
-        "companies": [
-          {
-            "id": 4000117173,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "TECOPARK",
-            "url": "/company/tecopark/"
-          },
-          {
-            "id": 4000278244,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "PICO PARK Inc.",
-            "url": null
-          }
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "7-1793899358",
-          "filename": "7-1793899358.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 1576,
-          "height": 883,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1793899358.jpg",
-          "mediaType": null,
-          "provider": "7"
-        },
-        {
-          "id": "7-1793899365",
-          "filename": "7-1793899365.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 274,
-          "height": 419,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1793899365.jpg",
-          "mediaType": null,
-          "provider": "7"
-        }
-      ],
-      "video": null,
-      "genres": [
-        {
-          "id": 2300733441,
-          "name": "Action Puzzle"
-        }
-      ],
-      "rating": "E",
-      "countries": [
-        "North America",
-        "Japan",
-        "Europe",
-        "… +1"
-      ],
-      "platforms": [
-        {
-          "id": 1500000019,
-          "name": "PC",
-          "criticScoreSummary": {
-            "url": "/game/sonic-pico-park/critic-reviews/?platform=pc",
-            "max": 100,
-            "score": 83,
-            "normalizedScore": 83,
-            "reviewCount": 5,
-            "positiveCount": 5,
-            "neutralCount": 0,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
-          },
-          "relatedGameId": 1400918784,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-11-12",
-          "slug": "pc"
-        },
-        {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
-          "criticScoreSummary": {
-            "url": "/game/sonic-pico-park/critic-reviews/?platform=nintendo-switch",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": 1,
-            "positiveCount": 0,
-            "neutralCount": 1,
-            "negativeCount": 0,
-            "sentiment": null
-          },
-          "relatedGameId": 1400949497,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-11-12",
-          "slug": "nintendo-switch"
-        },
-        {
-          "id": 1500000121,
-          "name": "Xbox One",
-          "criticScoreSummary": {
-            "url": "/game/sonic-pico-park/critic-reviews/?platform=xbox-one",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400966788,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-11-12",
-          "slug": "xbox-one"
-        },
-        "… +3"
-      ],
-      "gameTaxonomy": {
-        "franchises": [
-          {
-            "id": 1100000380,
-            "name": "Sonic the Hedgehog"
-          },
-          {
-            "id": 1100010015,
-            "name": "PICO PARK"
-          }
-        ],
-        "family": {
-          "id": 1200733441,
-          "name": "Sonic Pico Park"
-        },
-        "title": {
-          "id": 1300741498,
-          "name": "Sonic Pico Park"
-        },
-        "game": {
-          "id": 1400918785,
-          "name": "Sonic Pico Park"
-        },
-        "platform": {
-          "id": 1500000128,
-          "name": "PlayStation 5"
-        }
-      }
-    },
-    "mcUser": {
-      "id": "1400964310",
-      "max": 10,
-      "score": 6.8,
-      "reviewCount": 41,
-      "positiveCount": 23,
-      "neutralCount": 7,
-      "negativeCount": 11,
-      "sentiment": "Mixed or average",
-      "url": "/game/shrek-2-remastered/user-reviews/?platform=playstation-5"
-    },
-    "mcUserPlatform": {
-      "id": "1400964308",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/shrek-2-remastered/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
