@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-18T01:17:49.448Z",
-  "segundos": 37,
+  "at": "2026-12-18T02:59:04.243Z",
+  "segundos": 34,
   "contagens": {
-    "eshop": 20772,
-    "deals": 4126,
+    "eshop": 20773,
+    "deals": 4128,
     "scored": 2524,
-    "matched": 2485,
+    "matched": 2484,
     "detailed": 2920,
     "detailedV2": 2920
   },
   "fontes": {
     "eshop": "ok",
     "precos": "ok",
-    "metacritic": "ok"
+    "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
   "metacriticRequests": 112,
@@ -234,43 +234,43 @@
       }
     },
     "mcProduct": {
-      "id": 1300734455,
+      "id": 1300538009,
       "type": "game-title",
       "typeId": 13,
-      "title": "CRYMELIGHT",
-      "slug": "crymelight",
+      "title": "A Little To The Left",
+      "slug": "a-little-to-the-left",
       "mustPlay": false,
-      "premiereYear": 2026,
-      "description": " CRYMELIGHT is a roguelike action game set in the world of the afterlife, where girls confront their sins as they fight to gain their freedom. ",
+      "premiereYear": 2022,
+      "description": "Sort, stack, and organize household objects into just the right spot in A Little to the Left, a tidy puzzle game with a mischievous cat who likes to shake things up! Which way should the clock hands point? How to arrange the eggs? Who put s…",
       "platform": "PC",
       "criticScoreSummary": {
-        "url": "/game/crymelight/critic-reviews/",
+        "url": "/game/a-little-to-the-left/critic-reviews/",
         "max": 100,
-        "score": 69,
-        "normalizedScore": 68.5,
-        "reviewCount": 4,
-        "positiveCount": 1,
-        "neutralCount": 3,
-        "negativeCount": 0,
-        "sentiment": "Mixed or average"
+        "score": 75,
+        "normalizedScore": 74.8966,
+        "reviewCount": 26,
+        "positiveCount": 18,
+        "neutralCount": 5,
+        "negativeCount": 1,
+        "sentiment": "Generally favorable"
       },
-      "releaseDate": "2026-12-01",
-      "releaseDateText": "2026-12-01",
+      "releaseDate": "2022-11-08",
+      "releaseDateText": "2022-11-08",
       "production": {
         "companies": [
           {
-            "id": 4000006894,
+            "id": 4000159973,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "FuRyu",
-            "url": "/company/furyu/"
+            "name": "Max Inferno",
+            "url": null
           },
           {
-            "id": 4000006894,
+            "id": 4000160758,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "FuRyu",
-            "url": "/company/furyu/"
+            "name": "Secret Mode",
+            "url": null
           }
         ],
         "officialSite": null,
@@ -278,8 +278,8 @@
       },
       "images": [
         {
-          "id": "7-1793814040",
-          "filename": "7-1793814040.jpg",
+          "id": "6-1-802446-52",
+          "filename": "6-1-802446-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -292,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 1573,
-          "height": 825,
+          "width": 460,
+          "height": 215,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1793814040.jpg",
+          "bucketPath": "/provider/6/12/6-1-802446-52.jpg",
           "mediaType": null,
-          "provider": "7"
+          "provider": "6"
         },
         {
-          "id": "7-1793814050",
-          "filename": "7-1793814050.jpg",
+          "id": "6-1-802446-52",
+          "filename": "6-1-802446-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -315,106 +315,135 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 814,
-          "height": 1100,
+          "width": 460,
+          "height": 215,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1793814050.jpg",
+          "bucketPath": "/provider/6/12/6-1-802446-52.jpg",
           "mediaType": null,
-          "provider": "7"
+          "provider": "6"
         }
       ],
-      "video": null,
+      "video": {
+        "videoId": 10122141,
+        "slug": "a-little-to-the-left",
+        "title": "A Little to the Left - Launch Trailer",
+        "videoTitle": "A Little to the Left - Launch Trailer",
+        "duration": 51,
+        "providerId": null,
+        "type": null,
+        "contentType": null,
+        "contentTypeId": 0,
+        "url": null,
+        "description": null,
+        "originalAirDate": "2022-11-09T10:30:00.000+00:00",
+        "displayDatePublished": {
+          "date": "2022-11-09T10:30:00.000+00:00",
+          "timezone": null
+        },
+        "seasonNumber": null,
+        "episodeNumber": null,
+        "images": [],
+        "jwPlayerId": "blgGpupl",
+        "manifestUrl": "https://cdn.jwplayer.com/manifests/blgGpupl.m3u8",
+        "embedUrl": "https://cdn.jwplayer.com/players/blgGpupl.html",
+        "posterImages": [
+          {
+            "width": 720,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/w7k7mw9i-720.jpg"
+          },
+          {
+            "width": 1280,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/w7k7mw9i-1280.jpg"
+          }
+        ]
+      },
       "genres": [
         {
-          "id": 2300726422,
-          "name": "Roguelike"
+          "id": 2300532962,
+          "name": "Puzzle"
         }
       ],
-      "rating": null,
+      "rating": "E",
       "countries": [
         "North America",
         "Japan",
         "Europe",
-        "… +2"
+        "… +1"
       ],
       "platforms": [
-        {
-          "id": 1500000128,
-          "name": "PlayStation 5",
-          "criticScoreSummary": {
-            "url": "/game/crymelight/critic-reviews/?platform=playstation-5",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": 1,
-            "positiveCount": 0,
-            "neutralCount": 1,
-            "negativeCount": 0,
-            "sentiment": null
-          },
-          "relatedGameId": 1400908529,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-11-05",
-          "slug": "playstation-5"
-        },
         {
           "id": 1500000019,
           "name": "PC",
           "criticScoreSummary": {
-            "url": "/game/crymelight/critic-reviews/?platform=pc",
+            "url": "/game/a-little-to-the-left/critic-reviews/?platform=pc",
             "max": 100,
-            "score": 69,
-            "normalizedScore": 68.5,
-            "reviewCount": 4,
-            "positiveCount": 1,
-            "neutralCount": 3,
-            "negativeCount": 0,
-            "sentiment": "Mixed or average"
+            "score": 75,
+            "normalizedScore": 74.8966,
+            "reviewCount": 26,
+            "positiveCount": 18,
+            "neutralCount": 5,
+            "negativeCount": 1,
+            "sentiment": "Generally favorable"
           },
-          "relatedGameId": 1400908580,
+          "relatedGameId": 1400627732,
           "isLeadPlatform": true,
-          "releaseDate": "2026-12-01",
+          "releaseDate": "2022-11-08",
           "slug": "pc"
         },
         {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2",
+          "id": 1500000124,
+          "name": "Nintendo Switch",
           "criticScoreSummary": {
-            "url": "/game/crymelight/critic-reviews/?platform=nintendo-switch-2",
+            "url": "/game/a-little-to-the-left/critic-reviews/?platform=nintendo-switch",
             "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": 3,
-            "positiveCount": 1,
+            "score": 75,
+            "normalizedScore": 74.7,
+            "reviewCount": 8,
+            "positiveCount": 4,
+            "neutralCount": 4,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400650196,
+          "isLeadPlatform": false,
+          "releaseDate": "2022-11-09",
+          "slug": "nintendo-switch"
+        },
+        {
+          "id": 1500000129,
+          "name": "Xbox Series X",
+          "criticScoreSummary": {
+            "url": "/game/a-little-to-the-left/critic-reviews/?platform=xbox-series-x",
+            "max": 100,
+            "score": 77,
+            "normalizedScore": 77,
+            "reviewCount": 5,
+            "positiveCount": 2,
             "neutralCount": 2,
             "negativeCount": 0,
-            "sentiment": null
+            "sentiment": "Generally favorable"
           },
-          "relatedGameId": 1400908581,
+          "relatedGameId": 1400751080,
           "isLeadPlatform": false,
-          "releaseDate": "2026-11-04",
-          "slug": "nintendo-switch-2"
-        }
+          "releaseDate": "2024-02-15",
+          "slug": "xbox-series-x"
+        },
+        "… +5"
       ],
       "gameTaxonomy": {
-        "franchises": [
-          {
-            "id": 1100014738,
-            "name": "CRY (FuRyu Series)"
-          }
-        ],
+        "franchises": [],
         "family": {
-          "id": 1200726422,
-          "name": "CRYMELIGHT"
+          "id": 1200532962,
+          "name": "A Little To The Left"
         },
         "title": {
-          "id": 1300734455,
-          "name": "CRYMELIGHT"
+          "id": 1300538009,
+          "name": "A Little To The Left"
         },
         "game": {
-          "id": 1400908580,
-          "name": "CRYMELIGHT"
+          "id": 1400627732,
+          "name": "A Little To The Left"
         },
         "platform": {
           "id": 1500000019,
@@ -423,18 +452,18 @@
       }
     },
     "mcUser": {
-      "id": "1400908580",
+      "id": "1400482677",
       "max": 10,
-      "score": 7.8,
-      "reviewCount": 4,
-      "positiveCount": 2,
-      "neutralCount": 1,
-      "negativeCount": 1,
-      "sentiment": "Generally favorable",
-      "url": "/game/crymelight/user-reviews/?platform=pc"
+      "score": 6,
+      "reviewCount": 327,
+      "positiveCount": 157,
+      "neutralCount": 57,
+      "negativeCount": 113,
+      "sentiment": "Mixed or average",
+      "url": "/game/ancestors-the-humankind-odyssey/user-reviews/?platform=pc"
     },
     "mcUserPlatform": {
-      "id": "1400908581",
+      "id": "1400962317",
       "max": 10,
       "score": 0,
       "reviewCount": 0,
@@ -442,7 +471,7 @@
       "neutralCount": 0,
       "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/crymelight/user-reviews/?platform=nintendo-switch-2"
+      "url": "/game/ancestors-the-humankind-odyssey/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
