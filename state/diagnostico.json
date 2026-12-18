@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-18T10:56:35.748Z",
-  "segundos": 41,
+  "at": "2026-12-18T13:12:16.776Z",
+  "segundos": 120,
   "contagens": {
-    "eshop": 20781,
+    "eshop": 20779,
     "deals": 4135,
     "scored": 2550,
     "matched": 2514,
@@ -11,11 +11,12 @@
   },
   "fontes": {
     "eshop": "ok",
+    "eua": "ok",
     "precos": "ok",
-    "metacritic": "ok"
+    "metacritic": "indisponível (mantidos os dados anteriores)"
   },
-  "algoliaRequests": 208,
-  "metacriticRequests": 104,
+  "algoliaRequests": 852,
+  "metacriticRequests": 69,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +187,12 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000018222,
+      "title_id": 70010000056356,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 15,00",
+        "amount": "R$ 0,00",
         "currency": "BRL",
-        "raw_value": "15"
-      },
-      "discount_price": {
-        "amount": "R$ 11,99",
-        "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-18T08:00:00Z",
-        "end_datetime": "2027-01-09T07:59:59Z"
+        "raw_value": "0"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +204,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000018222,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 15,00",
-        "currency": "BRL",
-        "raw_value": "15"
-      },
-      "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-18T08:00:00Z",
-        "end_datetime": "2027-01-09T07:59:59Z"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -233,172 +227,88 @@
         "gift_rate": "0"
       }
     },
-    "mcProduct": {
-      "id": 1300696624,
+    "mcFinderKeys": [
+      "id",
+      "totalResults",
+      "items",
+      "… +2"
+    ],
+    "mcFinderItem": {
+      "id": 1300679027,
       "type": "game-title",
       "typeId": 13,
-      "title": "Chillin' by the Fire",
-      "slug": "chillin-by-the-fire",
-      "mustPlay": false,
+      "title": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
+      "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo",
       "premiereYear": 2025,
-      "description": "Campfires. Humanity's oldest social network.\r\n\r\nOnly the faint crackling of firewood fills the night. A quiet, low-poly world, where each player's voice blends with the flickering of the campfire—that's \"Chillin' by the Fire\", the campfire …",
-      "platform": "Nintendo Switch 2",
-      "criticScoreSummary": {
-        "url": "/game/chillin-by-the-fire/critic-reviews/",
-        "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": 2,
-        "positiveCount": 1,
-        "neutralCount": 1,
-        "negativeCount": 0,
-        "sentiment": null
-      },
-      "releaseDate": "2025-07-31",
-      "releaseDateText": "2025-07-31",
-      "production": {
-        "companies": [
-          {
-            "id": 4000236667,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "Oink Games",
-            "url": "/company/oink-games/"
-          },
-          {
-            "id": 4000236667,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Oink Games",
-            "url": "/company/oink-games/"
-          }
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "6-1-1147363-59",
-          "filename": "6-1-1147363-59.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 700,
-          "height": 700,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1147363-59.jpg",
-          "mediaType": null,
-          "provider": "6"
+      "releaseDate": "2025-06-05",
+      "rating": "E10+",
+      "rank": 1,
+      "seoUrl": null,
+      "image": {
+        "id": null,
+        "filename": "7-1749776519.jpg",
+        "dateCreated": {
+          "date": null,
+          "timezone": null
         },
-        {
-          "id": "6-1-1147363-59",
-          "filename": "6-1-1147363-59.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 700,
-          "height": 700,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1147363-59.jpg",
-          "mediaType": null,
-          "provider": "6"
-        }
-      ],
-      "video": null,
+        "alt": null,
+        "credits": null,
+        "path": null,
+        "cropGravity": null,
+        "crop": null,
+        "caption": null,
+        "typeName": null,
+        "imageUrl": null,
+        "width": 426,
+        "height": 617,
+        "sType": null,
+        "bucketType": "catalog",
+        "bucketPath": "/provider/7/2/7-1749776519.jpg",
+        "mediaType": null,
+        "provider": null
+      },
+      "criticScoreSummary": {
+        "url": "/game/the-legend-of-zelda-tears-of-the-kingdom-nintendo/critic-reviews/",
+        "max": 100,
+        "score": 95,
+        "reviewCount": 18,
+        "positiveCount": 18,
+        "neutralCount": 0,
+        "negativeCount": 0,
+        "sentiment": "Universal acclaim"
+      },
       "genres": [
         {
-          "id": 2300688784,
-          "name": "Simulation"
+          "id": null,
+          "name": "Open-World Action"
         }
       ],
-      "rating": "E",
-      "countries": [
-        "North America",
-        "Japan",
-        "Europe"
-      ],
+      "numberOfSeasons": 0,
+      "season": null,
+      "network": null,
       "platforms": [
         {
           "id": 1500000154,
-          "name": "Nintendo Switch 2",
-          "criticScoreSummary": {
-            "url": "/game/chillin-by-the-fire/critic-reviews/?platform=nintendo-switch-2",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": 2,
-            "positiveCount": 1,
-            "neutralCount": 1,
-            "negativeCount": 0,
-            "sentiment": null
-          },
-          "relatedGameId": 1400853173,
-          "isLeadPlatform": true,
-          "releaseDate": "2025-07-31",
-          "slug": "nintendo-switch-2"
-        }
-      ],
-      "gameTaxonomy": {
-        "franchises": [],
-        "family": {
-          "id": 1200688784,
-          "name": "Chillin' by the Fire"
-        },
-        "title": {
-          "id": 1300696624,
-          "name": "Chillin' by the Fire"
-        },
-        "game": {
-          "id": 1400853173,
-          "name": "Chillin' by the Fire"
-        },
-        "platform": {
-          "id": 1500000154,
           "name": "Nintendo Switch 2"
         }
+      ],
+      "inTheaters": false,
+      "description": "Upgrade your adventures in Hyrule on the Nintendo Switch 2 system! Jump back into the Legend of Zelda: Breath of the Wild and The Legend of Zelda: Tears of the Kingdom games, now with enhanced resolution, increased frame rates, HDR support,…",
+      "duration": 0,
+      "streamingDates": {
+        "videoClosestPastAvailableDate": null,
+        "videoClosestFutureAvailableDate": null,
+        "videoClosestPastExpiryDate": null,
+        "videoClosestFutureExpiryDate": null,
+        "videoClosestPastAvailableNetworkId": null,
+        "videoClosestFutureAvailableNetworkId": null,
+        "videoClosestPastExpiryNetworkId": null,
+        "videoClosestFutureExpiryNetworkId": null,
+        "networkStreamingDates": null
+      },
+      "userScore": {
+        "score": 8.7
       }
-    },
-    "mcUser": {
-      "id": "1400853173",
-      "max": 10,
-      "score": 5.4,
-      "reviewCount": 5,
-      "positiveCount": 2,
-      "neutralCount": 1,
-      "negativeCount": 2,
-      "sentiment": "Mixed or average",
-      "url": "/game/chillin-by-the-fire/user-reviews/?platform=nintendo-switch-2"
-    },
-    "mcUserPlatform": {
-      "id": "1400896304",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 2,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 2,
-      "sentiment": null,
-      "url": "/game/the-relic-first-guardian/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
@@ -406,7 +316,7 @@
     "antes": 743,
     "depois": 736,
     "eua": {
-      "conferidos": 0,
+      "conferidos": 561,
       "aVenda": 0
     },
     "dlc": 7
