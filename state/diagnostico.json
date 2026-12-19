@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-19T16:51:47.466Z",
-  "segundos": 21,
+  "at": "2026-12-19T18:55:31.946Z",
+  "segundos": 60,
   "contagens": {
-    "eshop": 20685,
-    "deals": 4155,
-    "scored": 2564,
-    "matched": 2529,
-    "detailed": 3029,
-    "detailedV2": 3029
+    "eshop": 20785,
+    "deals": 4368,
+    "scored": 2579,
+    "matched": 2549,
+    "detailed": 3066,
+    "detailedV2": 3066
   },
   "fontes": {
     "eshop": "ok",
     "precos": "ok",
-    "metacritic": "indisponível (mantidos os dados anteriores)"
+    "metacritic": "ok"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 13,
+  "metacriticRequests": 117,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000053992,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 14,99",
-        "currency": "BRL",
-        "raw_value": "14.99"
-      },
-      "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-11T08:00:00Z",
-        "end_datetime": "2027-01-02T07:59:59Z"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000053992,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 14,99",
-        "currency": "BRL",
-        "raw_value": "14.99"
-      },
-      "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-11T08:00:00Z",
-        "end_datetime": "2027-01-02T07:59:59Z"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -234,43 +234,43 @@
       }
     },
     "mcProduct": {
-      "id": 1300781743,
+      "id": 1300643795,
       "type": "game-title",
       "typeId": 13,
-      "title": "Bubble Pop Party",
-      "slug": "bubble-pop-party",
+      "title": "Royal Revolt Survivors",
+      "slug": "royal-revolt-survivors",
       "mustPlay": false,
       "premiereYear": 2026,
-      "description": "Ready, Aim, and pop your way through colourful bubble puzzle levels!\r\n\r\nBubble Pop Party is a fun and addictive bubble-shooting puzzle game. Aim carefully, shoot bubbles, and match colours to pop groups and clear the board.\r\n\r\nBounce shots …",
-      "platform": "Nintendo Switch",
+      "description": "Unleash chaos in an electrifying 1-4 player co-op where survival and action-roguelite collide! Battle through relentless enemy hordes with a powerful mix of melee and ranged combat, navigating varied and dynamic environments.\r\n",
+      "platform": "Nintendo Switch 2",
       "criticScoreSummary": {
-        "url": "/game/bubble-pop-party/critic-reviews/",
+        "url": "/game/royal-revolt-survivors/critic-reviews/",
         "max": 100,
         "score": null,
         "normalizedScore": null,
-        "reviewCount": null,
-        "positiveCount": null,
-        "neutralCount": null,
-        "negativeCount": null,
+        "reviewCount": 1,
+        "positiveCount": 0,
+        "neutralCount": 1,
+        "negativeCount": 0,
         "sentiment": null
       },
-      "releaseDate": "2026-12-10",
-      "releaseDateText": "2026-12-10",
+      "releaseDate": "2026-03-16",
+      "releaseDateText": "2026-03-16",
       "production": {
         "companies": [
           {
-            "id": 4000127553,
+            "id": 4000244406,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Max Interactive Studio",
-            "url": "/company/max-interactive-studio/"
+            "name": "Team Warriors",
+            "url": null
           },
           {
-            "id": 4000127553,
+            "id": 4000011961,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Max Interactive Studio",
-            "url": "/company/max-interactive-studio/"
+            "name": "Headup Games",
+            "url": "/company/headup-games/"
           }
         ],
         "officialSite": null,
@@ -278,8 +278,8 @@
       },
       "images": [
         {
-          "id": "6-1-1317703-52",
-          "filename": "6-1-1317703-52.jpg",
+          "id": "6-1-1213241-52",
+          "filename": "6-1-1213241-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -292,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 1920,
-          "height": 1080,
+          "width": 1024,
+          "height": 1024,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1317703-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-1213241-52.jpg",
           "mediaType": null,
           "provider": "6"
         },
         {
-          "id": "6-1-1317703-52",
-          "filename": "6-1-1317703-52.jpg",
+          "id": "6-1-1213241-52",
+          "filename": "6-1-1213241-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -315,11 +315,11 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 1920,
-          "height": 1080,
+          "width": 1024,
+          "height": 1024,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1317703-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-1213241-52.jpg",
           "mediaType": null,
           "provider": "6"
         }
@@ -327,22 +327,23 @@
       "video": null,
       "genres": [
         {
-          "id": 2300773558,
-          "name": "Matching Puzzle"
+          "id": 2300636194,
+          "name": "Top-Down Shoot-'Em-Up"
         }
       ],
-      "rating": "E",
+      "rating": "E10+",
       "countries": [
         "North America",
         "Japan",
-        "Europe"
+        "Europe",
+        "… +1"
       ],
       "platforms": [
         {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
+          "id": 1500000019,
+          "name": "PC",
           "criticScoreSummary": {
-            "url": "/game/bubble-pop-party/critic-reviews/?platform=nintendo-switch",
+            "url": "/game/royal-revolt-survivors/critic-reviews/?platform=pc",
             "max": 100,
             "score": null,
             "normalizedScore": null,
@@ -352,59 +353,103 @@
             "negativeCount": null,
             "sentiment": null
           },
-          "relatedGameId": 1400976078,
+          "relatedGameId": 1400779779,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-03-16",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000129,
+          "name": "Xbox Series X",
+          "criticScoreSummary": {
+            "url": "/game/royal-revolt-survivors/critic-reviews/?platform=xbox-series-x",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400896262,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-03-16",
+          "slug": "xbox-series-x"
+        },
+        {
+          "id": 1500000154,
+          "name": "Nintendo Switch 2",
+          "criticScoreSummary": {
+            "url": "/game/royal-revolt-survivors/critic-reviews/?platform=nintendo-switch-2",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": 1,
+            "positiveCount": 0,
+            "neutralCount": 1,
+            "negativeCount": 0,
+            "sentiment": null
+          },
+          "relatedGameId": 1400896261,
           "isLeadPlatform": true,
-          "releaseDate": "2026-12-10",
-          "slug": "nintendo-switch"
-        }
+          "releaseDate": "2026-03-16",
+          "slug": "nintendo-switch-2"
+        },
+        "… +1"
       ],
       "gameTaxonomy": {
-        "franchises": [],
+        "franchises": [
+          {
+            "id": 1100012833,
+            "name": "Royal Revolt"
+          }
+        ],
         "family": {
-          "id": 1200773558,
-          "name": "Bubble Pop Party"
+          "id": 1200636194,
+          "name": "Royal Revolt Survivors"
         },
         "title": {
-          "id": 1300781743,
-          "name": "Bubble Pop Party"
+          "id": 1300643795,
+          "name": "Royal Revolt Survivors"
         },
         "game": {
-          "id": 1400976078,
-          "name": "Bubble Pop Party"
+          "id": 1400896261,
+          "name": "Royal Revolt Survivors"
         },
         "platform": {
-          "id": 1500000124,
-          "name": "Nintendo Switch"
+          "id": 1500000154,
+          "name": "Nintendo Switch 2"
         }
       }
     },
     "mcUser": {
-      "id": "1400976078",
+      "id": "1400896261",
       "max": 10,
       "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
+      "reviewCount": 3,
+      "positiveCount": 2,
+      "neutralCount": 1,
       "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/bubble-pop-party/user-reviews/?platform=nintendo-switch"
+      "url": "/game/royal-revolt-survivors/user-reviews/?platform=nintendo-switch-2"
     },
     "mcUserPlatform": {
-      "id": "1400982836",
+      "id": "1400900563",
       "max": 10,
       "score": 0,
-      "reviewCount": 1,
+      "reviewCount": 2,
       "positiveCount": 1,
       "neutralCount": 0,
-      "negativeCount": 0,
+      "negativeCount": 1,
       "sentiment": null,
-      "url": "/game/fantasy-of-eden/user-reviews/?platform=nintendo-switch"
+      "url": "/game/forever-ago/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 746,
-    "depois": 739,
+    "antes": 743,
+    "depois": 736,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
