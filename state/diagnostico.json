@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-19T07:07:15.940Z",
-  "segundos": 21,
+  "at": "2026-12-19T08:53:37.456Z",
+  "segundos": 22,
   "contagens": {
-    "eshop": 20783,
-    "deals": 4269,
+    "eshop": 20778,
+    "deals": 4084,
     "scored": 2564,
-    "matched": 2532,
-    "detailed": 3024,
-    "detailedV2": 3024
+    "matched": 2531,
+    "detailed": 3029,
+    "detailedV2": 3029
   },
   "fontes": {
     "eshop": "ok",
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 6,
+  "metacriticRequests": 34,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -232,6 +232,212 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300721901,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Robo Rangers",
+      "slug": "robo-rangers",
+      "mustPlay": false,
+      "premiereYear": 2026,
+      "description": "Robo Rangers is a fast-paced top-down twin-stick shooter where you take control of an elite combat robot. Fight your way through vibrant, handcrafted biomes, survive relentless enemy waves, and take down powerful bosses using a wide range o…",
+      "platform": "PlayStation 5",
+      "criticScoreSummary": {
+        "url": "/game/robo-rangers/critic-reviews/",
+        "max": 100,
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": null,
+        "positiveCount": null,
+        "neutralCount": null,
+        "negativeCount": null,
+        "sentiment": null
+      },
+      "releaseDate": "2026-02-07",
+      "releaseDateText": "2026-02-07",
+      "production": {
+        "companies": [
+          {
+            "id": 4000163359,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Gametry",
+            "url": null
+          },
+          {
+            "id": 4000163359,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Gametry",
+            "url": null
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "6-1-1204660-52",
+          "filename": "6-1-1204660-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 1024,
+          "height": 1024,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-1204660-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "6-1-1204660-52",
+          "filename": "6-1-1204660-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 1024,
+          "height": 1024,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-1204660-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        }
+      ],
+      "video": null,
+      "genres": [
+        {
+          "id": 2300713922,
+          "name": "Top-Down Shoot-'Em-Up"
+        }
+      ],
+      "rating": "E",
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe",
+        "… +1"
+      ],
+      "platforms": [
+        {
+          "id": 1500000128,
+          "name": "PlayStation 5",
+          "criticScoreSummary": {
+            "url": "/game/robo-rangers/critic-reviews/?platform=playstation-5",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400890381,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-02-07",
+          "slug": "playstation-5"
+        },
+        {
+          "id": 1500000120,
+          "name": "PlayStation 4",
+          "criticScoreSummary": {
+            "url": "/game/robo-rangers/critic-reviews/?platform=playstation-4",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400890383,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-02-07",
+          "slug": "playstation-4"
+        },
+        {
+          "id": 1500000124,
+          "name": "Nintendo Switch",
+          "criticScoreSummary": {
+            "url": "/game/robo-rangers/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400894870,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-02-27",
+          "slug": "nintendo-switch"
+        }
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200713922,
+          "name": "Robo Rangers"
+        },
+        "title": {
+          "id": 1300721901,
+          "name": "Robo Rangers"
+        },
+        "game": {
+          "id": 1400890381,
+          "name": "Robo Rangers"
+        },
+        "platform": {
+          "id": 1500000128,
+          "name": "PlayStation 5"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400910129",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/archery-king/user-reviews/?platform=playstation-5"
+    },
+    "mcUserPlatform": {
+      "id": "1400894870",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/robo-rangers/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
