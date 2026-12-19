@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-19T18:55:31.946Z",
-  "segundos": 60,
+  "at": "2026-12-19T20:49:06.701Z",
+  "segundos": 49,
   "contagens": {
-    "eshop": 20785,
-    "deals": 4368,
+    "eshop": 20787,
+    "deals": 4373,
     "scored": 2579,
-    "matched": 2549,
+    "matched": 2548,
     "detailed": 3066,
     "detailedV2": 3066
   },
   "fontes": {
     "eshop": "ok",
     "precos": "ok",
-    "metacritic": "ok"
+    "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 117,
+  "metacriticRequests": 29,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70050000079172,
+      "title_id": 70010000085601,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 16,50",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "16.5"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-16T17:00:00Z",
+        "end_datetime": "2027-01-06T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000085601,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 16,50",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "16.5"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-16T17:00:00Z",
+        "end_datetime": "2027-01-06T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -234,43 +234,50 @@
       }
     },
     "mcProduct": {
-      "id": 1300643795,
+      "id": 1300594273,
       "type": "game-title",
       "typeId": 13,
-      "title": "Royal Revolt Survivors",
-      "slug": "royal-revolt-survivors",
+      "title": "The Precinct",
+      "slug": "the-precinct",
       "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "Unleash chaos in an electrifying 1-4 player co-op where survival and action-roguelite collide! Battle through relentless enemy hordes with a powerful mix of melee and ranged combat, navigating varied and dynamic environments.\r\n",
-      "platform": "Nintendo Switch 2",
+      "premiereYear": 2025,
+      "description": "Averno City, 1983. Gangs rule the streets and your father lies restless in his grave. Clean up the city, uncover the truth, and embark on thrilling vehicle chases through destructible environments in this neon-noir action sandbox police gam…",
+      "platform": "PlayStation 5",
       "criticScoreSummary": {
-        "url": "/game/royal-revolt-survivors/critic-reviews/",
+        "url": "/game/the-precinct/critic-reviews/",
         "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": 1,
-        "positiveCount": 0,
-        "neutralCount": 1,
-        "negativeCount": 0,
-        "sentiment": null
+        "score": 66,
+        "normalizedScore": 66.0606,
+        "reviewCount": 31,
+        "positiveCount": 10,
+        "neutralCount": 20,
+        "negativeCount": 1,
+        "sentiment": "Mixed or average"
       },
-      "releaseDate": "2026-03-16",
-      "releaseDateText": "2026-03-16",
+      "releaseDate": "2025-05-13",
+      "releaseDateText": "2025-05-13",
       "production": {
         "companies": [
           {
-            "id": 4000244406,
+            "id": 4000020037,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Team Warriors",
-            "url": null
+            "name": "Fallen Tree Games",
+            "url": "/company/fallen-tree-games/"
           },
           {
-            "id": 4000011961,
+            "id": 4000038880,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Headup Games",
-            "url": "/company/headup-games/"
+            "name": "Kwalee Ltd",
+            "url": "/company/kwalee-ltd/"
+          },
+          {
+            "id": 4000000484,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Microids",
+            "url": "/company/microids/"
           }
         ],
         "officialSite": null,
@@ -278,8 +285,8 @@
       },
       "images": [
         {
-          "id": "6-1-1213241-52",
-          "filename": "6-1-1213241-52.jpg",
+          "id": "7-1746847768",
+          "filename": "7-1746847768.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -292,17 +299,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
+          "width": 616,
+          "height": 353,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1213241-52.jpg",
+          "bucketPath": "/provider/7/2/7-1746847768.jpg",
           "mediaType": null,
-          "provider": "6"
+          "provider": "7"
         },
         {
-          "id": "6-1-1213241-52",
-          "filename": "6-1-1213241-52.jpg",
+          "id": "7-1746847812",
+          "filename": "7-1746847812.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -315,23 +322,56 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
+          "width": 512,
+          "height": 708,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1213241-52.jpg",
+          "bucketPath": "/provider/7/2/7-1746847812.jpg",
           "mediaType": null,
-          "provider": "6"
+          "provider": "7"
         }
       ],
-      "video": null,
+      "video": {
+        "videoId": 9128633,
+        "slug": "the-precinct",
+        "title": "The Precinct | Next Fest Gameplay Trailer",
+        "videoTitle": "The Precinct | Next Fest Gameplay Trailer",
+        "duration": 60,
+        "providerId": null,
+        "type": null,
+        "contentType": null,
+        "contentTypeId": 0,
+        "url": null,
+        "description": null,
+        "originalAirDate": "2024-10-10T06:25:00.000+00:00",
+        "displayDatePublished": {
+          "date": "2024-10-10T06:25:00.000+00:00",
+          "timezone": null
+        },
+        "seasonNumber": null,
+        "episodeNumber": null,
+        "images": [],
+        "jwPlayerId": "aOgDxWnS",
+        "manifestUrl": "https://cdn.jwplayer.com/manifests/aOgDxWnS.m3u8",
+        "embedUrl": "https://cdn.jwplayer.com/players/aOgDxWnS.html",
+        "posterImages": [
+          {
+            "width": 720,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/lyoa5zku-720.jpg"
+          },
+          {
+            "width": 1280,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/lyoa5zku-1280.jpg"
+          }
+        ]
+      },
       "genres": [
         {
-          "id": 2300636194,
-          "name": "Top-Down Shoot-'Em-Up"
+          "id": 2300587757,
+          "name": "Open-World Action"
         }
       ],
-      "rating": "E10+",
+      "rating": "T",
       "countries": [
         "North America",
         "Japan",
@@ -343,107 +383,102 @@
           "id": 1500000019,
           "name": "PC",
           "criticScoreSummary": {
-            "url": "/game/royal-revolt-survivors/critic-reviews/?platform=pc",
+            "url": "/game/the-precinct/critic-reviews/?platform=pc",
             "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
+            "score": 66,
+            "normalizedScore": 66.4571,
+            "reviewCount": 30,
+            "positiveCount": 8,
+            "neutralCount": 20,
+            "negativeCount": 2,
+            "sentiment": "Mixed or average"
           },
-          "relatedGameId": 1400779779,
+          "relatedGameId": 1400709317,
           "isLeadPlatform": false,
-          "releaseDate": "2026-03-16",
+          "releaseDate": "2025-05-13",
           "slug": "pc"
+        },
+        {
+          "id": 1500000128,
+          "name": "PlayStation 5",
+          "criticScoreSummary": {
+            "url": "/game/the-precinct/critic-reviews/?platform=playstation-5",
+            "max": 100,
+            "score": 66,
+            "normalizedScore": 66.0606,
+            "reviewCount": 31,
+            "positiveCount": 10,
+            "neutralCount": 20,
+            "negativeCount": 1,
+            "sentiment": "Mixed or average"
+          },
+          "relatedGameId": 1400714402,
+          "isLeadPlatform": true,
+          "releaseDate": "2025-05-13",
+          "slug": "playstation-5"
         },
         {
           "id": 1500000129,
           "name": "Xbox Series X",
           "criticScoreSummary": {
-            "url": "/game/royal-revolt-survivors/critic-reviews/?platform=xbox-series-x",
+            "url": "/game/the-precinct/critic-reviews/?platform=xbox-series-x",
             "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400896262,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-03-16",
-          "slug": "xbox-series-x"
-        },
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2",
-          "criticScoreSummary": {
-            "url": "/game/royal-revolt-survivors/critic-reviews/?platform=nintendo-switch-2",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": 1,
-            "positiveCount": 0,
-            "neutralCount": 1,
+            "score": 75,
+            "normalizedScore": 74.7143,
+            "reviewCount": 13,
+            "positiveCount": 7,
+            "neutralCount": 5,
             "negativeCount": 0,
-            "sentiment": null
+            "sentiment": "Generally favorable"
           },
-          "relatedGameId": 1400896261,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-03-16",
-          "slug": "nintendo-switch-2"
+          "relatedGameId": 1400714403,
+          "isLeadPlatform": false,
+          "releaseDate": "2025-05-13",
+          "slug": "xbox-series-x"
         },
         "… +1"
       ],
       "gameTaxonomy": {
-        "franchises": [
-          {
-            "id": 1100012833,
-            "name": "Royal Revolt"
-          }
-        ],
+        "franchises": [],
         "family": {
-          "id": 1200636194,
-          "name": "Royal Revolt Survivors"
+          "id": 1200587757,
+          "name": "The Precinct"
         },
         "title": {
-          "id": 1300643795,
-          "name": "Royal Revolt Survivors"
+          "id": 1300594273,
+          "name": "The Precinct"
         },
         "game": {
-          "id": 1400896261,
-          "name": "Royal Revolt Survivors"
+          "id": 1400714402,
+          "name": "The Precinct"
         },
         "platform": {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2"
+          "id": 1500000128,
+          "name": "PlayStation 5"
         }
       }
     },
     "mcUser": {
-      "id": "1400896261",
+      "id": "1400918785",
       "max": 10,
-      "score": 0,
-      "reviewCount": 3,
-      "positiveCount": 2,
-      "neutralCount": 1,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/royal-revolt-survivors/user-reviews/?platform=nintendo-switch-2"
+      "score": 7.8,
+      "reviewCount": 51,
+      "positiveCount": 36,
+      "neutralCount": 9,
+      "negativeCount": 6,
+      "sentiment": "Generally favorable",
+      "url": "/game/sonic-pico-park/user-reviews/?platform=playstation-5"
     },
     "mcUserPlatform": {
-      "id": "1400900563",
+      "id": "1400949497",
       "max": 10,
       "score": 0,
       "reviewCount": 2,
-      "positiveCount": 1,
+      "positiveCount": 2,
       "neutralCount": 0,
-      "negativeCount": 1,
+      "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/forever-ago/user-reviews/?platform=nintendo-switch-2"
+      "url": "/game/sonic-pico-park/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
