@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-19T14:47:32.593Z",
-  "segundos": 22,
+  "at": "2026-12-19T16:51:47.466Z",
+  "segundos": 21,
   "contagens": {
-    "eshop": 20789,
-    "deals": 4170,
+    "eshop": 20685,
+    "deals": 4155,
     "scored": 2564,
-    "matched": 2532,
+    "matched": 2529,
     "detailed": 3029,
     "detailedV2": 3029
   },
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 6,
+  "metacriticRequests": 13,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70050000079172,
+      "title_id": 70010000053992,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 14,99",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "14.99"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-11T08:00:00Z",
+        "end_datetime": "2027-01-02T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000053992,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 14,99",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "14.99"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-11T08:00:00Z",
+        "end_datetime": "2027-01-02T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,12 +232,179 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300781743,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Bubble Pop Party",
+      "slug": "bubble-pop-party",
+      "mustPlay": false,
+      "premiereYear": 2026,
+      "description": "Ready, Aim, and pop your way through colourful bubble puzzle levels!\r\n\r\nBubble Pop Party is a fun and addictive bubble-shooting puzzle game. Aim carefully, shoot bubbles, and match colours to pop groups and clear the board.\r\n\r\nBounce shots …",
+      "platform": "Nintendo Switch",
+      "criticScoreSummary": {
+        "url": "/game/bubble-pop-party/critic-reviews/",
+        "max": 100,
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": null,
+        "positiveCount": null,
+        "neutralCount": null,
+        "negativeCount": null,
+        "sentiment": null
+      },
+      "releaseDate": "2026-12-10",
+      "releaseDateText": "2026-12-10",
+      "production": {
+        "companies": [
+          {
+            "id": 4000127553,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Max Interactive Studio",
+            "url": "/company/max-interactive-studio/"
+          },
+          {
+            "id": 4000127553,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Max Interactive Studio",
+            "url": "/company/max-interactive-studio/"
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "6-1-1317703-52",
+          "filename": "6-1-1317703-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 1920,
+          "height": 1080,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-1317703-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "6-1-1317703-52",
+          "filename": "6-1-1317703-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 1920,
+          "height": 1080,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-1317703-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        }
+      ],
+      "video": null,
+      "genres": [
+        {
+          "id": 2300773558,
+          "name": "Matching Puzzle"
+        }
+      ],
+      "rating": "E",
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe"
+      ],
+      "platforms": [
+        {
+          "id": 1500000124,
+          "name": "Nintendo Switch",
+          "criticScoreSummary": {
+            "url": "/game/bubble-pop-party/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400976078,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-12-10",
+          "slug": "nintendo-switch"
+        }
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200773558,
+          "name": "Bubble Pop Party"
+        },
+        "title": {
+          "id": 1300781743,
+          "name": "Bubble Pop Party"
+        },
+        "game": {
+          "id": 1400976078,
+          "name": "Bubble Pop Party"
+        },
+        "platform": {
+          "id": 1500000124,
+          "name": "Nintendo Switch"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400976078",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/bubble-pop-party/user-reviews/?platform=nintendo-switch"
+    },
+    "mcUserPlatform": {
+      "id": "1400982836",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 1,
+      "positiveCount": 1,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/fantasy-of-eden/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 743,
-    "depois": 736,
+    "antes": 746,
+    "depois": 739,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
