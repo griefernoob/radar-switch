@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-19T01:17:09.427Z",
-  "segundos": 19,
+  "at": "2026-12-19T02:56:27.603Z",
+  "segundos": 32,
   "contagens": {
-    "eshop": 20783,
+    "eshop": 20784,
     "deals": 4270,
     "scored": 2564,
-    "matched": 2532,
+    "matched": 2531,
     "detailed": 3024,
     "detailedV2": 3024
   },
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 6,
+  "metacriticRequests": 12,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -232,12 +232,167 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300789571,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Marble Saga - The Unicorn's Sugar Crown",
+      "slug": "marble-saga-the-unicorns-sugar-crown",
+      "mustPlay": false,
+      "premiereYear": 2026,
+      "description": "Thaw the candy kingdom - pop your way to the Crown!\r\n\r\nWhen the Confection Witch steals the Sugar Crown and freezes the candy kingdom into grey stone, only Pip - the smallest unicorn in Sugar Vale - is left to do something about it. Too lit…",
+      "platform": "Nintendo Switch",
+      "criticScoreSummary": {
+        "url": "/game/marble-saga-the-unicorns-sugar-crown/critic-reviews/",
+        "max": 100,
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": null,
+        "positiveCount": null,
+        "neutralCount": null,
+        "negativeCount": null,
+        "sentiment": null
+      },
+      "releaseDate": "2026-12-24",
+      "releaseDateText": "2026-12-24",
+      "production": {
+        "companies": [
+          {
+            "id": 4000307103,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Lexy",
+            "url": null
+          },
+          {
+            "id": 4000109480,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "TB Games",
+            "url": "/company/tb-games/"
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "6-1-1332576-52",
+          "filename": "6-1-1332576-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 1024,
+          "height": 1024,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-1332576-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "6-1-1332576-52",
+          "filename": "6-1-1332576-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 1024,
+          "height": 1024,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-1332576-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        }
+      ],
+      "video": null,
+      "genres": [
+        {
+          "id": 2300781358,
+          "name": "Matching Puzzle"
+        }
+      ],
+      "rating": null,
+      "countries": [
+        "North America",
+        "Japan"
+      ],
+      "platforms": [
+        {
+          "id": 1500000124,
+          "name": "Nintendo Switch",
+          "criticScoreSummary": {
+            "url": "/game/marble-saga-the-unicorns-sugar-crown/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400987496,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-12-24",
+          "slug": "nintendo-switch"
+        }
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200781358,
+          "name": "Marble Saga - The Unicorn's Sugar Crown"
+        },
+        "title": {
+          "id": 1300789571,
+          "name": "Marble Saga - The Unicorn's Sugar Crown"
+        },
+        "game": {
+          "id": 1400987496,
+          "name": "Marble Saga - The Unicorn's Sugar Crown"
+        },
+        "platform": {
+          "id": 1500000124,
+          "name": "Nintendo Switch"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400987496",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/marble-saga-the-unicorns-sugar-crown/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 743,
-    "depois": 736,
+    "antes": 744,
+    "depois": 737,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
