@@ -1,21 +1,22 @@
 {
-  "at": "2026-12-20T04:54:29.893Z",
-  "segundos": 29,
+  "at": "2026-12-20T07:12:33.421Z",
+  "segundos": 93,
   "contagens": {
-    "eshop": 20788,
-    "deals": 4377,
-    "scored": 2579,
-    "matched": 2549,
-    "detailed": 3066,
-    "detailedV2": 3066
+    "eshop": 20787,
+    "deals": 4381,
+    "scored": 2580,
+    "matched": 2551,
+    "detailed": 3067,
+    "detailedV2": 3067
   },
   "fontes": {
     "eshop": "ok",
+    "eua": "ok",
     "precos": "ok",
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
-  "algoliaRequests": 208,
-  "metacriticRequests": 108,
+  "algoliaRequests": 852,
+  "metacriticRequests": 73,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +187,12 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000002649,
+      "title_id": 70010000056356,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 14,99",
+        "amount": "R$ 0,00",
         "currency": "BRL",
-        "raw_value": "14.99"
-      },
-      "discount_price": {
-        "amount": "R$ 11,99",
-        "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-01T17:00:00Z",
-        "end_datetime": "2026-12-23T07:59:59Z"
+        "raw_value": "0"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +204,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000002649,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 14,99",
-        "currency": "BRL",
-        "raw_value": "14.99"
-      },
-      "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-01T17:00:00Z",
-        "end_datetime": "2026-12-23T07:59:59Z"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -233,44 +227,127 @@
         "gift_rate": "0"
       }
     },
-    "mcProduct": {
-      "id": 1300446854,
+    "mcFinderKeys": [
+      "id",
+      "totalResults",
+      "items",
+      "… +2"
+    ],
+    "mcFinderItem": {
+      "id": 1300679027,
       "type": "game-title",
       "typeId": 13,
-      "title": "Ancestors: The Humankind Odyssey",
-      "slug": "ancestors-the-humankind-odyssey",
+      "title": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
+      "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo",
+      "premiereYear": 2025,
+      "releaseDate": "2025-06-05",
+      "rating": "E10+",
+      "rank": 1,
+      "seoUrl": null,
+      "image": {
+        "id": null,
+        "filename": "7-1749776519.jpg",
+        "dateCreated": {
+          "date": null,
+          "timezone": null
+        },
+        "alt": null,
+        "credits": null,
+        "path": null,
+        "cropGravity": null,
+        "crop": null,
+        "caption": null,
+        "typeName": null,
+        "imageUrl": null,
+        "width": 426,
+        "height": 617,
+        "sType": null,
+        "bucketType": "catalog",
+        "bucketPath": "/provider/7/2/7-1749776519.jpg",
+        "mediaType": null,
+        "provider": null
+      },
+      "criticScoreSummary": {
+        "url": "/game/the-legend-of-zelda-tears-of-the-kingdom-nintendo/critic-reviews/",
+        "max": 100,
+        "score": 95,
+        "reviewCount": 18,
+        "positiveCount": 18,
+        "neutralCount": 0,
+        "negativeCount": 0,
+        "sentiment": "Universal acclaim"
+      },
+      "genres": [
+        {
+          "id": null,
+          "name": "Open-World Action"
+        }
+      ],
+      "numberOfSeasons": 0,
+      "season": null,
+      "network": null,
+      "platforms": [
+        {
+          "id": 1500000154,
+          "name": "Nintendo Switch 2"
+        }
+      ],
+      "inTheaters": false,
+      "description": "Upgrade your adventures in Hyrule on the Nintendo Switch 2 system! Jump back into the Legend of Zelda: Breath of the Wild and The Legend of Zelda: Tears of the Kingdom games, now with enhanced resolution, increased frame rates, HDR support,…",
+      "duration": 0,
+      "streamingDates": {
+        "videoClosestPastAvailableDate": null,
+        "videoClosestFutureAvailableDate": null,
+        "videoClosestPastExpiryDate": null,
+        "videoClosestFutureExpiryDate": null,
+        "videoClosestPastAvailableNetworkId": null,
+        "videoClosestFutureAvailableNetworkId": null,
+        "videoClosestPastExpiryNetworkId": null,
+        "videoClosestFutureExpiryNetworkId": null,
+        "networkStreamingDates": null
+      },
+      "userScore": {
+        "score": 8.7
+      }
+    },
+    "mcProduct": {
+      "id": 1300618699,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "The Mermaid Mask",
+      "slug": "the-mermaid-mask",
       "mustPlay": false,
-      "premiereYear": 2019,
-      "description": "Ancestors: The Humankind Odyssey is a third-person open world survival game from independent studio Panache Digital Games and published by Private Division. From Creative Director Patrice Désilets, experience the beauty and danger of Africa…",
+      "premiereYear": 2026,
+      "description": "In the pitch-black waters beyond a long-abandoned fishing town, the enigmatic captain of the world's strangest submarine has been murdered. Some say he was an immortal time-traveller. Others say he was a vampire, cursed to stay hidden benea…",
       "platform": "PC",
       "criticScoreSummary": {
-        "url": "/game/ancestors-the-humankind-odyssey/critic-reviews/",
+        "url": "/game/the-mermaid-mask/critic-reviews/",
         "max": 100,
-        "score": 64,
-        "normalizedScore": 63.8901,
-        "reviewCount": 77,
-        "positiveCount": 28,
-        "neutralCount": 37,
-        "negativeCount": 6,
-        "sentiment": "Mixed or average"
+        "score": 85,
+        "normalizedScore": 85.0625,
+        "reviewCount": 11,
+        "positiveCount": 10,
+        "neutralCount": 1,
+        "negativeCount": 0,
+        "sentiment": "Generally favorable"
       },
-      "releaseDate": "2019-08-27",
-      "releaseDateText": "2019-08-27",
+      "releaseDate": "2026-07-16",
+      "releaseDateText": "2026-07-16",
       "production": {
         "companies": [
           {
-            "id": 4000109599,
+            "id": 4000048723,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Panache Digital Games",
-            "url": null
+            "name": "SFB Games",
+            "url": "/company/sfb-games/"
           },
           {
-            "id": 4000127606,
+            "id": 4000048723,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Private Division",
-            "url": "/company/private-division/"
+            "name": "SFB Games",
+            "url": "/company/sfb-games/"
           }
         ],
         "officialSite": null,
@@ -278,8 +355,8 @@
       },
       "images": [
         {
-          "id": "6-1-735472-52",
-          "filename": "6-1-735472-52.jpg",
+          "id": "7-1781544715",
+          "filename": "7-1781544715.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -292,17 +369,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 1024,
-          "height": 576,
+          "width": 460,
+          "height": 215,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-735472-52.jpg",
+          "bucketPath": "/provider/7/2/7-1781544715.jpg",
           "mediaType": null,
-          "provider": "6"
+          "provider": "7"
         },
         {
-          "id": "6-1-735472-52",
-          "filename": "6-1-735472-52.jpg",
+          "id": "7-1781544725",
+          "filename": "7-1781544725.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -315,56 +392,23 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 1024,
-          "height": 576,
+          "width": 278,
+          "height": 426,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-735472-52.jpg",
+          "bucketPath": "/provider/7/2/7-1781544725.jpg",
           "mediaType": null,
-          "provider": "6"
+          "provider": "7"
         }
       ],
-      "video": {
-        "videoId": 10114894,
-        "slug": "ancestors-the-humankind-odyssey",
-        "title": "Ancestors: The Humankind Odyssey - Expand Trailer",
-        "videoTitle": "Ancestors: The Humankind Odyssey - Expand Trailer",
-        "duration": 169,
-        "providerId": null,
-        "type": null,
-        "contentType": null,
-        "contentTypeId": 0,
-        "url": null,
-        "description": null,
-        "originalAirDate": "2019-05-23T07:49:00.000+00:00",
-        "displayDatePublished": {
-          "date": "2019-05-23T07:49:00.000+00:00",
-          "timezone": null
-        },
-        "seasonNumber": null,
-        "episodeNumber": null,
-        "images": [],
-        "jwPlayerId": "iokchrJw",
-        "manifestUrl": "https://cdn.jwplayer.com/manifests/iokchrJw.m3u8",
-        "embedUrl": "https://cdn.jwplayer.com/players/iokchrJw.html",
-        "posterImages": [
-          {
-            "width": 720,
-            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/rwsy23b6-720.jpg"
-          },
-          {
-            "width": 1280,
-            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/rwsy23b6-1280.jpg"
-          }
-        ]
-      },
+      "video": null,
       "genres": [
         {
-          "id": 2300444812,
-          "name": "Survival"
+          "id": 2300611923,
+          "name": "Point-and-Click"
         }
       ],
-      "rating": "T",
+      "rating": null,
       "countries": [
         "North America",
         "Japan",
@@ -373,77 +417,77 @@
       ],
       "platforms": [
         {
-          "id": 1500000120,
-          "name": "PlayStation 4",
-          "criticScoreSummary": {
-            "url": "/game/ancestors-the-humankind-odyssey/critic-reviews/?platform=playstation-4",
-            "max": 100,
-            "score": 70,
-            "normalizedScore": 70,
-            "reviewCount": 16,
-            "positiveCount": 7,
-            "neutralCount": 9,
-            "negativeCount": 0,
-            "sentiment": "Mixed or average"
-          },
-          "relatedGameId": 1400482676,
-          "isLeadPlatform": false,
-          "releaseDate": "2019-12-06",
-          "slug": "playstation-4"
-        },
-        {
           "id": 1500000019,
           "name": "PC",
           "criticScoreSummary": {
-            "url": "/game/ancestors-the-humankind-odyssey/critic-reviews/?platform=pc",
+            "url": "/game/the-mermaid-mask/critic-reviews/?platform=pc",
             "max": 100,
-            "score": 64,
-            "normalizedScore": 63.8901,
-            "reviewCount": 77,
-            "positiveCount": 28,
-            "neutralCount": 37,
-            "negativeCount": 6,
-            "sentiment": "Mixed or average"
+            "score": 85,
+            "normalizedScore": 85.0625,
+            "reviewCount": 11,
+            "positiveCount": 10,
+            "neutralCount": 1,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
           },
-          "relatedGameId": 1400482677,
+          "relatedGameId": 1400743460,
           "isLeadPlatform": true,
-          "releaseDate": "2019-08-27",
+          "releaseDate": "2026-07-16",
           "slug": "pc"
         },
         {
-          "id": 1500000121,
-          "name": "Xbox One",
+          "id": 1500000154,
+          "name": "Nintendo Switch 2",
           "criticScoreSummary": {
-            "url": "/game/ancestors-the-humankind-odyssey/critic-reviews/?platform=xbox-one",
+            "url": "/game/the-mermaid-mask/critic-reviews/?platform=nintendo-switch-2",
             "max": 100,
-            "score": 72,
-            "normalizedScore": 72.0909,
-            "reviewCount": 10,
-            "positiveCount": 3,
-            "neutralCount": 7,
+            "score": 87,
+            "normalizedScore": 87.125,
+            "reviewCount": 7,
+            "positiveCount": 7,
+            "neutralCount": 0,
             "negativeCount": 0,
-            "sentiment": "Mixed or average"
+            "sentiment": "Generally favorable"
           },
-          "relatedGameId": 1400482678,
+          "relatedGameId": 1400919038,
           "isLeadPlatform": false,
-          "releaseDate": "2019-12-06",
-          "slug": "xbox-one"
+          "releaseDate": "2026-07-16",
+          "slug": "nintendo-switch-2"
         },
-        "… +3"
+        {
+          "id": 1500000128,
+          "name": "PlayStation 5",
+          "criticScoreSummary": {
+            "url": "/game/the-mermaid-mask/critic-reviews/?platform=playstation-5",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": 1,
+            "positiveCount": 1,
+            "neutralCount": 0,
+            "negativeCount": 0,
+            "sentiment": null
+          },
+          "relatedGameId": 1400919037,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-07-17",
+          "slug": "playstation-5"
+        },
+        "… +1"
       ],
       "gameTaxonomy": {
         "franchises": [],
         "family": {
-          "id": 1200444812,
-          "name": "Ancestors: The Humankind Odyssey"
+          "id": 1200611923,
+          "name": "The Mermaid Mask"
         },
         "title": {
-          "id": 1300446854,
-          "name": "Ancestors: The Humankind Odyssey"
+          "id": 1300618699,
+          "name": "The Mermaid Mask"
         },
         "game": {
-          "id": 1400482677,
-          "name": "Ancestors: The Humankind Odyssey"
+          "id": 1400743460,
+          "name": "The Mermaid Mask"
         },
         "platform": {
           "id": 1500000019,
@@ -452,35 +496,35 @@
       }
     },
     "mcUser": {
-      "id": "1400482677",
+      "id": "1400743460",
       "max": 10,
-      "score": 6,
-      "reviewCount": 328,
-      "positiveCount": 157,
-      "neutralCount": 58,
-      "negativeCount": 113,
-      "sentiment": "Mixed or average",
-      "url": "/game/ancestors-the-humankind-odyssey/user-reviews/?platform=pc"
+      "score": 7.8,
+      "reviewCount": 26,
+      "positiveCount": 20,
+      "neutralCount": 2,
+      "negativeCount": 4,
+      "sentiment": "Generally favorable",
+      "url": "/game/the-mermaid-mask/user-reviews/?platform=pc"
     },
     "mcUserPlatform": {
-      "id": "1400962317",
+      "id": "1400919039",
       "max": 10,
       "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
+      "reviewCount": 2,
+      "positiveCount": 1,
       "neutralCount": 0,
-      "negativeCount": 0,
+      "negativeCount": 1,
       "sentiment": null,
-      "url": "/game/ancestors-the-humankind-odyssey/user-reviews/?platform=nintendo-switch-2"
+      "url": "/game/the-mermaid-mask/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 743,
+    "antes": 744,
     "depois": 736,
     "eua": {
-      "conferidos": 0,
-      "aVenda": 0
+      "conferidos": 564,
+      "aVenda": 2
     },
     "dlc": 7
   }
