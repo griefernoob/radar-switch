@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-20T07:12:33.421Z",
-  "segundos": 93,
+  "at": "2026-12-20T08:55:30.225Z",
+  "segundos": 21,
   "contagens": {
     "eshop": 20787,
-    "deals": 4381,
+    "deals": 4347,
     "scored": 2580,
     "matched": 2551,
     "detailed": 3067,
@@ -11,12 +11,11 @@
   },
   "fontes": {
     "eshop": "ok",
-    "eua": "ok",
     "precos": "ok",
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
-  "algoliaRequests": 852,
-  "metacriticRequests": 73,
+  "algoliaRequests": 208,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -187,12 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000056356,
+      "title_id": 70010000085601,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 0,00",
+        "amount": "R$ 16,50",
         "currency": "BRL",
-        "raw_value": "0"
+        "raw_value": "16.5"
+      },
+      "discount_price": {
+        "amount": "R$ 11,99",
+        "currency": "BRL",
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-16T17:00:00Z",
+        "end_datetime": "2027-01-06T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -204,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000085601,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 16,50",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "16.5"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-16T17:00:00Z",
+        "end_datetime": "2027-01-06T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -226,305 +232,15 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcFinderKeys": [
-      "id",
-      "totalResults",
-      "items",
-      "… +2"
-    ],
-    "mcFinderItem": {
-      "id": 1300679027,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
-      "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo",
-      "premiereYear": 2025,
-      "releaseDate": "2025-06-05",
-      "rating": "E10+",
-      "rank": 1,
-      "seoUrl": null,
-      "image": {
-        "id": null,
-        "filename": "7-1749776519.jpg",
-        "dateCreated": {
-          "date": null,
-          "timezone": null
-        },
-        "alt": null,
-        "credits": null,
-        "path": null,
-        "cropGravity": null,
-        "crop": null,
-        "caption": null,
-        "typeName": null,
-        "imageUrl": null,
-        "width": 426,
-        "height": 617,
-        "sType": null,
-        "bucketType": "catalog",
-        "bucketPath": "/provider/7/2/7-1749776519.jpg",
-        "mediaType": null,
-        "provider": null
-      },
-      "criticScoreSummary": {
-        "url": "/game/the-legend-of-zelda-tears-of-the-kingdom-nintendo/critic-reviews/",
-        "max": 100,
-        "score": 95,
-        "reviewCount": 18,
-        "positiveCount": 18,
-        "neutralCount": 0,
-        "negativeCount": 0,
-        "sentiment": "Universal acclaim"
-      },
-      "genres": [
-        {
-          "id": null,
-          "name": "Open-World Action"
-        }
-      ],
-      "numberOfSeasons": 0,
-      "season": null,
-      "network": null,
-      "platforms": [
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2"
-        }
-      ],
-      "inTheaters": false,
-      "description": "Upgrade your adventures in Hyrule on the Nintendo Switch 2 system! Jump back into the Legend of Zelda: Breath of the Wild and The Legend of Zelda: Tears of the Kingdom games, now with enhanced resolution, increased frame rates, HDR support,…",
-      "duration": 0,
-      "streamingDates": {
-        "videoClosestPastAvailableDate": null,
-        "videoClosestFutureAvailableDate": null,
-        "videoClosestPastExpiryDate": null,
-        "videoClosestFutureExpiryDate": null,
-        "videoClosestPastAvailableNetworkId": null,
-        "videoClosestFutureAvailableNetworkId": null,
-        "videoClosestPastExpiryNetworkId": null,
-        "videoClosestFutureExpiryNetworkId": null,
-        "networkStreamingDates": null
-      },
-      "userScore": {
-        "score": 8.7
-      }
-    },
-    "mcProduct": {
-      "id": 1300618699,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "The Mermaid Mask",
-      "slug": "the-mermaid-mask",
-      "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "In the pitch-black waters beyond a long-abandoned fishing town, the enigmatic captain of the world's strangest submarine has been murdered. Some say he was an immortal time-traveller. Others say he was a vampire, cursed to stay hidden benea…",
-      "platform": "PC",
-      "criticScoreSummary": {
-        "url": "/game/the-mermaid-mask/critic-reviews/",
-        "max": 100,
-        "score": 85,
-        "normalizedScore": 85.0625,
-        "reviewCount": 11,
-        "positiveCount": 10,
-        "neutralCount": 1,
-        "negativeCount": 0,
-        "sentiment": "Generally favorable"
-      },
-      "releaseDate": "2026-07-16",
-      "releaseDateText": "2026-07-16",
-      "production": {
-        "companies": [
-          {
-            "id": 4000048723,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "SFB Games",
-            "url": "/company/sfb-games/"
-          },
-          {
-            "id": 4000048723,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "SFB Games",
-            "url": "/company/sfb-games/"
-          }
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "7-1781544715",
-          "filename": "7-1781544715.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 460,
-          "height": 215,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1781544715.jpg",
-          "mediaType": null,
-          "provider": "7"
-        },
-        {
-          "id": "7-1781544725",
-          "filename": "7-1781544725.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 278,
-          "height": 426,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1781544725.jpg",
-          "mediaType": null,
-          "provider": "7"
-        }
-      ],
-      "video": null,
-      "genres": [
-        {
-          "id": 2300611923,
-          "name": "Point-and-Click"
-        }
-      ],
-      "rating": null,
-      "countries": [
-        "North America",
-        "Japan",
-        "Europe",
-        "… +1"
-      ],
-      "platforms": [
-        {
-          "id": 1500000019,
-          "name": "PC",
-          "criticScoreSummary": {
-            "url": "/game/the-mermaid-mask/critic-reviews/?platform=pc",
-            "max": 100,
-            "score": 85,
-            "normalizedScore": 85.0625,
-            "reviewCount": 11,
-            "positiveCount": 10,
-            "neutralCount": 1,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
-          },
-          "relatedGameId": 1400743460,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-07-16",
-          "slug": "pc"
-        },
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2",
-          "criticScoreSummary": {
-            "url": "/game/the-mermaid-mask/critic-reviews/?platform=nintendo-switch-2",
-            "max": 100,
-            "score": 87,
-            "normalizedScore": 87.125,
-            "reviewCount": 7,
-            "positiveCount": 7,
-            "neutralCount": 0,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
-          },
-          "relatedGameId": 1400919038,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-07-16",
-          "slug": "nintendo-switch-2"
-        },
-        {
-          "id": 1500000128,
-          "name": "PlayStation 5",
-          "criticScoreSummary": {
-            "url": "/game/the-mermaid-mask/critic-reviews/?platform=playstation-5",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": 1,
-            "positiveCount": 1,
-            "neutralCount": 0,
-            "negativeCount": 0,
-            "sentiment": null
-          },
-          "relatedGameId": 1400919037,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-07-17",
-          "slug": "playstation-5"
-        },
-        "… +1"
-      ],
-      "gameTaxonomy": {
-        "franchises": [],
-        "family": {
-          "id": 1200611923,
-          "name": "The Mermaid Mask"
-        },
-        "title": {
-          "id": 1300618699,
-          "name": "The Mermaid Mask"
-        },
-        "game": {
-          "id": 1400743460,
-          "name": "The Mermaid Mask"
-        },
-        "platform": {
-          "id": 1500000019,
-          "name": "PC"
-        }
-      }
-    },
-    "mcUser": {
-      "id": "1400743460",
-      "max": 10,
-      "score": 7.8,
-      "reviewCount": 26,
-      "positiveCount": 20,
-      "neutralCount": 2,
-      "negativeCount": 4,
-      "sentiment": "Generally favorable",
-      "url": "/game/the-mermaid-mask/user-reviews/?platform=pc"
-    },
-    "mcUserPlatform": {
-      "id": "1400919039",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 2,
-      "positiveCount": 1,
-      "neutralCount": 0,
-      "negativeCount": 1,
-      "sentiment": null,
-      "url": "/game/the-mermaid-mask/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 744,
+    "antes": 743,
     "depois": 736,
     "eua": {
-      "conferidos": 564,
-      "aVenda": 2
+      "conferidos": 0,
+      "aVenda": 0
     },
     "dlc": 7
   }
