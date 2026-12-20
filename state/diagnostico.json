@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-20T10:48:06.411Z",
-  "segundos": 22,
+  "at": "2026-12-20T13:05:44.875Z",
+  "segundos": 19,
   "contagens": {
-    "eshop": 20791,
-    "deals": 4374,
+    "eshop": 20790,
+    "deals": 4372,
     "scored": 2580,
     "matched": 2550,
     "detailed": 3067,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 12,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -232,162 +232,6 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcProduct": {
-      "id": 1300780023,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "Chrome Assassin",
-      "slug": "chrome-assassin",
-      "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "Race through a hostile cyberpunk world in a fast-paced action platform where precision, reflexes and combat skills determine whether you survive.\r\nMove across futuristic environments filled with hazards, enemies, and dangerous platforming s…",
-      "platform": "Nintendo Switch",
-      "criticScoreSummary": {
-        "url": "/game/chrome-assassin/critic-reviews/",
-        "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": null,
-        "positiveCount": null,
-        "neutralCount": null,
-        "negativeCount": null,
-        "sentiment": null
-      },
-      "releaseDate": "2026-11-12",
-      "releaseDateText": "2026-11-12",
-      "production": {
-        "companies": [
-          {
-            "id": 4000128492,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "Eathrabaria",
-            "url": "/company/eathrabaria/"
-          },
-          {
-            "id": 4000128492,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Eathrabaria",
-            "url": "/company/eathrabaria/"
-          }
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "6-1-1314590-52",
-          "filename": "6-1-1314590-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1314590-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        },
-        {
-          "id": "6-1-1314590-52",
-          "filename": "6-1-1314590-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1314590-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        }
-      ],
-      "video": null,
-      "genres": [
-        {
-          "id": 2300771839,
-          "name": "2D Platformer"
-        }
-      ],
-      "rating": "E10+",
-      "countries": [
-        "North America",
-        "Japan",
-        "Europe"
-      ],
-      "platforms": [
-        {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
-          "criticScoreSummary": {
-            "url": "/game/chrome-assassin/critic-reviews/?platform=nintendo-switch",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400973498,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-11-12",
-          "slug": "nintendo-switch"
-        }
-      ],
-      "gameTaxonomy": {
-        "franchises": [],
-        "family": {
-          "id": 1200771839,
-          "name": "Chrome Assassin"
-        },
-        "title": {
-          "id": 1300780023,
-          "name": "Chrome Assassin"
-        },
-        "game": {
-          "id": 1400973498,
-          "name": "Chrome Assassin"
-        },
-        "platform": {
-          "id": 1500000124,
-          "name": "Nintendo Switch"
-        }
-      }
-    },
-    "mcUser": {
-      "id": "1400973499",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/color-jelly/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
