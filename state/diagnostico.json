@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-20T14:58:42.558Z",
-  "segundos": 18,
+  "at": "2026-12-20T17:15:29.120Z",
+  "segundos": 26,
   "contagens": {
-    "eshop": 20789,
-    "deals": 4372,
+    "eshop": 20785,
+    "deals": 4375,
     "scored": 2580,
     "matched": 2551,
     "detailed": 3067,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 6,
+  "metacriticRequests": 13,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70050000079172,
+      "title_id": 70010000118565,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 16,99",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "16.99"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 12,49",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "12.49",
+        "start_datetime": "2026-12-17T17:00:00Z",
+        "end_datetime": "2027-01-07T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000118565,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 16,99",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "16.99"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 12,49",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "12.49",
+        "start_datetime": "2026-12-17T17:00:00Z",
+        "end_datetime": "2027-01-07T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,12 +232,198 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300477052,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Fantasy of Eden",
+      "slug": "fantasy-of-eden",
+      "mustPlay": false,
+      "premiereYear": 2017,
+      "description": "This game is 2D open world RPG. You will advance games by clearing quests that occur in towns and others. Battle is a turn-based battle of symbol encounter.\r\n",
+      "platform": "PC",
+      "criticScoreSummary": {
+        "url": "/game/fantasy-of-eden/critic-reviews/",
+        "max": 100,
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": null,
+        "positiveCount": null,
+        "neutralCount": null,
+        "negativeCount": null,
+        "sentiment": null
+      },
+      "releaseDate": "2017-11-10",
+      "releaseDateText": "2017-11-10",
+      "production": {
+        "companies": [
+          {
+            "id": 4000019916,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "HUNTERS",
+            "url": "/company/hunters/"
+          },
+          {
+            "id": 4000019916,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "HUNTERS",
+            "url": "/company/hunters/"
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "6-1-652118-52",
+          "filename": "6-1-652118-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 460,
+          "height": 215,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-652118-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "6-1-652118-52",
+          "filename": "6-1-652118-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 460,
+          "height": 215,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-652118-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        }
+      ],
+      "video": null,
+      "genres": [
+        {
+          "id": 2300473820,
+          "name": "JRPG"
+        }
+      ],
+      "rating": null,
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe"
+      ],
+      "platforms": [
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/fantasy-of-eden/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400530007,
+          "isLeadPlatform": true,
+          "releaseDate": "2017-11-10",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000124,
+          "name": "Nintendo Switch",
+          "criticScoreSummary": {
+            "url": "/game/fantasy-of-eden/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400982836,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-12-17",
+          "slug": "nintendo-switch"
+        }
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200473820,
+          "name": "Fantasy of Eden"
+        },
+        "title": {
+          "id": 1300477052,
+          "name": "Fantasy of Eden"
+        },
+        "game": {
+          "id": 1400530007,
+          "name": "Fantasy of Eden"
+        },
+        "platform": {
+          "id": 1500000019,
+          "name": "PC"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400976078",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/bubble-pop-party/user-reviews/?platform=nintendo-switch"
+    },
+    "mcUserPlatform": {
+      "id": "1400982836",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 1,
+      "positiveCount": 1,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/fantasy-of-eden/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 744,
-    "depois": 737,
+    "antes": 743,
+    "depois": 736,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
