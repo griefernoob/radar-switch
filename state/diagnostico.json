@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-21T07:42:08.668Z",
-  "segundos": 27,
+  "at": "2026-12-21T09:19:44.254Z",
+  "segundos": 52,
   "contagens": {
     "eshop": 20790,
-    "deals": 4521,
-    "scored": 2580,
-    "matched": 2551,
-    "detailed": 3067,
-    "detailedV2": 3067
+    "deals": 4287,
+    "scored": 2596,
+    "matched": 2570,
+    "detailed": 3101,
+    "detailedV2": 3101
   },
   "fontes": {
     "eshop": "ok",
     "precos": "ok",
-    "metacritic": "indisponível (mantidos os dados anteriores)"
+    "metacritic": "ok"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 6,
+  "metacriticRequests": 109,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000124448,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 16,99",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "16.99"
+        "raw_value": "11.99"
       },
       "discount_price": {
-        "amount": "R$ 13,59",
+        "amount": "R$ 10,79",
         "currency": "BRL",
-        "raw_value": "13.59",
-        "start_datetime": "2026-10-29T07:00:00Z",
-        "end_datetime": "2026-12-28T07:59:59Z"
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000124448,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 16,99",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "16.99"
+        "raw_value": "11.99"
       },
       "discount_price": {
-        "amount": "R$ 13,59",
+        "amount": "R$ 10,79",
         "currency": "BRL",
-        "raw_value": "13.59",
-        "start_datetime": "2026-10-29T07:00:00Z",
-        "end_datetime": "2026-12-28T07:59:59Z"
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,6 +232,212 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300616987,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Schrodinger's Call",
+      "slug": "schrodingers-call",
+      "mustPlay": false,
+      "premiereYear": 2026,
+      "description": " When the world is coming to an end, who would you want to speak to one last time? Schrödinger’s Call is a visual novel that lets you experience the pain and salvation of human connection, as if you were turning the pages of a picture book.…",
+      "platform": "PC",
+      "criticScoreSummary": {
+        "url": "/game/schrodingers-call/critic-reviews/",
+        "max": 100,
+        "score": 89,
+        "normalizedScore": 89.4286,
+        "reviewCount": 21,
+        "positiveCount": 20,
+        "neutralCount": 1,
+        "negativeCount": 0,
+        "sentiment": "Generally favorable"
+      },
+      "releaseDate": "2026-05-28",
+      "releaseDateText": "2026-05-28",
+      "production": {
+        "companies": [
+          {
+            "id": 4000202054,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Acrobatic Chirimenjako",
+            "url": null
+          },
+          {
+            "id": 4000177835,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Shueisha Games",
+            "url": null
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "7-1782875967",
+          "filename": "7-1782875967.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 460,
+          "height": 215,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/7/2/7-1782875967.jpg",
+          "mediaType": null,
+          "provider": "7"
+        },
+        {
+          "id": "7-1780125701",
+          "filename": "7-1780125701.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 341,
+          "height": 526,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/7/2/7-1780125701.jpg",
+          "mediaType": null,
+          "provider": "7"
+        }
+      ],
+      "video": null,
+      "genres": [
+        {
+          "id": 2300610324,
+          "name": "Visual Novel"
+        }
+      ],
+      "rating": null,
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe",
+        "… +1"
+      ],
+      "platforms": [
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/schrodingers-call/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": 89,
+            "normalizedScore": 89.4286,
+            "reviewCount": 21,
+            "positiveCount": 20,
+            "neutralCount": 1,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400740691,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-05-28",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000124,
+          "name": "Nintendo Switch",
+          "criticScoreSummary": {
+            "url": "/game/schrodingers-call/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": 3,
+            "positiveCount": 3,
+            "neutralCount": 0,
+            "negativeCount": 0,
+            "sentiment": null
+          },
+          "relatedGameId": 1400895323,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-05-27",
+          "slug": "nintendo-switch"
+        },
+        {
+          "id": 1500000154,
+          "name": "Nintendo Switch 2",
+          "criticScoreSummary": {
+            "url": "/game/schrodingers-call/critic-reviews/?platform=nintendo-switch-2",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": 1,
+            "positiveCount": 0,
+            "neutralCount": 1,
+            "negativeCount": 0,
+            "sentiment": null
+          },
+          "relatedGameId": 1400968287,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-10-28",
+          "slug": "nintendo-switch-2"
+        }
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200610324,
+          "name": "Schrodinger's Call"
+        },
+        "title": {
+          "id": 1300616987,
+          "name": "Schrodinger's Call"
+        },
+        "game": {
+          "id": 1400740691,
+          "name": "Schrodinger's Call"
+        },
+        "platform": {
+          "id": 1500000019,
+          "name": "PC"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400740691",
+      "max": 10,
+      "score": 8,
+      "reviewCount": 68,
+      "positiveCount": 50,
+      "neutralCount": 12,
+      "negativeCount": 6,
+      "sentiment": "Generally favorable",
+      "url": "/game/schrodingers-call/user-reviews/?platform=pc"
+    },
+    "mcUserPlatform": {
+      "id": "1400895323",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 2,
+      "positiveCount": 2,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/schrodingers-call/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
