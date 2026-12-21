@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-21T09:19:44.254Z",
-  "segundos": 52,
+  "at": "2026-12-21T11:03:31.639Z",
+  "segundos": 27,
   "contagens": {
-    "eshop": 20790,
-    "deals": 4287,
+    "eshop": 20797,
+    "deals": 4396,
     "scored": 2596,
     "matched": 2570,
     "detailed": 3101,
@@ -12,10 +12,10 @@
   "fontes": {
     "eshop": "ok",
     "precos": "ok",
-    "metacritic": "ok"
+    "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 109,
+  "metacriticRequests": 12,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -234,43 +234,43 @@
       }
     },
     "mcProduct": {
-      "id": 1300616987,
+      "id": 1300781727,
       "type": "game-title",
       "typeId": 13,
-      "title": "Schrodinger's Call",
-      "slug": "schrodingers-call",
+      "title": "Square Flow",
+      "slug": "square-flow",
       "mustPlay": false,
       "premiereYear": 2026,
-      "description": " When the world is coming to an end, who would you want to speak to one last time? Schrödinger’s Call is a visual novel that lets you experience the pain and salvation of human connection, as if you were turning the pages of a picture book.…",
-      "platform": "PC",
+      "description": "※本作は日本語に対応しておりません。\nカラフルな四角いブロックを、巧みなルートや納得感のあるロジックパズルが待ち受ける世界へと導きましょう。各ステージの配置をよく観察し、手順を計画して正しい道筋を見つけ出してください。難易度は徐々に上がり、より複雑な挑戦があなたを待っています。\nどのレベルでも、先を読み、様々な解法を試すことが求められます。正しいルートをつなぎ、ミスを避け、慎重な配置でゴールへと続く流れを作り出しましょう。ルールはシンプルで誰でもすぐに始められますが、後半のパ…",
+      "platform": "Nintendo Switch",
       "criticScoreSummary": {
-        "url": "/game/schrodingers-call/critic-reviews/",
+        "url": "/game/square-flow/critic-reviews/",
         "max": 100,
-        "score": 89,
-        "normalizedScore": 89.4286,
-        "reviewCount": 21,
-        "positiveCount": 20,
-        "neutralCount": 1,
-        "negativeCount": 0,
-        "sentiment": "Generally favorable"
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": null,
+        "positiveCount": null,
+        "neutralCount": null,
+        "negativeCount": null,
+        "sentiment": null
       },
-      "releaseDate": "2026-05-28",
-      "releaseDateText": "2026-05-28",
+      "releaseDate": "2026-11-19",
+      "releaseDateText": "2026-11-19",
       "production": {
         "companies": [
           {
-            "id": 4000202054,
+            "id": 4000128492,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Acrobatic Chirimenjako",
-            "url": null
+            "name": "Eathrabaria",
+            "url": "/company/eathrabaria/"
           },
           {
-            "id": 4000177835,
+            "id": 4000128492,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Shueisha Games",
-            "url": null
+            "name": "Eathrabaria",
+            "url": "/company/eathrabaria/"
           }
         ],
         "officialSite": null,
@@ -278,8 +278,8 @@
       },
       "images": [
         {
-          "id": "7-1782875967",
-          "filename": "7-1782875967.jpg",
+          "id": "6-1-1317838-52",
+          "filename": "6-1-1317838-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -292,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 460,
-          "height": 215,
+          "width": 1024,
+          "height": 1024,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1782875967.jpg",
+          "bucketPath": "/provider/6/12/6-1-1317838-52.jpg",
           "mediaType": null,
-          "provider": "7"
+          "provider": "6"
         },
         {
-          "id": "7-1780125701",
-          "filename": "7-1780125701.jpg",
+          "id": "6-1-1317838-52",
+          "filename": "6-1-1317838-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -315,129 +315,79 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 341,
-          "height": 526,
+          "width": 1024,
+          "height": 1024,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1780125701.jpg",
+          "bucketPath": "/provider/6/12/6-1-1317838-52.jpg",
           "mediaType": null,
-          "provider": "7"
+          "provider": "6"
         }
       ],
       "video": null,
       "genres": [
         {
-          "id": 2300610324,
-          "name": "Visual Novel"
+          "id": 2300773542,
+          "name": "Puzzle"
         }
       ],
-      "rating": null,
+      "rating": "E",
       "countries": [
         "North America",
         "Japan",
-        "Europe",
-        "… +1"
+        "Europe"
       ],
       "platforms": [
-        {
-          "id": 1500000019,
-          "name": "PC",
-          "criticScoreSummary": {
-            "url": "/game/schrodingers-call/critic-reviews/?platform=pc",
-            "max": 100,
-            "score": 89,
-            "normalizedScore": 89.4286,
-            "reviewCount": 21,
-            "positiveCount": 20,
-            "neutralCount": 1,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
-          },
-          "relatedGameId": 1400740691,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-05-28",
-          "slug": "pc"
-        },
         {
           "id": 1500000124,
           "name": "Nintendo Switch",
           "criticScoreSummary": {
-            "url": "/game/schrodingers-call/critic-reviews/?platform=nintendo-switch",
+            "url": "/game/square-flow/critic-reviews/?platform=nintendo-switch",
             "max": 100,
             "score": null,
             "normalizedScore": null,
-            "reviewCount": 3,
-            "positiveCount": 3,
-            "neutralCount": 0,
-            "negativeCount": 0,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
             "sentiment": null
           },
-          "relatedGameId": 1400895323,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-05-27",
+          "relatedGameId": 1400976045,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-11-19",
           "slug": "nintendo-switch"
-        },
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2",
-          "criticScoreSummary": {
-            "url": "/game/schrodingers-call/critic-reviews/?platform=nintendo-switch-2",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": 1,
-            "positiveCount": 0,
-            "neutralCount": 1,
-            "negativeCount": 0,
-            "sentiment": null
-          },
-          "relatedGameId": 1400968287,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-10-28",
-          "slug": "nintendo-switch-2"
         }
       ],
       "gameTaxonomy": {
         "franchises": [],
         "family": {
-          "id": 1200610324,
-          "name": "Schrodinger's Call"
+          "id": 1200773542,
+          "name": "Square Flow"
         },
         "title": {
-          "id": 1300616987,
-          "name": "Schrodinger's Call"
+          "id": 1300781727,
+          "name": "Square Flow"
         },
         "game": {
-          "id": 1400740691,
-          "name": "Schrodinger's Call"
+          "id": 1400976045,
+          "name": "Square Flow"
         },
         "platform": {
-          "id": 1500000019,
-          "name": "PC"
+          "id": 1500000124,
+          "name": "Nintendo Switch"
         }
       }
     },
     "mcUser": {
-      "id": "1400740691",
-      "max": 10,
-      "score": 8,
-      "reviewCount": 68,
-      "positiveCount": 50,
-      "neutralCount": 12,
-      "negativeCount": 6,
-      "sentiment": "Generally favorable",
-      "url": "/game/schrodingers-call/user-reviews/?platform=pc"
-    },
-    "mcUserPlatform": {
-      "id": "1400895323",
+      "id": "1400973498",
       "max": 10,
       "score": 0,
-      "reviewCount": 2,
-      "positiveCount": 2,
+      "reviewCount": 0,
+      "positiveCount": 0,
       "neutralCount": 0,
       "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/schrodingers-call/user-reviews/?platform=nintendo-switch"
+      "url": "/game/chrome-assassin/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
