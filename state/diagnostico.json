@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-21T17:00:10.736Z",
-  "segundos": 24,
+  "at": "2026-12-21T19:05:01.587Z",
+  "segundos": 82,
   "contagens": {
-    "eshop": 20801,
-    "deals": 4413,
-    "scored": 2596,
-    "matched": 2570,
-    "detailed": 3101,
-    "detailedV2": 3101
+    "eshop": 20798,
+    "deals": 6753,
+    "scored": 2627,
+    "matched": 2616,
+    "detailed": 3134,
+    "detailedV2": 3134
   },
   "fontes": {
     "eshop": "ok",
     "precos": "ok",
-    "metacritic": "indisponível (mantidos os dados anteriores)"
+    "metacritic": "ok"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 6,
+  "metacriticRequests": 142,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -232,6 +232,173 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300783310,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Word Bee",
+      "slug": "word-bee",
+      "mustPlay": false,
+      "premiereYear": 2026,
+      "description": "Word Bee is a hybrid crossword and word-spelling puzzle game. Complete each level by finding the correct words, collect cards along the way, and unlock interesting facts as you progress.\r\n\r\nWith 500 handcrafted levels, timed challenges, col…",
+      "platform": "Nintendo Switch",
+      "criticScoreSummary": {
+        "url": "/game/word-bee/critic-reviews/",
+        "max": 100,
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": null,
+        "positiveCount": null,
+        "neutralCount": null,
+        "negativeCount": null,
+        "sentiment": null
+      },
+      "releaseDate": "2026-12-03",
+      "releaseDateText": "2026-12-03",
+      "production": {
+        "companies": [
+          {
+            "id": 4000127553,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Max Interactive Studio",
+            "url": "/company/max-interactive-studio/"
+          },
+          {
+            "id": 4000127553,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Max Interactive Studio",
+            "url": "/company/max-interactive-studio/"
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "6-1-1320973-52",
+          "filename": "6-1-1320973-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 1024,
+          "height": 1024,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-1320973-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "6-1-1320973-52",
+          "filename": "6-1-1320973-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 1024,
+          "height": 1024,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-1320973-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        }
+      ],
+      "video": null,
+      "genres": [
+        {
+          "id": 2300775112,
+          "name": "Logic Puzzle"
+        }
+      ],
+      "rating": "E",
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe"
+      ],
+      "platforms": [
+        {
+          "id": 1500000124,
+          "name": "Nintendo Switch",
+          "criticScoreSummary": {
+            "url": "/game/word-bee/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400978457,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-12-03",
+          "slug": "nintendo-switch"
+        }
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200775112,
+          "name": "Word Bee"
+        },
+        "title": {
+          "id": 1300783310,
+          "name": "Word Bee"
+        },
+        "game": {
+          "id": 1400978457,
+          "name": "Word Bee"
+        },
+        "platform": {
+          "id": 1500000124,
+          "name": "Nintendo Switch"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400978457",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/word-bee/user-reviews/?platform=nintendo-switch"
+    },
+    "mcUserPlatform": {
+      "id": "1400982836",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 1,
+      "positiveCount": 1,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/fantasy-of-eden/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
