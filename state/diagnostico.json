@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-21T11:03:31.639Z",
-  "segundos": 27,
+  "at": "2026-12-21T13:22:12.398Z",
+  "segundos": 18,
   "contagens": {
-    "eshop": 20797,
+    "eshop": 20798,
     "deals": 4396,
     "scored": 2596,
     "matched": 2570,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 12,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -232,162 +232,6 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcProduct": {
-      "id": 1300781727,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "Square Flow",
-      "slug": "square-flow",
-      "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "※本作は日本語に対応しておりません。\nカラフルな四角いブロックを、巧みなルートや納得感のあるロジックパズルが待ち受ける世界へと導きましょう。各ステージの配置をよく観察し、手順を計画して正しい道筋を見つけ出してください。難易度は徐々に上がり、より複雑な挑戦があなたを待っています。\nどのレベルでも、先を読み、様々な解法を試すことが求められます。正しいルートをつなぎ、ミスを避け、慎重な配置でゴールへと続く流れを作り出しましょう。ルールはシンプルで誰でもすぐに始められますが、後半のパ…",
-      "platform": "Nintendo Switch",
-      "criticScoreSummary": {
-        "url": "/game/square-flow/critic-reviews/",
-        "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": null,
-        "positiveCount": null,
-        "neutralCount": null,
-        "negativeCount": null,
-        "sentiment": null
-      },
-      "releaseDate": "2026-11-19",
-      "releaseDateText": "2026-11-19",
-      "production": {
-        "companies": [
-          {
-            "id": 4000128492,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "Eathrabaria",
-            "url": "/company/eathrabaria/"
-          },
-          {
-            "id": 4000128492,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Eathrabaria",
-            "url": "/company/eathrabaria/"
-          }
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "6-1-1317838-52",
-          "filename": "6-1-1317838-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1317838-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        },
-        {
-          "id": "6-1-1317838-52",
-          "filename": "6-1-1317838-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1317838-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        }
-      ],
-      "video": null,
-      "genres": [
-        {
-          "id": 2300773542,
-          "name": "Puzzle"
-        }
-      ],
-      "rating": "E",
-      "countries": [
-        "North America",
-        "Japan",
-        "Europe"
-      ],
-      "platforms": [
-        {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
-          "criticScoreSummary": {
-            "url": "/game/square-flow/critic-reviews/?platform=nintendo-switch",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400976045,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-11-19",
-          "slug": "nintendo-switch"
-        }
-      ],
-      "gameTaxonomy": {
-        "franchises": [],
-        "family": {
-          "id": 1200773542,
-          "name": "Square Flow"
-        },
-        "title": {
-          "id": 1300781727,
-          "name": "Square Flow"
-        },
-        "game": {
-          "id": 1400976045,
-          "name": "Square Flow"
-        },
-        "platform": {
-          "id": 1500000124,
-          "name": "Nintendo Switch"
-        }
-      }
-    },
-    "mcUser": {
-      "id": "1400973498",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/chrome-assassin/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
