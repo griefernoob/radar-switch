@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-21T19:05:01.587Z",
-  "segundos": 82,
+  "at": "2026-12-21T20:56:44.285Z",
+  "segundos": 69,
   "contagens": {
-    "eshop": 20798,
-    "deals": 6753,
-    "scored": 2627,
-    "matched": 2616,
-    "detailed": 3134,
-    "detailedV2": 3134
+    "eshop": 20826,
+    "deals": 6854,
+    "scored": 2638,
+    "matched": 2647,
+    "detailed": 3152,
+    "detailedV2": 3152
   },
   "fontes": {
     "eshop": "ok",
@@ -15,7 +15,7 @@
     "metacritic": "ok"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 142,
+  "metacriticRequests": 99,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -234,43 +234,43 @@
       }
     },
     "mcProduct": {
-      "id": 1300783310,
+      "id": 1300719823,
       "type": "game-title",
       "typeId": 13,
-      "title": "Word Bee",
-      "slug": "word-bee",
+      "title": "The Alighieri Circle: Dante's Bloodline",
+      "slug": "the-alighieri-circle-dantes-bloodline",
       "mustPlay": false,
       "premiereYear": 2026,
-      "description": "Word Bee is a hybrid crossword and word-spelling puzzle game. Complete each level by finding the correct words, collect cards along the way, and unlock interesting facts as you progress.\r\n\r\nWith 500 handcrafted levels, timed challenges, col…",
-      "platform": "Nintendo Switch",
+      "description": " The world knows the Divine Comedy as a poem. For your family, it is a prison. As Gabriele Alighieri, you inherit a duty: reseal the gates of Hell. Burdened by fate, you descend into a psychological nightmare where the only escape is to unc…",
+      "platform": "PC",
       "criticScoreSummary": {
-        "url": "/game/word-bee/critic-reviews/",
+        "url": "/game/the-alighieri-circle-dantes-bloodline/critic-reviews/",
         "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": null,
-        "positiveCount": null,
-        "neutralCount": null,
-        "negativeCount": null,
-        "sentiment": null
+        "score": 62,
+        "normalizedScore": 61.625,
+        "reviewCount": 8,
+        "positiveCount": 2,
+        "neutralCount": 5,
+        "negativeCount": 1,
+        "sentiment": "Mixed or average"
       },
-      "releaseDate": "2026-12-03",
-      "releaseDateText": "2026-12-03",
+      "releaseDate": "2026-09-10",
+      "releaseDateText": "2026-09-10",
       "production": {
         "companies": [
           {
-            "id": 4000127553,
+            "id": 4000167222,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Max Interactive Studio",
-            "url": "/company/max-interactive-studio/"
+            "name": "ONE-O-ONE Games",
+            "url": "/company/one-o-one-games/"
           },
           {
-            "id": 4000127553,
+            "id": 4000192103,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Max Interactive Studio",
-            "url": "/company/max-interactive-studio/"
+            "name": "Entalto Publishing",
+            "url": null
           }
         ],
         "officialSite": null,
@@ -278,8 +278,8 @@
       },
       "images": [
         {
-          "id": "6-1-1320973-52",
-          "filename": "6-1-1320973-52.jpg",
+          "id": "6-1-1200862-52",
+          "filename": "6-1-1200862-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -292,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
+          "width": 460,
+          "height": 215,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1320973-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-1200862-52.jpg",
           "mediaType": null,
           "provider": "6"
         },
         {
-          "id": "6-1-1320973-52",
-          "filename": "6-1-1320973-52.jpg",
+          "id": "7-1789557340",
+          "filename": "7-1789557340.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -315,71 +315,121 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
+          "width": 322,
+          "height": 483,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1320973-52.jpg",
+          "bucketPath": "/provider/7/2/7-1789557340.jpg",
           "mediaType": null,
-          "provider": "6"
+          "provider": "7"
         }
       ],
       "video": null,
       "genres": [
         {
-          "id": 2300775112,
-          "name": "Logic Puzzle"
+          "id": 2300711855,
+          "name": "First-Person Adventure"
         }
       ],
-      "rating": "E",
+      "rating": null,
       "countries": [
         "North America",
         "Japan",
-        "Europe"
+        "Europe",
+        "… +1"
       ],
       "platforms": [
         {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
+          "id": 1500000129,
+          "name": "Xbox Series X",
           "criticScoreSummary": {
-            "url": "/game/word-bee/critic-reviews/?platform=nintendo-switch",
+            "url": "/game/the-alighieri-circle-dantes-bloodline/critic-reviews/?platform=xbox-series-x",
             "max": 100,
             "score": null,
             "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
+            "reviewCount": 3,
+            "positiveCount": 1,
+            "neutralCount": 2,
+            "negativeCount": 0,
             "sentiment": null
           },
-          "relatedGameId": 1400978457,
+          "relatedGameId": 1400887502,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-09-10",
+          "slug": "xbox-series-x"
+        },
+        {
+          "id": 1500000128,
+          "name": "PlayStation 5",
+          "criticScoreSummary": {
+            "url": "/game/the-alighieri-circle-dantes-bloodline/critic-reviews/?platform=playstation-5",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": 2,
+            "positiveCount": 0,
+            "neutralCount": 2,
+            "negativeCount": 0,
+            "sentiment": null
+          },
+          "relatedGameId": 1400887501,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-09-10",
+          "slug": "playstation-5"
+        },
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/the-alighieri-circle-dantes-bloodline/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": 62,
+            "normalizedScore": 61.625,
+            "reviewCount": 8,
+            "positiveCount": 2,
+            "neutralCount": 5,
+            "negativeCount": 1,
+            "sentiment": "Mixed or average"
+          },
+          "relatedGameId": 1400887503,
           "isLeadPlatform": true,
-          "releaseDate": "2026-12-03",
-          "slug": "nintendo-switch"
+          "releaseDate": "2026-09-10",
+          "slug": "pc"
         }
       ],
       "gameTaxonomy": {
         "franchises": [],
         "family": {
-          "id": 1200775112,
-          "name": "Word Bee"
+          "id": 1200711855,
+          "name": "The Alighieri Circle: Dante's Bloodline"
         },
         "title": {
-          "id": 1300783310,
-          "name": "Word Bee"
+          "id": 1300719823,
+          "name": "The Alighieri Circle: Dante's Bloodline"
         },
         "game": {
-          "id": 1400978457,
-          "name": "Word Bee"
+          "id": 1400887503,
+          "name": "The Alighieri Circle: Dante's Bloodline"
         },
         "platform": {
-          "id": 1500000124,
-          "name": "Nintendo Switch"
+          "id": 1500000019,
+          "name": "PC"
         }
       }
     },
     "mcUser": {
-      "id": "1400978457",
+      "id": "1400887503",
+      "max": 10,
+      "score": 6.8,
+      "reviewCount": 5,
+      "positiveCount": 4,
+      "neutralCount": 0,
+      "negativeCount": 1,
+      "sentiment": "Mixed or average",
+      "url": "/game/the-alighieri-circle-dantes-bloodline/user-reviews/?platform=pc"
+    },
+    "mcUserPlatform": {
+      "id": "1400775164",
       "max": 10,
       "score": 0,
       "reviewCount": 0,
@@ -387,18 +437,7 @@
       "neutralCount": 0,
       "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/word-bee/user-reviews/?platform=nintendo-switch"
-    },
-    "mcUserPlatform": {
-      "id": "1400982836",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 1,
-      "positiveCount": 1,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/fantasy-of-eden/user-reviews/?platform=nintendo-switch"
+      "url": "/game/battle-spirits-crossover/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
