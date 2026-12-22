@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-22T20:57:40.415Z",
-  "segundos": 28,
+  "at": "2026-12-22T22:51:27.262Z",
+  "segundos": 114,
   "contagens": {
-    "eshop": 20838,
-    "deals": 6914,
+    "eshop": 20840,
+    "deals": 6915,
     "scored": 2646,
     "matched": 2657,
     "detailed": 3192,
@@ -11,11 +11,12 @@
   },
   "fontes": {
     "eshop": "ok",
+    "eua": "ok",
     "precos": "ok",
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
-  "algoliaRequests": 208,
-  "metacriticRequests": 6,
+  "algoliaRequests": 855,
+  "metacriticRequests": 69,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +187,12 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70050000079172,
+      "title_id": 70010000054630,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 0,00",
         "currency": "BRL",
-        "raw_value": "11.99"
-      },
-      "discount_price": {
-        "amount": "R$ 10,79",
-        "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "0"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,6 +226,89 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcFinderKeys": [
+      "id",
+      "totalResults",
+      "items",
+      "… +2"
+    ],
+    "mcFinderItem": {
+      "id": 1300679027,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
+      "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo",
+      "premiereYear": 2025,
+      "releaseDate": "2025-06-05",
+      "rating": "E10+",
+      "rank": 1,
+      "seoUrl": null,
+      "image": {
+        "id": null,
+        "filename": "7-1749776519.jpg",
+        "dateCreated": {
+          "date": null,
+          "timezone": null
+        },
+        "alt": null,
+        "credits": null,
+        "path": null,
+        "cropGravity": null,
+        "crop": null,
+        "caption": null,
+        "typeName": null,
+        "imageUrl": null,
+        "width": 426,
+        "height": 617,
+        "sType": null,
+        "bucketType": "catalog",
+        "bucketPath": "/provider/7/2/7-1749776519.jpg",
+        "mediaType": null,
+        "provider": null
+      },
+      "criticScoreSummary": {
+        "url": "/game/the-legend-of-zelda-tears-of-the-kingdom-nintendo/critic-reviews/",
+        "max": 100,
+        "score": 95,
+        "reviewCount": 18,
+        "positiveCount": 18,
+        "neutralCount": 0,
+        "negativeCount": 0,
+        "sentiment": "Universal acclaim"
+      },
+      "genres": [
+        {
+          "id": null,
+          "name": "Open-World Action"
+        }
+      ],
+      "numberOfSeasons": 0,
+      "season": null,
+      "network": null,
+      "platforms": [
+        {
+          "id": 1500000154,
+          "name": "Nintendo Switch 2"
+        }
+      ],
+      "inTheaters": false,
+      "description": "Upgrade your adventures in Hyrule on the Nintendo Switch 2 system! Jump back into the Legend of Zelda: Breath of the Wild and The Legend of Zelda: Tears of the Kingdom games, now with enhanced resolution, increased frame rates, HDR support,…",
+      "duration": 0,
+      "streamingDates": {
+        "videoClosestPastAvailableDate": null,
+        "videoClosestFutureAvailableDate": null,
+        "videoClosestPastExpiryDate": null,
+        "videoClosestFutureExpiryDate": null,
+        "videoClosestPastAvailableNetworkId": null,
+        "videoClosestFutureAvailableNetworkId": null,
+        "videoClosestPastExpiryNetworkId": null,
+        "videoClosestFutureExpiryNetworkId": null,
+        "networkStreamingDates": null
+      },
+      "userScore": {
+        "score": 8.7
+      }
     }
   },
   "warnings": [],
@@ -239,7 +316,7 @@
     "antes": 743,
     "depois": 736,
     "eua": {
-      "conferidos": 0,
+      "conferidos": 562,
       "aVenda": 0
     },
     "dlc": 7
