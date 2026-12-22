@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-22T17:03:35.338Z",
-  "segundos": 31,
+  "at": "2026-12-22T19:10:51.199Z",
+  "segundos": 91,
   "contagens": {
     "eshop": 20835,
-    "deals": 6800,
-    "scored": 2638,
-    "matched": 2647,
-    "detailed": 3152,
-    "detailedV2": 3152
+    "deals": 6907,
+    "scored": 2646,
+    "matched": 2656,
+    "detailed": 3192,
+    "detailedV2": 3192
   },
   "fontes": {
     "eshop": "ok",
     "precos": "ok",
-    "metacritic": "indisponível (mantidos os dados anteriores)"
+    "metacritic": "ok"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 6,
+  "metacriticRequests": 139,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70050000079172,
+      "title_id": 70010000072769,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 15,00",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "15"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-21T08:00:00Z",
+        "end_datetime": "2027-01-11T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000072769,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 15,00",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "15"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-21T08:00:00Z",
+        "end_datetime": "2027-01-11T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,12 +232,218 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300776292,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "RACCOIN: Chaos Max Edition",
+      "slug": "raccoin-chaos-max-edition",
+      "mustPlay": false,
+      "premiereYear": 2026,
+      "description": "RACCOIN is a roguelike deckbuilder where you combine special coins with powerful items to trigger wildly satisfying combos.\r\n\r\nRACCOIN: Chaos Max Edition blends the chaotic fun of classic arcade coin pushers with the element of roguelike de…",
+      "platform": "Nintendo Switch 2",
+      "criticScoreSummary": {
+        "url": "/game/raccoin-chaos-max-edition/critic-reviews/",
+        "max": 100,
+        "score": 65,
+        "normalizedScore": 64.5,
+        "reviewCount": 5,
+        "positiveCount": 1,
+        "neutralCount": 4,
+        "negativeCount": 0,
+        "sentiment": "Mixed or average"
+      },
+      "releaseDate": "2026-11-10",
+      "releaseDateText": "2026-11-10",
+      "production": {
+        "companies": [
+          {
+            "id": 4000250315,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Doraccoon",
+            "url": null
+          },
+          {
+            "id": 4000121829,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Playstack",
+            "url": "/company/playstack/"
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "6-1-1252039-59",
+          "filename": "6-1-1252039-59.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 720,
+          "height": 720,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-1252039-59.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "7-1795640568",
+          "filename": "7-1795640568.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 280,
+          "height": 421,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/7/2/7-1795640568.jpg",
+          "mediaType": null,
+          "provider": "7"
+        }
+      ],
+      "video": null,
+      "genres": [
+        {
+          "id": 2300690735,
+          "name": "Arcade"
+        }
+      ],
+      "rating": "E10+",
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe",
+        "… +1"
+      ],
+      "platforms": [
+        {
+          "id": 1500000128,
+          "name": "PlayStation 5",
+          "criticScoreSummary": {
+            "url": "/game/raccoin-chaos-max-edition/critic-reviews/?platform=playstation-5",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400923917,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-11-10",
+          "slug": "playstation-5"
+        },
+        {
+          "id": 1500000129,
+          "name": "Xbox Series X",
+          "criticScoreSummary": {
+            "url": "/game/raccoin-chaos-max-edition/critic-reviews/?platform=xbox-series-x",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400923918,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-11-10",
+          "slug": "xbox-series-x"
+        },
+        {
+          "id": 1500000154,
+          "name": "Nintendo Switch 2",
+          "criticScoreSummary": {
+            "url": "/game/raccoin-chaos-max-edition/critic-reviews/?platform=nintendo-switch-2",
+            "max": 100,
+            "score": 65,
+            "normalizedScore": 64.5,
+            "reviewCount": 5,
+            "positiveCount": 1,
+            "neutralCount": 4,
+            "negativeCount": 0,
+            "sentiment": "Mixed or average"
+          },
+          "relatedGameId": 1400923919,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-11-10",
+          "slug": "nintendo-switch-2"
+        }
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200690735,
+          "name": "RACCOIN: Coin Pusher Roguelike"
+        },
+        "title": {
+          "id": 1300776292,
+          "name": "RACCOIN: Chaos Max Edition"
+        },
+        "game": {
+          "id": 1400923919,
+          "name": "RACCOIN: Chaos Max Edition"
+        },
+        "platform": {
+          "id": 1500000154,
+          "name": "Nintendo Switch 2"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400923919",
+      "max": 10,
+      "score": 6,
+      "reviewCount": 4,
+      "positiveCount": 2,
+      "neutralCount": 1,
+      "negativeCount": 1,
+      "sentiment": "Mixed or average",
+      "url": "/game/raccoin-chaos-max-edition/user-reviews/?platform=nintendo-switch-2"
+    },
+    "mcUserPlatform": {
+      "id": "1400961294",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/castlebound/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 743,
-    "depois": 736,
+    "antes": 744,
+    "depois": 737,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
