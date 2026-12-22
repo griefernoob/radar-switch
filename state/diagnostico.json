@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-22T05:05:18.006Z",
-  "segundos": 31,
+  "at": "2026-12-22T07:28:38.504Z",
+  "segundos": 39,
   "contagens": {
-    "eshop": 20830,
-    "deals": 6871,
+    "eshop": 20824,
+    "deals": 6869,
     "scored": 2638,
     "matched": 2647,
     "detailed": 3152,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 6,
+  "metacriticRequests": 108,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70050000079172,
+      "title_id": 70010000060511,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 15,00",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "15"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-21T08:00:00Z",
+        "end_datetime": "2027-01-11T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000060511,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 15,00",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "15"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-21T08:00:00Z",
+        "end_datetime": "2027-01-11T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,6 +232,258 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300457797,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Figment",
+      "slug": "figment",
+      "mustPlay": false,
+      "premiereYear": 2018,
+      "description": "A musical action-adventure set in the recesses of the human mind... Welcome to the world of Figment. A strange and surreal world; a place filled with our deepest thoughts, urges and memories, populated by the many voices we hear in our head…",
+      "platform": "Nintendo Switch",
+      "criticScoreSummary": {
+        "url": "/game/figment/critic-reviews/",
+        "max": 100,
+        "score": 75,
+        "normalizedScore": 75.0714,
+        "reviewCount": 13,
+        "positiveCount": 8,
+        "neutralCount": 5,
+        "negativeCount": 0,
+        "sentiment": "Generally favorable"
+      },
+      "releaseDate": "2018-06-28",
+      "releaseDateText": "2018-06-28",
+      "production": {
+        "companies": [
+          {
+            "id": 4000085195,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Bedtime Digital Games",
+            "url": "/company/bedtime-digital-games/"
+          },
+          {
+            "id": 4000085195,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Bedtime Digital Games",
+            "url": "/company/bedtime-digital-games/"
+          },
+          {
+            "id": 4000126744,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Unties",
+            "url": "/company/unties/"
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "6-1-637364-52",
+          "filename": "6-1-637364-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 300,
+          "height": 287,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-637364-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "6-1-637364-52",
+          "filename": "6-1-637364-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 300,
+          "height": 287,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-637364-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        }
+      ],
+      "video": {
+        "videoId": 10111760,
+        "slug": "figment",
+        "title": "Figment - Music Video Trailer",
+        "videoTitle": "Figment - Music Video Trailer",
+        "duration": 186,
+        "providerId": null,
+        "type": null,
+        "contentType": null,
+        "contentTypeId": 0,
+        "url": null,
+        "description": null,
+        "originalAirDate": "2017-07-20T16:39:00.000+00:00",
+        "displayDatePublished": {
+          "date": "2017-07-20T16:39:00.000+00:00",
+          "timezone": null
+        },
+        "seasonNumber": null,
+        "episodeNumber": null,
+        "images": [],
+        "jwPlayerId": "zkN3dfhB",
+        "manifestUrl": "https://cdn.jwplayer.com/manifests/zkN3dfhB.m3u8",
+        "embedUrl": "https://cdn.jwplayer.com/players/zkN3dfhB.html",
+        "posterImages": [
+          {
+            "width": 720,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/myu9r1sq-720.jpg"
+          },
+          {
+            "width": 1280,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/myu9r1sq-1280.jpg"
+          }
+        ]
+      },
+      "genres": [
+        {
+          "id": 2300455321,
+          "name": "Action Adventure"
+        }
+      ],
+      "rating": "E10+",
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe",
+        "… +1"
+      ],
+      "platforms": [
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/figment/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": 77,
+            "normalizedScore": 77.2727,
+            "reviewCount": 8,
+            "positiveCount": 5,
+            "neutralCount": 3,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400513132,
+          "isLeadPlatform": false,
+          "releaseDate": "2017-09-22",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000124,
+          "name": "Nintendo Switch",
+          "criticScoreSummary": {
+            "url": "/game/figment/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": 75,
+            "normalizedScore": 75.0714,
+            "reviewCount": 13,
+            "positiveCount": 8,
+            "neutralCount": 5,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400518611,
+          "isLeadPlatform": true,
+          "releaseDate": "2018-06-28",
+          "slug": "nintendo-switch"
+        },
+        {
+          "id": 1500000120,
+          "name": "PlayStation 4",
+          "criticScoreSummary": {
+            "url": "/game/figment/critic-reviews/?platform=playstation-4",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": 2,
+            "positiveCount": 2,
+            "neutralCount": 0,
+            "negativeCount": 0,
+            "sentiment": null
+          },
+          "relatedGameId": 1400518612,
+          "isLeadPlatform": false,
+          "releaseDate": "2019-05-14",
+          "slug": "playstation-4"
+        },
+        "… +4"
+      ],
+      "gameTaxonomy": {
+        "franchises": [
+          {
+            "id": 1100009184,
+            "name": "Figment"
+          }
+        ],
+        "family": {
+          "id": 1200455321,
+          "name": "Figment"
+        },
+        "title": {
+          "id": 1300457797,
+          "name": "Figment"
+        },
+        "game": {
+          "id": 1400518611,
+          "name": "Figment"
+        },
+        "platform": {
+          "id": 1500000124,
+          "name": "Nintendo Switch"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400627732",
+      "max": 10,
+      "score": 6.9,
+      "reviewCount": 125,
+      "positiveCount": 54,
+      "neutralCount": 57,
+      "negativeCount": 14,
+      "sentiment": "Mixed or average",
+      "url": "/game/a-little-to-the-left/user-reviews/?platform=pc"
+    },
+    "mcUserPlatform": {
+      "id": "1400962317",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/ancestors-the-humankind-odyssey/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
