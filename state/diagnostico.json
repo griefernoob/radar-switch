@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-23T10:59:02.094Z",
-  "segundos": 31,
+  "at": "2026-12-23T13:18:35.441Z",
+  "segundos": 40,
   "contagens": {
-    "eshop": 20842,
-    "deals": 6856,
+    "eshop": 20843,
+    "deals": 6857,
     "scored": 2646,
     "matched": 2657,
     "detailed": 3192,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 7,
+  "metacriticRequests": 16,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70050000079172,
+      "title_id": 70010000062612,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 13,79",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "13.79"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-21T17:00:00Z",
+        "end_datetime": "2027-01-04T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000062612,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 13,79",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "13.79"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-21T17:00:00Z",
+        "end_datetime": "2027-01-04T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,6 +232,192 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300716199,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Jukai Maze",
+      "slug": "jukai-maze",
+      "mustPlay": false,
+      "premiereYear": 2026,
+      "description": "Beneath the shadowed sea of trees below the volcanic mountain lies a mysterious facility probing the afterlife, as omens of the world’s end approach. A loved one missing, reality twisting, a volcano stirring below. Once more you enter the m…",
+      "platform": "PC",
+      "criticScoreSummary": {
+        "url": "/game/jukai-maze/critic-reviews/",
+        "max": 100,
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": null,
+        "positiveCount": null,
+        "neutralCount": null,
+        "negativeCount": null,
+        "sentiment": null
+      },
+      "releaseDate": "2026-01-20",
+      "releaseDateText": "2026-01-20",
+      "production": {
+        "companies": [
+          {
+            "id": 4000128905,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Consciousness / Fruit",
+            "url": "/company/consciousness-fruit/"
+          },
+          {
+            "id": 4000128905,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Consciousness / Fruit",
+            "url": "/company/consciousness-fruit/"
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "6-1-1192938-52",
+          "filename": "6-1-1192938-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 460,
+          "height": 215,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-1192938-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "6-1-1192938-52",
+          "filename": "6-1-1192938-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 460,
+          "height": 215,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-1192938-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        }
+      ],
+      "video": null,
+      "genres": [
+        {
+          "id": 2300708234,
+          "name": "Visual Novel"
+        }
+      ],
+      "rating": null,
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe"
+      ],
+      "platforms": [
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/jukai-maze/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400882198,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-01-20",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000124,
+          "name": "Nintendo Switch",
+          "criticScoreSummary": {
+            "url": "/game/jukai-maze/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400894304,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-03-12",
+          "slug": "nintendo-switch"
+        }
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200708234,
+          "name": "Jukai Maze"
+        },
+        "title": {
+          "id": 1300716199,
+          "name": "Jukai Maze"
+        },
+        "game": {
+          "id": 1400882198,
+          "name": "Jukai Maze"
+        },
+        "platform": {
+          "id": 1500000019,
+          "name": "PC"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400894980",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/jigsaw-puzzle-passport-spain/user-reviews/?platform=nintendo-switch"
+    },
+    "mcUserPlatform": {
+      "id": "1400894304",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/jukai-maze/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
