@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-22T22:51:27.262Z",
-  "segundos": 114,
+  "at": "2026-12-23T01:25:02.560Z",
+  "segundos": 150,
   "contagens": {
-    "eshop": 20840,
-    "deals": 6915,
+    "eshop": 20839,
+    "deals": 6913,
     "scored": 2646,
     "matched": 2657,
     "detailed": 3192,
@@ -11,12 +11,11 @@
   },
   "fontes": {
     "eshop": "ok",
-    "eua": "ok",
     "precos": "ok",
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
-  "algoliaRequests": 855,
-  "metacriticRequests": 69,
+  "algoliaRequests": 208,
+  "metacriticRequests": 871,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -187,12 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000054630,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 0,00",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "0"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -227,88 +233,245 @@
         "gift_rate": "0"
       }
     },
-    "mcFinderKeys": [
-      "id",
-      "totalResults",
-      "items",
-      "… +2"
-    ],
-    "mcFinderItem": {
-      "id": 1300679027,
+    "mcProduct": {
+      "id": 1300518509,
       "type": "game-title",
       "typeId": 13,
-      "title": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
-      "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo",
-      "premiereYear": 2025,
-      "releaseDate": "2025-06-05",
-      "rating": "E10+",
-      "rank": 1,
-      "seoUrl": null,
-      "image": {
-        "id": null,
-        "filename": "7-1749776519.jpg",
-        "dateCreated": {
-          "date": null,
+      "title": "PRAGMATA",
+      "slug": "pragmata",
+      "mustPlay": false,
+      "premiereYear": 2026,
+      "description": "Pragmata is a unique, sci-fi action-adventure game from Capcom. Follow Hugh, a member of an ill-fated investigation team, and Diana, a young android, as they navigate a lunar facility taken over by rogue AI in search of a way to Earth. At a…",
+      "platform": "PlayStation 5",
+      "criticScoreSummary": {
+        "url": "/game/pragmata/critic-reviews/",
+        "max": 100,
+        "score": 85,
+        "normalizedScore": 85.1653,
+        "reviewCount": 110,
+        "positiveCount": 101,
+        "neutralCount": 5,
+        "negativeCount": 0,
+        "sentiment": "Generally favorable"
+      },
+      "releaseDate": "2026-04-17",
+      "releaseDateText": "2026-04-17",
+      "production": {
+        "companies": [
+          {
+            "id": 4000000247,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Capcom",
+            "url": "/company/capcom/"
+          },
+          {
+            "id": 4000000247,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Capcom",
+            "url": "/company/capcom/"
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "7-1775251425",
+          "filename": "7-1775251425.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 1438,
+          "height": 810,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/7/2/7-1775251425.jpg",
+          "mediaType": null,
+          "provider": "7"
+        },
+        {
+          "id": "7-1775251434",
+          "filename": "7-1775251434.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 787,
+          "height": 1151,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/7/2/7-1775251434.jpg",
+          "mediaType": null,
+          "provider": "7"
+        }
+      ],
+      "video": {
+        "videoId": 10258417,
+        "slug": "pragmata",
+        "title": "PRAGMATA - Shelter Overview",
+        "videoTitle": "PRAGMATA - Shelter Overview",
+        "duration": 169,
+        "providerId": null,
+        "type": null,
+        "contentType": null,
+        "contentTypeId": 0,
+        "url": null,
+        "description": null,
+        "originalAirDate": "2025-09-24T07:55:00.000+00:00",
+        "displayDatePublished": {
+          "date": "2025-09-24T07:55:00.000+00:00",
           "timezone": null
         },
-        "alt": null,
-        "credits": null,
-        "path": null,
-        "cropGravity": null,
-        "crop": null,
-        "caption": null,
-        "typeName": null,
-        "imageUrl": null,
-        "width": 426,
-        "height": 617,
-        "sType": null,
-        "bucketType": "catalog",
-        "bucketPath": "/provider/7/2/7-1749776519.jpg",
-        "mediaType": null,
-        "provider": null
-      },
-      "criticScoreSummary": {
-        "url": "/game/the-legend-of-zelda-tears-of-the-kingdom-nintendo/critic-reviews/",
-        "max": 100,
-        "score": 95,
-        "reviewCount": 18,
-        "positiveCount": 18,
-        "neutralCount": 0,
-        "negativeCount": 0,
-        "sentiment": "Universal acclaim"
+        "seasonNumber": null,
+        "episodeNumber": null,
+        "images": [],
+        "jwPlayerId": "krYT7Dyx",
+        "manifestUrl": "https://cdn.jwplayer.com/manifests/krYT7Dyx.m3u8",
+        "embedUrl": "https://cdn.jwplayer.com/players/krYT7Dyx.html",
+        "posterImages": [
+          {
+            "width": 720,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/yg65z1xl-720.jpg"
+          },
+          {
+            "width": 1280,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/yg65z1xl-1280.jpg"
+          }
+        ]
       },
       "genres": [
         {
-          "id": null,
-          "name": "Open-World Action"
+          "id": 2300513798,
+          "name": "Action Adventure"
         }
       ],
-      "numberOfSeasons": 0,
-      "season": null,
-      "network": null,
+      "rating": "T",
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe",
+        "… +2"
+      ],
       "platforms": [
         {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2"
-        }
+          "id": 1500000128,
+          "name": "PlayStation 5",
+          "criticScoreSummary": {
+            "url": "/game/pragmata/critic-reviews/?platform=playstation-5",
+            "max": 100,
+            "score": 85,
+            "normalizedScore": 85.1653,
+            "reviewCount": 110,
+            "positiveCount": 101,
+            "neutralCount": 5,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400597669,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-04-17",
+          "slug": "playstation-5"
+        },
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/pragmata/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": 88,
+            "normalizedScore": 87.5,
+            "reviewCount": 45,
+            "positiveCount": 45,
+            "neutralCount": 0,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400597743,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-04-16",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000129,
+          "name": "Xbox Series X",
+          "criticScoreSummary": {
+            "url": "/game/pragmata/critic-reviews/?platform=xbox-series-x",
+            "max": 100,
+            "score": 87,
+            "normalizedScore": 87.0667,
+            "reviewCount": 16,
+            "positiveCount": 14,
+            "neutralCount": 1,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400597827,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-04-17",
+          "slug": "xbox-series-x"
+        },
+        "… +1"
       ],
-      "inTheaters": false,
-      "description": "Upgrade your adventures in Hyrule on the Nintendo Switch 2 system! Jump back into the Legend of Zelda: Breath of the Wild and The Legend of Zelda: Tears of the Kingdom games, now with enhanced resolution, increased frame rates, HDR support,…",
-      "duration": 0,
-      "streamingDates": {
-        "videoClosestPastAvailableDate": null,
-        "videoClosestFutureAvailableDate": null,
-        "videoClosestPastExpiryDate": null,
-        "videoClosestFutureExpiryDate": null,
-        "videoClosestPastAvailableNetworkId": null,
-        "videoClosestFutureAvailableNetworkId": null,
-        "videoClosestPastExpiryNetworkId": null,
-        "videoClosestFutureExpiryNetworkId": null,
-        "networkStreamingDates": null
-      },
-      "userScore": {
-        "score": 8.7
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200513798,
+          "name": "PRAGMATA"
+        },
+        "title": {
+          "id": 1300518509,
+          "name": "PRAGMATA"
+        },
+        "game": {
+          "id": 1400597669,
+          "name": "PRAGMATA"
+        },
+        "platform": {
+          "id": 1500000128,
+          "name": "PlayStation 5"
+        }
       }
+    },
+    "mcUser": {
+      "id": "1400597669",
+      "max": 10,
+      "score": 8.7,
+      "reviewCount": 3192,
+      "positiveCount": 2784,
+      "neutralCount": 276,
+      "negativeCount": 132,
+      "sentiment": "Generally favorable",
+      "url": "/game/pragmata/user-reviews/?platform=playstation-5"
+    },
+    "mcUserPlatform": {
+      "id": "1400879632",
+      "max": 10,
+      "score": 9,
+      "reviewCount": 120,
+      "positiveCount": 110,
+      "neutralCount": 5,
+      "negativeCount": 5,
+      "sentiment": "Universal acclaim",
+      "url": "/game/pragmata/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
@@ -316,7 +479,7 @@
     "antes": 743,
     "depois": 736,
     "eua": {
-      "conferidos": 562,
+      "conferidos": 0,
       "aVenda": 0
     },
     "dlc": 7
