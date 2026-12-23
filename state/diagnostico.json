@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-23T15:05:36.706Z",
-  "segundos": 33,
+  "at": "2026-12-23T17:02:30.231Z",
+  "segundos": 47,
   "contagens": {
-    "eshop": 20844,
-    "deals": 6856,
+    "eshop": 20843,
+    "deals": 6854,
     "scored": 2646,
     "matched": 2657,
     "detailed": 3192,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 12,
+  "metacriticRequests": 35,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70050000079172,
+      "title_id": 70010000062612,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 13,79",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "13.79"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-21T17:00:00Z",
+        "end_datetime": "2027-01-04T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000062612,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 13,79",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "13.79"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-21T17:00:00Z",
+        "end_datetime": "2027-01-04T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -234,52 +234,60 @@
       }
     },
     "mcProduct": {
-      "id": 1300780023,
+      "id": 1300679320,
       "type": "game-title",
       "typeId": 13,
-      "title": "Chrome Assassin",
-      "slug": "chrome-assassin",
+      "title": "Montabi",
+      "slug": "montabi",
       "mustPlay": false,
       "premiereYear": 2026,
-      "description": "Race through a hostile cyberpunk world in a fast-paced action platform where precision, reflexes and combat skills determine whether you survive.\r\nMove across futuristic environments filled with hazards, enemies, and dangerous platforming s…",
-      "platform": "Nintendo Switch",
+      "description": "Tame, collect, fight! \r\n\r\nAssemble an unstoppable team of unique Montabi in this Creature-Collector Roguelike Deckbuilder. \r\n\r\nMaster their awesome abilities, synergize their strategic strengths and save the city in tactical turn-based comb…",
+      "platform": "Nintendo Switch 2",
       "criticScoreSummary": {
-        "url": "/game/chrome-assassin/critic-reviews/",
+        "url": "/game/montabi/critic-reviews/",
         "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": null,
-        "positiveCount": null,
-        "neutralCount": null,
-        "negativeCount": null,
-        "sentiment": null
+        "score": 73,
+        "normalizedScore": 73.1667,
+        "reviewCount": 5,
+        "positiveCount": 3,
+        "neutralCount": 2,
+        "negativeCount": 0,
+        "sentiment": "Mixed or average"
       },
-      "releaseDate": "2026-11-12",
-      "releaseDateText": "2026-11-12",
+      "releaseDate": "2026-08-06",
+      "releaseDateText": "2026-08-06",
       "production": {
         "companies": [
           {
-            "id": 4000128492,
+            "id": 4000238537,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Eathrabaria",
-            "url": "/company/eathrabaria/"
+            "name": "Mankibo",
+            "url": null
           },
           {
-            "id": 4000128492,
+            "id": 4000123366,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Eathrabaria",
-            "url": "/company/eathrabaria/"
-          }
+            "name": "Akupara Games",
+            "url": "/company/akupara-games/"
+          },
+          {
+            "id": 4000161750,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Soft Source Pte Ltd",
+            "url": "/company/soft-source-pte-ltd/"
+          },
+          "… +1"
         ],
         "officialSite": null,
         "crew": []
       },
       "images": [
         {
-          "id": "6-1-1314590-52",
-          "filename": "6-1-1314590-52.jpg",
+          "id": "7-1786416980",
+          "filename": "7-1786416980.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -292,17 +300,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
+          "width": 590,
+          "height": 338,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1314590-52.jpg",
+          "bucketPath": "/provider/7/2/7-1786416980.jpg",
           "mediaType": null,
-          "provider": "6"
+          "provider": "7"
         },
         {
-          "id": "6-1-1314590-52",
-          "filename": "6-1-1314590-52.jpg",
+          "id": "7-1786416987",
+          "filename": "7-1786416987.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -315,34 +323,54 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
+          "width": 318,
+          "height": 508,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1314590-52.jpg",
+          "bucketPath": "/provider/7/2/7-1786416987.jpg",
           "mediaType": null,
-          "provider": "6"
+          "provider": "7"
         }
       ],
       "video": null,
       "genres": [
         {
-          "id": 2300771839,
-          "name": "2D Platformer"
+          "id": 2300671561,
+          "name": "Card Battle"
         }
       ],
       "rating": "E10+",
       "countries": [
         "North America",
         "Japan",
-        "Europe"
+        "Europe",
+        "… +1"
       ],
       "platforms": [
         {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
+          "id": 1500000019,
+          "name": "PC",
           "criticScoreSummary": {
-            "url": "/game/chrome-assassin/critic-reviews/?platform=nintendo-switch",
+            "url": "/game/montabi/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": 2,
+            "positiveCount": 2,
+            "neutralCount": 0,
+            "negativeCount": 0,
+            "sentiment": null
+          },
+          "relatedGameId": 1400828865,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-08-06",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000121,
+          "name": "Xbox One",
+          "criticScoreSummary": {
+            "url": "/game/montabi/critic-reviews/?platform=xbox-one",
             "max": 100,
             "score": null,
             "normalizedScore": null,
@@ -352,34 +380,65 @@
             "negativeCount": null,
             "sentiment": null
           },
-          "relatedGameId": 1400973498,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-11-12",
-          "slug": "nintendo-switch"
-        }
+          "relatedGameId": 1400919015,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-08-06",
+          "slug": "xbox-one"
+        },
+        {
+          "id": 1500000129,
+          "name": "Xbox Series X",
+          "criticScoreSummary": {
+            "url": "/game/montabi/critic-reviews/?platform=xbox-series-x",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": 1,
+            "positiveCount": 0,
+            "neutralCount": 1,
+            "negativeCount": 0,
+            "sentiment": null
+          },
+          "relatedGameId": 1400919016,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-08-06",
+          "slug": "xbox-series-x"
+        },
+        "… +2"
       ],
       "gameTaxonomy": {
         "franchises": [],
         "family": {
-          "id": 1200771839,
-          "name": "Chrome Assassin"
+          "id": 1200671561,
+          "name": "Montabi"
         },
         "title": {
-          "id": 1300780023,
-          "name": "Chrome Assassin"
+          "id": 1300679320,
+          "name": "Montabi"
         },
         "game": {
-          "id": 1400973498,
-          "name": "Chrome Assassin"
+          "id": 1400927390,
+          "name": "Montabi"
         },
         "platform": {
-          "id": 1500000124,
-          "name": "Nintendo Switch"
+          "id": 1500000154,
+          "name": "Nintendo Switch 2"
         }
       }
     },
     "mcUser": {
-      "id": "1400973498",
+      "id": "1400927390",
+      "max": 10,
+      "score": 9.6,
+      "reviewCount": 5,
+      "positiveCount": 5,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": "Universal acclaim",
+      "url": "/game/montabi/user-reviews/?platform=nintendo-switch-2"
+    },
+    "mcUserPlatform": {
+      "id": "1400927391",
       "max": 10,
       "score": 0,
       "reviewCount": 0,
@@ -387,7 +446,7 @@
       "neutralCount": 0,
       "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/chrome-assassin/user-reviews/?platform=nintendo-switch"
+      "url": "/game/montabi/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
