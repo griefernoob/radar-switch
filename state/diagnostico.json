@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-23T17:02:30.231Z",
-  "segundos": 47,
+  "at": "2026-12-23T19:10:29.350Z",
+  "segundos": 126,
   "contagens": {
-    "eshop": 20843,
-    "deals": 6854,
+    "eshop": 20845,
+    "deals": 7004,
     "scored": 2646,
     "matched": 2657,
     "detailed": 3192,
@@ -11,11 +11,12 @@
   },
   "fontes": {
     "eshop": "ok",
+    "eua": "ok",
     "precos": "ok",
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
-  "algoliaRequests": 208,
-  "metacriticRequests": 35,
+  "algoliaRequests": 852,
+  "metacriticRequests": 105,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +187,12 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000062612,
+      "title_id": 70010000095422,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 13,79",
+        "amount": "R$ 0,00",
         "currency": "BRL",
-        "raw_value": "13.79"
-      },
-      "discount_price": {
-        "amount": "R$ 11,99",
-        "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-21T17:00:00Z",
-        "end_datetime": "2027-01-04T07:59:59Z"
+        "raw_value": "0"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +204,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000062612,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 13,79",
-        "currency": "BRL",
-        "raw_value": "13.79"
-      },
-      "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-21T17:00:00Z",
-        "end_datetime": "2027-01-04T07:59:59Z"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -233,61 +227,143 @@
         "gift_rate": "0"
       }
     },
-    "mcProduct": {
-      "id": 1300679320,
+    "mcFinderKeys": [
+      "id",
+      "totalResults",
+      "items",
+      "… +2"
+    ],
+    "mcFinderItem": {
+      "id": 1300679027,
       "type": "game-title",
       "typeId": 13,
-      "title": "Montabi",
-      "slug": "montabi",
+      "title": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
+      "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo",
+      "premiereYear": 2025,
+      "releaseDate": "2025-06-05",
+      "rating": "E10+",
+      "rank": 1,
+      "seoUrl": null,
+      "image": {
+        "id": null,
+        "filename": "7-1749776519.jpg",
+        "dateCreated": {
+          "date": null,
+          "timezone": null
+        },
+        "alt": null,
+        "credits": null,
+        "path": null,
+        "cropGravity": null,
+        "crop": null,
+        "caption": null,
+        "typeName": null,
+        "imageUrl": null,
+        "width": 426,
+        "height": 617,
+        "sType": null,
+        "bucketType": "catalog",
+        "bucketPath": "/provider/7/2/7-1749776519.jpg",
+        "mediaType": null,
+        "provider": null
+      },
+      "criticScoreSummary": {
+        "url": "/game/the-legend-of-zelda-tears-of-the-kingdom-nintendo/critic-reviews/",
+        "max": 100,
+        "score": 95,
+        "reviewCount": 18,
+        "positiveCount": 18,
+        "neutralCount": 0,
+        "negativeCount": 0,
+        "sentiment": "Universal acclaim"
+      },
+      "genres": [
+        {
+          "id": null,
+          "name": "Open-World Action"
+        }
+      ],
+      "numberOfSeasons": 0,
+      "season": null,
+      "network": null,
+      "platforms": [
+        {
+          "id": 1500000154,
+          "name": "Nintendo Switch 2"
+        }
+      ],
+      "inTheaters": false,
+      "description": "Upgrade your adventures in Hyrule on the Nintendo Switch 2 system! Jump back into the Legend of Zelda: Breath of the Wild and The Legend of Zelda: Tears of the Kingdom games, now with enhanced resolution, increased frame rates, HDR support,…",
+      "duration": 0,
+      "streamingDates": {
+        "videoClosestPastAvailableDate": null,
+        "videoClosestFutureAvailableDate": null,
+        "videoClosestPastExpiryDate": null,
+        "videoClosestFutureExpiryDate": null,
+        "videoClosestPastAvailableNetworkId": null,
+        "videoClosestFutureAvailableNetworkId": null,
+        "videoClosestPastExpiryNetworkId": null,
+        "videoClosestFutureExpiryNetworkId": null,
+        "networkStreamingDates": null
+      },
+      "userScore": {
+        "score": 8.7
+      }
+    },
+    "mcProduct": {
+      "id": 1300750077,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "NBA 2K27",
+      "slug": "nba-2k27",
       "mustPlay": false,
       "premiereYear": 2026,
-      "description": "Tame, collect, fight! \r\n\r\nAssemble an unstoppable team of unique Montabi in this Creature-Collector Roguelike Deckbuilder. \r\n\r\nMaster their awesome abilities, synergize their strategic strengths and save the city in tactical turn-based comb…",
-      "platform": "Nintendo Switch 2",
+      "description": "Nothing is out of reach for Victor Wembanyama, including becoming the face of the league. The reigning Defensive Player of the Year is shattering records at an unprecedented pace, and his talent can only be described as otherworldly. The fu…",
+      "platform": "PlayStation 5",
       "criticScoreSummary": {
-        "url": "/game/montabi/critic-reviews/",
+        "url": "/game/nba-2k27/critic-reviews/",
         "max": 100,
-        "score": 73,
-        "normalizedScore": 73.1667,
-        "reviewCount": 5,
-        "positiveCount": 3,
-        "neutralCount": 2,
+        "score": 78,
+        "normalizedScore": 77.6585,
+        "reviewCount": 38,
+        "positiveCount": 27,
+        "neutralCount": 10,
         "negativeCount": 0,
-        "sentiment": "Mixed or average"
+        "sentiment": "Generally favorable"
       },
-      "releaseDate": "2026-08-06",
-      "releaseDateText": "2026-08-06",
+      "releaseDate": "2026-09-04",
+      "releaseDateText": "2026-09-04",
       "production": {
         "companies": [
           {
-            "id": 4000238537,
+            "id": 4000000608,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Mankibo",
-            "url": null
+            "name": "Visual Concepts",
+            "url": "/company/visual-concepts/"
           },
           {
-            "id": 4000123366,
+            "id": 4000007658,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Akupara Games",
-            "url": "/company/akupara-games/"
+            "name": "2K Games",
+            "url": "/company/2k-games/"
           },
           {
-            "id": 4000161750,
+            "id": 4000000394,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Soft Source Pte Ltd",
-            "url": "/company/soft-source-pte-ltd/"
-          },
-          "… +1"
+            "name": "Take-Two Interactive",
+            "url": "/company/take-two-interactive/"
+          }
         ],
         "officialSite": null,
         "crew": []
       },
       "images": [
         {
-          "id": "7-1786416980",
-          "filename": "7-1786416980.jpg",
+          "id": "7-1787423832",
+          "filename": "7-1787423832.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -300,17 +376,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 590,
-          "height": 338,
+          "width": 1568,
+          "height": 886,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1786416980.jpg",
+          "bucketPath": "/provider/7/2/7-1787423832.jpg",
           "mediaType": null,
           "provider": "7"
         },
         {
-          "id": "7-1786416987",
-          "filename": "7-1786416987.jpg",
+          "id": "7-1787423840",
+          "filename": "7-1787423840.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -323,11 +399,11 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 318,
-          "height": 508,
+          "width": 725,
+          "height": 910,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1786416987.jpg",
+          "bucketPath": "/provider/7/2/7-1787423840.jpg",
           "mediaType": null,
           "provider": "7"
         }
@@ -335,11 +411,11 @@
       "video": null,
       "genres": [
         {
-          "id": 2300671561,
-          "name": "Card Battle"
+          "id": 2300741983,
+          "name": "Basketball Sim"
         }
       ],
-      "rating": "E10+",
+      "rating": "E",
       "countries": [
         "North America",
         "Japan",
@@ -351,102 +427,107 @@
           "id": 1500000019,
           "name": "PC",
           "criticScoreSummary": {
-            "url": "/game/montabi/critic-reviews/?platform=pc",
+            "url": "/game/nba-2k27/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": 74,
+            "normalizedScore": 73.9375,
+            "reviewCount": 14,
+            "positiveCount": 10,
+            "neutralCount": 4,
+            "negativeCount": 0,
+            "sentiment": "Mixed or average"
+          },
+          "relatedGameId": 1400931060,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-09-04",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000128,
+          "name": "PlayStation 5",
+          "criticScoreSummary": {
+            "url": "/game/nba-2k27/critic-reviews/?platform=playstation-5",
+            "max": 100,
+            "score": 78,
+            "normalizedScore": 77.6585,
+            "reviewCount": 38,
+            "positiveCount": 27,
+            "neutralCount": 10,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400931061,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-09-04",
+          "slug": "playstation-5"
+        },
+        {
+          "id": 1500000154,
+          "name": "Nintendo Switch 2",
+          "criticScoreSummary": {
+            "url": "/game/nba-2k27/critic-reviews/?platform=nintendo-switch-2",
             "max": 100,
             "score": null,
             "normalizedScore": null,
             "reviewCount": 2,
-            "positiveCount": 2,
-            "neutralCount": 0,
-            "negativeCount": 0,
-            "sentiment": null
-          },
-          "relatedGameId": 1400828865,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-08-06",
-          "slug": "pc"
-        },
-        {
-          "id": 1500000121,
-          "name": "Xbox One",
-          "criticScoreSummary": {
-            "url": "/game/montabi/critic-reviews/?platform=xbox-one",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400919015,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-08-06",
-          "slug": "xbox-one"
-        },
-        {
-          "id": 1500000129,
-          "name": "Xbox Series X",
-          "criticScoreSummary": {
-            "url": "/game/montabi/critic-reviews/?platform=xbox-series-x",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": 1,
             "positiveCount": 0,
-            "neutralCount": 1,
+            "neutralCount": 2,
             "negativeCount": 0,
             "sentiment": null
           },
-          "relatedGameId": 1400919016,
+          "relatedGameId": 1400931063,
           "isLeadPlatform": false,
-          "releaseDate": "2026-08-06",
-          "slug": "xbox-series-x"
+          "releaseDate": "2026-09-04",
+          "slug": "nintendo-switch-2"
         },
-        "… +2"
+        "… +1"
       ],
       "gameTaxonomy": {
-        "franchises": [],
+        "franchises": [
+          {
+            "id": 1100000305,
+            "name": "NBA 2K Basketball"
+          }
+        ],
         "family": {
-          "id": 1200671561,
-          "name": "Montabi"
+          "id": 1200741983,
+          "name": "NBA 2K27"
         },
         "title": {
-          "id": 1300679320,
-          "name": "Montabi"
+          "id": 1300750077,
+          "name": "NBA 2K27"
         },
         "game": {
-          "id": 1400927390,
-          "name": "Montabi"
+          "id": 1400931061,
+          "name": "NBA 2K27"
         },
         "platform": {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2"
+          "id": 1500000128,
+          "name": "PlayStation 5"
         }
       }
     },
     "mcUser": {
-      "id": "1400927390",
+      "id": "1400882872",
       "max": 10,
-      "score": 9.6,
-      "reviewCount": 5,
-      "positiveCount": 5,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": "Universal acclaim",
-      "url": "/game/montabi/user-reviews/?platform=nintendo-switch-2"
+      "score": 6.2,
+      "reviewCount": 28,
+      "positiveCount": 16,
+      "neutralCount": 3,
+      "negativeCount": 9,
+      "sentiment": "Mixed or average",
+      "url": "/game/titanium-court/user-reviews/?platform=pc"
     },
     "mcUserPlatform": {
-      "id": "1400927391",
+      "id": "1400874891",
       "max": 10,
       "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
+      "reviewCount": 2,
+      "positiveCount": 1,
+      "neutralCount": 1,
       "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/montabi/user-reviews/?platform=nintendo-switch"
+      "url": "/game/pga-tour-2k25/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
@@ -454,7 +535,7 @@
     "antes": 743,
     "depois": 736,
     "eua": {
-      "conferidos": 0,
+      "conferidos": 562,
       "aVenda": 0
     },
     "dlc": 7
