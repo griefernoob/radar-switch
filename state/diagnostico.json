@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-23T19:10:29.350Z",
-  "segundos": 126,
+  "at": "2026-12-23T20:56:58.263Z",
+  "segundos": 37,
   "contagens": {
-    "eshop": 20845,
-    "deals": 7004,
+    "eshop": 20843,
+    "deals": 7002,
     "scored": 2646,
     "matched": 2657,
     "detailed": 3192,
@@ -11,12 +11,11 @@
   },
   "fontes": {
     "eshop": "ok",
-    "eua": "ok",
     "precos": "ok",
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
-  "algoliaRequests": 852,
-  "metacriticRequests": 105,
+  "algoliaRequests": 208,
+  "metacriticRequests": 24,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -187,12 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000095422,
+      "title_id": 70010000077380,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 0,00",
+        "amount": "R$ 15,00",
         "currency": "BRL",
-        "raw_value": "0"
+        "raw_value": "15"
+      },
+      "discount_price": {
+        "amount": "R$ 12,00",
+        "currency": "BRL",
+        "raw_value": "12",
+        "start_datetime": "2026-12-15T17:00:00Z",
+        "end_datetime": "2026-12-30T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -204,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000077380,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 15,00",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "15"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 12,00",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "12",
+        "start_datetime": "2026-12-15T17:00:00Z",
+        "end_datetime": "2026-12-30T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -227,134 +233,44 @@
         "gift_rate": "0"
       }
     },
-    "mcFinderKeys": [
-      "id",
-      "totalResults",
-      "items",
-      "… +2"
-    ],
-    "mcFinderItem": {
-      "id": 1300679027,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
-      "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo",
-      "premiereYear": 2025,
-      "releaseDate": "2025-06-05",
-      "rating": "E10+",
-      "rank": 1,
-      "seoUrl": null,
-      "image": {
-        "id": null,
-        "filename": "7-1749776519.jpg",
-        "dateCreated": {
-          "date": null,
-          "timezone": null
-        },
-        "alt": null,
-        "credits": null,
-        "path": null,
-        "cropGravity": null,
-        "crop": null,
-        "caption": null,
-        "typeName": null,
-        "imageUrl": null,
-        "width": 426,
-        "height": 617,
-        "sType": null,
-        "bucketType": "catalog",
-        "bucketPath": "/provider/7/2/7-1749776519.jpg",
-        "mediaType": null,
-        "provider": null
-      },
-      "criticScoreSummary": {
-        "url": "/game/the-legend-of-zelda-tears-of-the-kingdom-nintendo/critic-reviews/",
-        "max": 100,
-        "score": 95,
-        "reviewCount": 18,
-        "positiveCount": 18,
-        "neutralCount": 0,
-        "negativeCount": 0,
-        "sentiment": "Universal acclaim"
-      },
-      "genres": [
-        {
-          "id": null,
-          "name": "Open-World Action"
-        }
-      ],
-      "numberOfSeasons": 0,
-      "season": null,
-      "network": null,
-      "platforms": [
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2"
-        }
-      ],
-      "inTheaters": false,
-      "description": "Upgrade your adventures in Hyrule on the Nintendo Switch 2 system! Jump back into the Legend of Zelda: Breath of the Wild and The Legend of Zelda: Tears of the Kingdom games, now with enhanced resolution, increased frame rates, HDR support,…",
-      "duration": 0,
-      "streamingDates": {
-        "videoClosestPastAvailableDate": null,
-        "videoClosestFutureAvailableDate": null,
-        "videoClosestPastExpiryDate": null,
-        "videoClosestFutureExpiryDate": null,
-        "videoClosestPastAvailableNetworkId": null,
-        "videoClosestFutureAvailableNetworkId": null,
-        "videoClosestPastExpiryNetworkId": null,
-        "videoClosestFutureExpiryNetworkId": null,
-        "networkStreamingDates": null
-      },
-      "userScore": {
-        "score": 8.7
-      }
-    },
     "mcProduct": {
-      "id": 1300750077,
+      "id": 1300676265,
       "type": "game-title",
       "typeId": 13,
-      "title": "NBA 2K27",
-      "slug": "nba-2k27",
+      "title": "Castlebound",
+      "slug": "castlebound",
       "mustPlay": false,
       "premiereYear": 2026,
-      "description": "Nothing is out of reach for Victor Wembanyama, including becoming the face of the league. The reigning Defensive Player of the Year is shattering records at an unprecedented pace, and his talent can only be described as otherworldly. The fu…",
-      "platform": "PlayStation 5",
+      "description": "Fight hordes of evil monsters and defend your castle in this 1-4 player action platformer with Roguelike elements!\r\n\r\nCastlebound is a thrilling roguelike action game where you and your allies must defend a walking castle while battling rel…",
+      "platform": "Nintendo Switch 2",
       "criticScoreSummary": {
-        "url": "/game/nba-2k27/critic-reviews/",
+        "url": "/game/castlebound/critic-reviews/",
         "max": 100,
-        "score": 78,
-        "normalizedScore": 77.6585,
-        "reviewCount": 38,
-        "positiveCount": 27,
-        "neutralCount": 10,
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": 2,
+        "positiveCount": 2,
+        "neutralCount": 0,
         "negativeCount": 0,
-        "sentiment": "Generally favorable"
+        "sentiment": null
       },
-      "releaseDate": "2026-09-04",
-      "releaseDateText": "2026-09-04",
+      "releaseDate": "2026-11-11",
+      "releaseDateText": "2026-11-11",
       "production": {
         "companies": [
           {
-            "id": 4000000608,
+            "id": 4000151460,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Visual Concepts",
-            "url": "/company/visual-concepts/"
+            "name": "Ogre Pixel",
+            "url": null
           },
           {
-            "id": 4000007658,
+            "id": 4000151460,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "2K Games",
-            "url": "/company/2k-games/"
-          },
-          {
-            "id": 4000000394,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Take-Two Interactive",
-            "url": "/company/take-two-interactive/"
+            "name": "Ogre Pixel",
+            "url": null
           }
         ],
         "officialSite": null,
@@ -362,8 +278,8 @@
       },
       "images": [
         {
-          "id": "7-1787423832",
-          "filename": "7-1787423832.jpg",
+          "id": "6-1-1307143-59",
+          "filename": "6-1-1307143-59.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -376,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 1568,
-          "height": 886,
+          "width": 730,
+          "height": 730,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1787423832.jpg",
+          "bucketPath": "/provider/6/12/6-1-1307143-59.jpg",
           "mediaType": null,
-          "provider": "7"
+          "provider": "6"
         },
         {
-          "id": "7-1787423840",
-          "filename": "7-1787423840.jpg",
+          "id": "6-1-1307143-59",
+          "filename": "6-1-1307143-59.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -399,135 +315,128 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 725,
-          "height": 910,
+          "width": 730,
+          "height": 730,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1787423840.jpg",
+          "bucketPath": "/provider/6/12/6-1-1307143-59.jpg",
           "mediaType": null,
-          "provider": "7"
+          "provider": "6"
         }
       ],
       "video": null,
       "genres": [
         {
-          "id": 2300741983,
-          "name": "Basketball Sim"
+          "id": 2300668528,
+          "name": "2D Platformer"
         }
       ],
-      "rating": "E",
+      "rating": "E10+",
       "countries": [
         "North America",
         "Japan",
-        "Europe",
-        "… +1"
+        "Europe"
       ],
       "platforms": [
         {
           "id": 1500000019,
           "name": "PC",
           "criticScoreSummary": {
-            "url": "/game/nba-2k27/critic-reviews/?platform=pc",
+            "url": "/game/castlebound/critic-reviews/?platform=pc",
             "max": 100,
-            "score": 74,
-            "normalizedScore": 73.9375,
-            "reviewCount": 14,
-            "positiveCount": 10,
-            "neutralCount": 4,
-            "negativeCount": 0,
-            "sentiment": "Mixed or average"
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
           },
-          "relatedGameId": 1400931060,
+          "relatedGameId": 1400824644,
           "isLeadPlatform": false,
-          "releaseDate": "2026-09-04",
+          "releaseDate": "2026-11-11",
           "slug": "pc"
         },
         {
-          "id": 1500000128,
-          "name": "PlayStation 5",
+          "id": 1500000124,
+          "name": "Nintendo Switch",
           "criticScoreSummary": {
-            "url": "/game/nba-2k27/critic-reviews/?platform=playstation-5",
+            "url": "/game/castlebound/critic-reviews/?platform=nintendo-switch",
             "max": 100,
-            "score": 78,
-            "normalizedScore": 77.6585,
-            "reviewCount": 38,
-            "positiveCount": 27,
-            "neutralCount": 10,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
           },
-          "relatedGameId": 1400931061,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-09-04",
-          "slug": "playstation-5"
+          "relatedGameId": 1400961294,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-11-11",
+          "slug": "nintendo-switch"
         },
         {
           "id": 1500000154,
           "name": "Nintendo Switch 2",
           "criticScoreSummary": {
-            "url": "/game/nba-2k27/critic-reviews/?platform=nintendo-switch-2",
+            "url": "/game/castlebound/critic-reviews/?platform=nintendo-switch-2",
             "max": 100,
             "score": null,
             "normalizedScore": null,
             "reviewCount": 2,
-            "positiveCount": 0,
-            "neutralCount": 2,
+            "positiveCount": 2,
+            "neutralCount": 0,
             "negativeCount": 0,
             "sentiment": null
           },
-          "relatedGameId": 1400931063,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-09-04",
+          "relatedGameId": 1400968019,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-11-11",
           "slug": "nintendo-switch-2"
-        },
-        "… +1"
+        }
       ],
       "gameTaxonomy": {
-        "franchises": [
-          {
-            "id": 1100000305,
-            "name": "NBA 2K Basketball"
-          }
-        ],
+        "franchises": [],
         "family": {
-          "id": 1200741983,
-          "name": "NBA 2K27"
+          "id": 1200668528,
+          "name": "Castlebound"
         },
         "title": {
-          "id": 1300750077,
-          "name": "NBA 2K27"
+          "id": 1300676265,
+          "name": "Castlebound"
         },
         "game": {
-          "id": 1400931061,
-          "name": "NBA 2K27"
+          "id": 1400968019,
+          "name": "Castlebound"
         },
         "platform": {
-          "id": 1500000128,
-          "name": "PlayStation 5"
+          "id": 1500000154,
+          "name": "Nintendo Switch 2"
         }
       }
     },
     "mcUser": {
-      "id": "1400882872",
+      "id": "1400546899",
       "max": 10,
-      "score": 6.2,
-      "reviewCount": 28,
-      "positiveCount": 16,
-      "neutralCount": 3,
-      "negativeCount": 9,
+      "score": 6.7,
+      "reviewCount": 128,
+      "positiveCount": 60,
+      "neutralCount": 46,
+      "negativeCount": 22,
       "sentiment": "Mixed or average",
-      "url": "/game/titanium-court/user-reviews/?platform=pc"
+      "url": "/game/harold-halibut/user-reviews/?platform=pc"
     },
     "mcUserPlatform": {
-      "id": "1400874891",
+      "id": "1400914651",
       "max": 10,
       "score": 0,
-      "reviewCount": 2,
-      "positiveCount": 1,
-      "neutralCount": 1,
-      "negativeCount": 0,
+      "reviewCount": 1,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 1,
       "sentiment": null,
-      "url": "/game/pga-tour-2k25/user-reviews/?platform=nintendo-switch-2"
+      "url": "/game/sombras-negative-frames/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
@@ -535,7 +444,7 @@
     "antes": 743,
     "depois": 736,
     "eua": {
-      "conferidos": 562,
+      "conferidos": 0,
       "aVenda": 0
     },
     "dlc": 7
