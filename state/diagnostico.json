@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-23T20:56:58.263Z",
-  "segundos": 37,
+  "at": "2026-12-23T22:53:40.389Z",
+  "segundos": 31,
   "contagens": {
-    "eshop": 20843,
-    "deals": 7002,
+    "eshop": 20840,
+    "deals": 7007,
     "scored": 2646,
-    "matched": 2657,
+    "matched": 2656,
     "detailed": 3192,
     "detailedV2": 3192
   },
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 24,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000077380,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 15,00",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "15"
+        "raw_value": "11.99"
       },
       "discount_price": {
-        "amount": "R$ 12,00",
+        "amount": "R$ 10,79",
         "currency": "BRL",
-        "raw_value": "12",
-        "start_datetime": "2026-12-15T17:00:00Z",
-        "end_datetime": "2026-12-30T07:59:59Z"
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000077380,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 15,00",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "15"
+        "raw_value": "11.99"
       },
       "discount_price": {
-        "amount": "R$ 12,00",
+        "amount": "R$ 10,79",
         "currency": "BRL",
-        "raw_value": "12",
-        "start_datetime": "2026-12-15T17:00:00Z",
-        "end_datetime": "2026-12-30T07:59:59Z"
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,217 +232,12 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcProduct": {
-      "id": 1300676265,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "Castlebound",
-      "slug": "castlebound",
-      "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "Fight hordes of evil monsters and defend your castle in this 1-4 player action platformer with Roguelike elements!\r\n\r\nCastlebound is a thrilling roguelike action game where you and your allies must defend a walking castle while battling rel…",
-      "platform": "Nintendo Switch 2",
-      "criticScoreSummary": {
-        "url": "/game/castlebound/critic-reviews/",
-        "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": 2,
-        "positiveCount": 2,
-        "neutralCount": 0,
-        "negativeCount": 0,
-        "sentiment": null
-      },
-      "releaseDate": "2026-11-11",
-      "releaseDateText": "2026-11-11",
-      "production": {
-        "companies": [
-          {
-            "id": 4000151460,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "Ogre Pixel",
-            "url": null
-          },
-          {
-            "id": 4000151460,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Ogre Pixel",
-            "url": null
-          }
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "6-1-1307143-59",
-          "filename": "6-1-1307143-59.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 730,
-          "height": 730,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1307143-59.jpg",
-          "mediaType": null,
-          "provider": "6"
-        },
-        {
-          "id": "6-1-1307143-59",
-          "filename": "6-1-1307143-59.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 730,
-          "height": 730,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1307143-59.jpg",
-          "mediaType": null,
-          "provider": "6"
-        }
-      ],
-      "video": null,
-      "genres": [
-        {
-          "id": 2300668528,
-          "name": "2D Platformer"
-        }
-      ],
-      "rating": "E10+",
-      "countries": [
-        "North America",
-        "Japan",
-        "Europe"
-      ],
-      "platforms": [
-        {
-          "id": 1500000019,
-          "name": "PC",
-          "criticScoreSummary": {
-            "url": "/game/castlebound/critic-reviews/?platform=pc",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400824644,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-11-11",
-          "slug": "pc"
-        },
-        {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
-          "criticScoreSummary": {
-            "url": "/game/castlebound/critic-reviews/?platform=nintendo-switch",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400961294,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-11-11",
-          "slug": "nintendo-switch"
-        },
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2",
-          "criticScoreSummary": {
-            "url": "/game/castlebound/critic-reviews/?platform=nintendo-switch-2",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": 2,
-            "positiveCount": 2,
-            "neutralCount": 0,
-            "negativeCount": 0,
-            "sentiment": null
-          },
-          "relatedGameId": 1400968019,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-11-11",
-          "slug": "nintendo-switch-2"
-        }
-      ],
-      "gameTaxonomy": {
-        "franchises": [],
-        "family": {
-          "id": 1200668528,
-          "name": "Castlebound"
-        },
-        "title": {
-          "id": 1300676265,
-          "name": "Castlebound"
-        },
-        "game": {
-          "id": 1400968019,
-          "name": "Castlebound"
-        },
-        "platform": {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2"
-        }
-      }
-    },
-    "mcUser": {
-      "id": "1400546899",
-      "max": 10,
-      "score": 6.7,
-      "reviewCount": 128,
-      "positiveCount": 60,
-      "neutralCount": 46,
-      "negativeCount": 22,
-      "sentiment": "Mixed or average",
-      "url": "/game/harold-halibut/user-reviews/?platform=pc"
-    },
-    "mcUserPlatform": {
-      "id": "1400914651",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 1,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 1,
-      "sentiment": null,
-      "url": "/game/sombras-negative-frames/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 743,
-    "depois": 736,
+    "antes": 744,
+    "depois": 737,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
