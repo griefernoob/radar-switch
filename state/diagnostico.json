@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-24T19:03:39.494Z",
-  "segundos": 57,
+  "at": "2026-12-24T20:55:25.436Z",
+  "segundos": 30,
   "contagens": {
-    "eshop": 20853,
-    "deals": 7267,
+    "eshop": 20865,
+    "deals": 7271,
     "scored": 2648,
     "matched": 2660,
     "detailed": 3194,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 64,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70050000079172,
+      "title_id": 70010000126699,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 15,00",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "15"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 13,50",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "13.50",
+        "start_datetime": "2026-12-17T17:00:00Z",
+        "end_datetime": "2026-12-28T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000126699,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 15,00",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "15"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 13,50",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "13.50",
+        "start_datetime": "2026-12-17T17:00:00Z",
+        "end_datetime": "2026-12-28T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,212 +232,6 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcProduct": {
-      "id": 1300735406,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "Truck-kun is Supporting Me From Another World?!",
-      "slug": "truck-kun-is-supporting-me-from-another-world",
-      "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "Carissa Ward was all set to start her new job as the VP of marketing- - until YOU hit her with your truck and transported her consciousness to a world of fantasy and magic! \r\n\r\nRather than accept her fate, gathering a party and going on a j…",
-      "platform": "PC",
-      "criticScoreSummary": {
-        "url": "/game/truck-kun-is-supporting-me-from-another-world/critic-reviews/",
-        "max": 100,
-        "score": 71,
-        "normalizedScore": 70.5882,
-        "reviewCount": 17,
-        "positiveCount": 7,
-        "neutralCount": 9,
-        "negativeCount": 1,
-        "sentiment": "Mixed or average"
-      },
-      "releaseDate": "2026-07-29",
-      "releaseDateText": "2026-07-29",
-      "production": {
-        "companies": [
-          {
-            "id": 4000144108,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "Strange Scaffold",
-            "url": "/company/strange-scaffold/"
-          },
-          {
-            "id": 4000135624,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Frosty Pop Games Inc.",
-            "url": "/company/frosty-pop-games-inc/"
-          }
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "7-1785300618",
-          "filename": "7-1785300618.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 460,
-          "height": 215,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1785300618.jpg",
-          "mediaType": null,
-          "provider": "7"
-        },
-        {
-          "id": "7-1785300627",
-          "filename": "7-1785300627.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 399,
-          "height": 618,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1785300627.jpg",
-          "mediaType": null,
-          "provider": "7"
-        }
-      ],
-      "video": null,
-      "genres": [
-        {
-          "id": 2300727372,
-          "name": "Auto Racing"
-        }
-      ],
-      "rating": null,
-      "countries": [
-        "North America",
-        "Japan",
-        "Europe",
-        "… +1"
-      ],
-      "platforms": [
-        {
-          "id": 1500000019,
-          "name": "PC",
-          "criticScoreSummary": {
-            "url": "/game/truck-kun-is-supporting-me-from-another-world/critic-reviews/?platform=pc",
-            "max": 100,
-            "score": 71,
-            "normalizedScore": 70.5882,
-            "reviewCount": 17,
-            "positiveCount": 7,
-            "neutralCount": 9,
-            "negativeCount": 1,
-            "sentiment": "Mixed or average"
-          },
-          "relatedGameId": 1400909811,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-07-29",
-          "slug": "pc"
-        },
-        {
-          "id": 1500000129,
-          "name": "Xbox Series X",
-          "criticScoreSummary": {
-            "url": "/game/truck-kun-is-supporting-me-from-another-world/critic-reviews/?platform=xbox-series-x",
-            "max": 100,
-            "score": 69,
-            "normalizedScore": 68.75,
-            "reviewCount": 4,
-            "positiveCount": 1,
-            "neutralCount": 3,
-            "negativeCount": 0,
-            "sentiment": "Mixed or average"
-          },
-          "relatedGameId": 1400909816,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-07-29",
-          "slug": "xbox-series-x"
-        },
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2",
-          "criticScoreSummary": {
-            "url": "/game/truck-kun-is-supporting-me-from-another-world/critic-reviews/?platform=nintendo-switch-2",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": 1,
-            "positiveCount": 1,
-            "neutralCount": 0,
-            "negativeCount": 0,
-            "sentiment": null
-          },
-          "relatedGameId": 1400940596,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-09-14",
-          "slug": "nintendo-switch-2"
-        }
-      ],
-      "gameTaxonomy": {
-        "franchises": [],
-        "family": {
-          "id": 1200727372,
-          "name": "Truck-kun is Supporting Me From Another World?!"
-        },
-        "title": {
-          "id": 1300735406,
-          "name": "Truck-kun is Supporting Me From Another World?!"
-        },
-        "game": {
-          "id": 1400909811,
-          "name": "Truck-kun is Supporting Me From Another World?!"
-        },
-        "platform": {
-          "id": 1500000019,
-          "name": "PC"
-        }
-      }
-    },
-    "mcUser": {
-      "id": "1400909811",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 1,
-      "positiveCount": 0,
-      "neutralCount": 1,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/truck-kun-is-supporting-me-from-another-world/user-reviews/?platform=pc"
-    },
-    "mcUserPlatform": {
-      "id": "1400817489",
-      "max": 10,
-      "score": 7.6,
-      "reviewCount": 7,
-      "positiveCount": 4,
-      "neutralCount": 3,
-      "negativeCount": 0,
-      "sentiment": "Generally favorable",
-      "url": "/game/darwins-paradox/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
