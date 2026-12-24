@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-24T17:00:31.101Z",
-  "segundos": 94,
+  "at": "2026-12-24T19:03:39.494Z",
+  "segundos": 57,
   "contagens": {
-    "eshop": 20850,
-    "deals": 7266,
+    "eshop": 20853,
+    "deals": 7267,
     "scored": 2648,
     "matched": 2660,
     "detailed": 3194,
@@ -11,12 +11,11 @@
   },
   "fontes": {
     "eshop": "ok",
-    "eua": "ok",
     "precos": "ok",
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
-  "algoliaRequests": 855,
-  "metacriticRequests": 106,
+  "algoliaRequests": 208,
+  "metacriticRequests": 64,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -187,12 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000054630,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 0,00",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "0"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -227,127 +233,44 @@
         "gift_rate": "0"
       }
     },
-    "mcFinderKeys": [
-      "id",
-      "totalResults",
-      "items",
-      "… +2"
-    ],
-    "mcFinderItem": {
-      "id": 1300679027,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
-      "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo",
-      "premiereYear": 2025,
-      "releaseDate": "2025-06-05",
-      "rating": "E10+",
-      "rank": 1,
-      "seoUrl": null,
-      "image": {
-        "id": null,
-        "filename": "7-1749776519.jpg",
-        "dateCreated": {
-          "date": null,
-          "timezone": null
-        },
-        "alt": null,
-        "credits": null,
-        "path": null,
-        "cropGravity": null,
-        "crop": null,
-        "caption": null,
-        "typeName": null,
-        "imageUrl": null,
-        "width": 426,
-        "height": 617,
-        "sType": null,
-        "bucketType": "catalog",
-        "bucketPath": "/provider/7/2/7-1749776519.jpg",
-        "mediaType": null,
-        "provider": null
-      },
-      "criticScoreSummary": {
-        "url": "/game/the-legend-of-zelda-tears-of-the-kingdom-nintendo/critic-reviews/",
-        "max": 100,
-        "score": 95,
-        "reviewCount": 18,
-        "positiveCount": 18,
-        "neutralCount": 0,
-        "negativeCount": 0,
-        "sentiment": "Universal acclaim"
-      },
-      "genres": [
-        {
-          "id": null,
-          "name": "Open-World Action"
-        }
-      ],
-      "numberOfSeasons": 0,
-      "season": null,
-      "network": null,
-      "platforms": [
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2"
-        }
-      ],
-      "inTheaters": false,
-      "description": "Upgrade your adventures in Hyrule on the Nintendo Switch 2 system! Jump back into the Legend of Zelda: Breath of the Wild and The Legend of Zelda: Tears of the Kingdom games, now with enhanced resolution, increased frame rates, HDR support,…",
-      "duration": 0,
-      "streamingDates": {
-        "videoClosestPastAvailableDate": null,
-        "videoClosestFutureAvailableDate": null,
-        "videoClosestPastExpiryDate": null,
-        "videoClosestFutureExpiryDate": null,
-        "videoClosestPastAvailableNetworkId": null,
-        "videoClosestFutureAvailableNetworkId": null,
-        "videoClosestPastExpiryNetworkId": null,
-        "videoClosestFutureExpiryNetworkId": null,
-        "networkStreamingDates": null
-      },
-      "userScore": {
-        "score": 8.7
-      }
-    },
     "mcProduct": {
-      "id": 1300636238,
+      "id": 1300735406,
       "type": "game-title",
       "typeId": 13,
-      "title": "Octo's Balloon Challenge",
-      "slug": "octos-balloon-challenge",
+      "title": "Truck-kun is Supporting Me From Another World?!",
+      "slug": "truck-kun-is-supporting-me-from-another-world",
       "mustPlay": false,
       "premiereYear": 2026,
-      "description": "From the asymmetrical party action game 'Goonya Monster' designed by Terada Tera , a spin-off work has emerged! Master the art of flying balloons and balancing on the catching device to collect lots of Souls! Challenge yourself in this new …",
+      "description": "Carissa Ward was all set to start her new job as the VP of marketing- - until YOU hit her with your truck and transported her consciousness to a world of fantasy and magic! \r\n\r\nRather than accept her fate, gathering a party and going on a j…",
       "platform": "PC",
       "criticScoreSummary": {
-        "url": "/game/octos-balloon-challenge/critic-reviews/",
+        "url": "/game/truck-kun-is-supporting-me-from-another-world/critic-reviews/",
         "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": null,
-        "positiveCount": null,
-        "neutralCount": null,
-        "negativeCount": null,
-        "sentiment": null
+        "score": 71,
+        "normalizedScore": 70.5882,
+        "reviewCount": 17,
+        "positiveCount": 7,
+        "neutralCount": 9,
+        "negativeCount": 1,
+        "sentiment": "Mixed or average"
       },
-      "releaseDate": "2026-04-27",
-      "releaseDateText": "2026-04-27",
+      "releaseDate": "2026-07-29",
+      "releaseDateText": "2026-07-29",
       "production": {
         "companies": [
           {
-            "id": 4000118969,
+            "id": 4000144108,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Mutan",
-            "url": null
+            "name": "Strange Scaffold",
+            "url": "/company/strange-scaffold/"
           },
           {
-            "id": 4000118969,
+            "id": 4000135624,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Mutan",
-            "url": null
+            "name": "Frosty Pop Games Inc.",
+            "url": "/company/frosty-pop-games-inc/"
           }
         ],
         "officialSite": null,
@@ -355,8 +278,8 @@
       },
       "images": [
         {
-          "id": "6-1-1023339-52",
-          "filename": "6-1-1023339-52.jpg",
+          "id": "7-1785300618",
+          "filename": "7-1785300618.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -373,13 +296,13 @@
           "height": 215,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1023339-52.jpg",
+          "bucketPath": "/provider/7/2/7-1785300618.jpg",
           "mediaType": null,
-          "provider": "6"
+          "provider": "7"
         },
         {
-          "id": "6-1-1023339-52",
-          "filename": "6-1-1023339-52.jpg",
+          "id": "7-1785300627",
+          "filename": "7-1785300627.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -392,86 +315,101 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 460,
-          "height": 215,
+          "width": 399,
+          "height": 618,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1023339-52.jpg",
+          "bucketPath": "/provider/7/2/7-1785300627.jpg",
           "mediaType": null,
-          "provider": "6"
+          "provider": "7"
         }
       ],
       "video": null,
       "genres": [
         {
-          "id": 2300628700,
-          "name": "Arcade"
+          "id": 2300727372,
+          "name": "Auto Racing"
         }
       ],
       "rating": null,
       "countries": [
         "North America",
         "Japan",
-        "Europe"
+        "Europe",
+        "… +1"
       ],
       "platforms": [
         {
           "id": 1500000019,
           "name": "PC",
           "criticScoreSummary": {
-            "url": "/game/octos-balloon-challenge/critic-reviews/?platform=pc",
+            "url": "/game/truck-kun-is-supporting-me-from-another-world/critic-reviews/?platform=pc",
             "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
+            "score": 71,
+            "normalizedScore": 70.5882,
+            "reviewCount": 17,
+            "positiveCount": 7,
+            "neutralCount": 9,
+            "negativeCount": 1,
+            "sentiment": "Mixed or average"
           },
-          "relatedGameId": 1400768576,
+          "relatedGameId": 1400909811,
           "isLeadPlatform": true,
-          "releaseDate": "2026-04-27",
+          "releaseDate": "2026-07-29",
           "slug": "pc"
         },
         {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
+          "id": 1500000129,
+          "name": "Xbox Series X",
           "criticScoreSummary": {
-            "url": "/game/octos-balloon-challenge/critic-reviews/?platform=nintendo-switch",
+            "url": "/game/truck-kun-is-supporting-me-from-another-world/critic-reviews/?platform=xbox-series-x",
+            "max": 100,
+            "score": 69,
+            "normalizedScore": 68.75,
+            "reviewCount": 4,
+            "positiveCount": 1,
+            "neutralCount": 3,
+            "negativeCount": 0,
+            "sentiment": "Mixed or average"
+          },
+          "relatedGameId": 1400909816,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-07-29",
+          "slug": "xbox-series-x"
+        },
+        {
+          "id": 1500000154,
+          "name": "Nintendo Switch 2",
+          "criticScoreSummary": {
+            "url": "/game/truck-kun-is-supporting-me-from-another-world/critic-reviews/?platform=nintendo-switch-2",
             "max": 100,
             "score": null,
             "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
+            "reviewCount": 1,
+            "positiveCount": 1,
+            "neutralCount": 0,
+            "negativeCount": 0,
             "sentiment": null
           },
-          "relatedGameId": 1400906726,
+          "relatedGameId": 1400940596,
           "isLeadPlatform": false,
-          "releaseDate": "2026-04-27",
-          "slug": "nintendo-switch"
+          "releaseDate": "2026-09-14",
+          "slug": "nintendo-switch-2"
         }
       ],
       "gameTaxonomy": {
-        "franchises": [
-          {
-            "id": 1100007947,
-            "name": "Goonya"
-          }
-        ],
+        "franchises": [],
         "family": {
-          "id": 1200628700,
-          "name": "Octo's Balloon Challenge"
+          "id": 1200727372,
+          "name": "Truck-kun is Supporting Me From Another World?!"
         },
         "title": {
-          "id": 1300636238,
-          "name": "Octo's Balloon Challenge"
+          "id": 1300735406,
+          "name": "Truck-kun is Supporting Me From Another World?!"
         },
         "game": {
-          "id": 1400768576,
-          "name": "Octo's Balloon Challenge"
+          "id": 1400909811,
+          "name": "Truck-kun is Supporting Me From Another World?!"
         },
         "platform": {
           "id": 1500000019,
@@ -480,26 +418,26 @@
       }
     },
     "mcUser": {
-      "id": "1400768576",
+      "id": "1400909811",
       "max": 10,
       "score": 0,
-      "reviewCount": 0,
+      "reviewCount": 1,
       "positiveCount": 0,
-      "neutralCount": 0,
+      "neutralCount": 1,
       "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/octos-balloon-challenge/user-reviews/?platform=pc"
+      "url": "/game/truck-kun-is-supporting-me-from-another-world/user-reviews/?platform=pc"
     },
     "mcUserPlatform": {
-      "id": "1400906726",
+      "id": "1400817489",
       "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
+      "score": 7.6,
+      "reviewCount": 7,
+      "positiveCount": 4,
+      "neutralCount": 3,
       "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/octos-balloon-challenge/user-reviews/?platform=nintendo-switch"
+      "sentiment": "Generally favorable",
+      "url": "/game/darwins-paradox/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
@@ -507,7 +445,7 @@
     "antes": 744,
     "depois": 737,
     "eua": {
-      "conferidos": 562,
+      "conferidos": 0,
       "aVenda": 0
     },
     "dlc": 7
