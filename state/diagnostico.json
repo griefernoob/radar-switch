@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-24T07:27:47.903Z",
-  "segundos": 26,
+  "at": "2026-12-24T09:05:57.651Z",
+  "segundos": 69,
   "contagens": {
-    "eshop": 20840,
-    "deals": 7009,
-    "scored": 2646,
-    "matched": 2656,
-    "detailed": 3192,
-    "detailedV2": 3192
+    "eshop": 20839,
+    "deals": 6990,
+    "scored": 2648,
+    "matched": 2660,
+    "detailed": 3193,
+    "detailedV2": 3193
   },
   "fontes": {
     "eshop": "ok",
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 6,
+  "metacriticRequests": 158,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -232,6 +232,246 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300446854,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Ancestors: The Humankind Odyssey",
+      "slug": "ancestors-the-humankind-odyssey",
+      "mustPlay": false,
+      "premiereYear": 2019,
+      "description": "Ancestors: The Humankind Odyssey is a third-person open world survival game from independent studio Panache Digital Games and published by Private Division. From Creative Director Patrice Désilets, experience the beauty and danger of Africa…",
+      "platform": "PC",
+      "criticScoreSummary": {
+        "url": "/game/ancestors-the-humankind-odyssey/critic-reviews/",
+        "max": 100,
+        "score": 64,
+        "normalizedScore": 63.8901,
+        "reviewCount": 77,
+        "positiveCount": 28,
+        "neutralCount": 37,
+        "negativeCount": 6,
+        "sentiment": "Mixed or average"
+      },
+      "releaseDate": "2019-08-27",
+      "releaseDateText": "2019-08-27",
+      "production": {
+        "companies": [
+          {
+            "id": 4000109599,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Panache Digital Games",
+            "url": null
+          },
+          {
+            "id": 4000127606,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Private Division",
+            "url": "/company/private-division/"
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "6-1-735472-52",
+          "filename": "6-1-735472-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 1024,
+          "height": 576,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-735472-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "6-1-735472-52",
+          "filename": "6-1-735472-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 1024,
+          "height": 576,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-735472-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        }
+      ],
+      "video": {
+        "videoId": 10114894,
+        "slug": "ancestors-the-humankind-odyssey",
+        "title": "Ancestors: The Humankind Odyssey - Expand Trailer",
+        "videoTitle": "Ancestors: The Humankind Odyssey - Expand Trailer",
+        "duration": 169,
+        "providerId": null,
+        "type": null,
+        "contentType": null,
+        "contentTypeId": 0,
+        "url": null,
+        "description": null,
+        "originalAirDate": "2019-05-23T07:49:00.000+00:00",
+        "displayDatePublished": {
+          "date": "2019-05-23T07:49:00.000+00:00",
+          "timezone": null
+        },
+        "seasonNumber": null,
+        "episodeNumber": null,
+        "images": [],
+        "jwPlayerId": "iokchrJw",
+        "manifestUrl": "https://cdn.jwplayer.com/manifests/iokchrJw.m3u8",
+        "embedUrl": "https://cdn.jwplayer.com/players/iokchrJw.html",
+        "posterImages": [
+          {
+            "width": 720,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/rwsy23b6-720.jpg"
+          },
+          {
+            "width": 1280,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/rwsy23b6-1280.jpg"
+          }
+        ]
+      },
+      "genres": [
+        {
+          "id": 2300444812,
+          "name": "Survival"
+        }
+      ],
+      "rating": "T",
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe",
+        "… +1"
+      ],
+      "platforms": [
+        {
+          "id": 1500000120,
+          "name": "PlayStation 4",
+          "criticScoreSummary": {
+            "url": "/game/ancestors-the-humankind-odyssey/critic-reviews/?platform=playstation-4",
+            "max": 100,
+            "score": 70,
+            "normalizedScore": 70,
+            "reviewCount": 16,
+            "positiveCount": 7,
+            "neutralCount": 9,
+            "negativeCount": 0,
+            "sentiment": "Mixed or average"
+          },
+          "relatedGameId": 1400482676,
+          "isLeadPlatform": false,
+          "releaseDate": "2019-12-06",
+          "slug": "playstation-4"
+        },
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/ancestors-the-humankind-odyssey/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": 64,
+            "normalizedScore": 63.8901,
+            "reviewCount": 77,
+            "positiveCount": 28,
+            "neutralCount": 37,
+            "negativeCount": 6,
+            "sentiment": "Mixed or average"
+          },
+          "relatedGameId": 1400482677,
+          "isLeadPlatform": true,
+          "releaseDate": "2019-08-27",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000121,
+          "name": "Xbox One",
+          "criticScoreSummary": {
+            "url": "/game/ancestors-the-humankind-odyssey/critic-reviews/?platform=xbox-one",
+            "max": 100,
+            "score": 72,
+            "normalizedScore": 72.0909,
+            "reviewCount": 10,
+            "positiveCount": 3,
+            "neutralCount": 7,
+            "negativeCount": 0,
+            "sentiment": "Mixed or average"
+          },
+          "relatedGameId": 1400482678,
+          "isLeadPlatform": false,
+          "releaseDate": "2019-12-06",
+          "slug": "xbox-one"
+        },
+        "… +3"
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200444812,
+          "name": "Ancestors: The Humankind Odyssey"
+        },
+        "title": {
+          "id": 1300446854,
+          "name": "Ancestors: The Humankind Odyssey"
+        },
+        "game": {
+          "id": 1400482677,
+          "name": "Ancestors: The Humankind Odyssey"
+        },
+        "platform": {
+          "id": 1500000019,
+          "name": "PC"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400597589",
+      "max": 10,
+      "score": 7.2,
+      "reviewCount": 14,
+      "positiveCount": 9,
+      "neutralCount": 4,
+      "negativeCount": 1,
+      "sentiment": "Mixed or average",
+      "url": "/game/demon-turf/user-reviews/?platform=nintendo-switch"
+    },
+    "mcUserPlatform": {
+      "id": "1400962317",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/ancestors-the-humankind-odyssey/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
