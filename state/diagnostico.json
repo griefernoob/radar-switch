@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-24T22:57:13.784Z",
-  "segundos": 33,
+  "at": "2026-12-25T01:24:18.934Z",
+  "segundos": 35,
   "contagens": {
-    "eshop": 20864,
-    "deals": 7271,
+    "eshop": 20862,
+    "deals": 7270,
     "scored": 2648,
     "matched": 2660,
     "detailed": 3194,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 52,
+  "metacriticRequests": 15,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000079353,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 13,99",
-        "currency": "BRL",
-        "raw_value": "13.99"
-      },
-      "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-17T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000079353,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 13,99",
-        "currency": "BRL",
-        "raw_value": "13.99"
-      },
-      "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-17T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -234,43 +234,43 @@
       }
     },
     "mcProduct": {
-      "id": 1300776292,
+      "id": 1300734455,
       "type": "game-title",
       "typeId": 13,
-      "title": "RACCOIN: Chaos Max Edition",
-      "slug": "raccoin-chaos-max-edition",
+      "title": "CRYMELIGHT",
+      "slug": "crymelight",
       "mustPlay": false,
       "premiereYear": 2026,
-      "description": "RACCOIN is a roguelike deckbuilder where you combine special coins with powerful items to trigger wildly satisfying combos.\r\n\r\nRACCOIN: Chaos Max Edition blends the chaotic fun of classic arcade coin pushers with the element of roguelike de…",
-      "platform": "Nintendo Switch 2",
+      "description": " CRYMELIGHT is a roguelike action game set in the world of the afterlife, where girls confront their sins as they fight to gain their freedom. ",
+      "platform": "PC",
       "criticScoreSummary": {
-        "url": "/game/raccoin-chaos-max-edition/critic-reviews/",
+        "url": "/game/crymelight/critic-reviews/",
         "max": 100,
-        "score": 65,
-        "normalizedScore": 64.5,
-        "reviewCount": 5,
+        "score": 69,
+        "normalizedScore": 68.5,
+        "reviewCount": 4,
         "positiveCount": 1,
-        "neutralCount": 4,
+        "neutralCount": 3,
         "negativeCount": 0,
         "sentiment": "Mixed or average"
       },
-      "releaseDate": "2026-11-10",
-      "releaseDateText": "2026-11-10",
+      "releaseDate": "2026-12-01",
+      "releaseDateText": "2026-12-01",
       "production": {
         "companies": [
           {
-            "id": 4000250315,
+            "id": 4000006894,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Doraccoon",
-            "url": null
+            "name": "FuRyu",
+            "url": "/company/furyu/"
           },
           {
-            "id": 4000121829,
+            "id": 4000006894,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Playstack",
-            "url": "/company/playstack/"
+            "name": "FuRyu",
+            "url": "/company/furyu/"
           }
         ],
         "officialSite": null,
@@ -278,8 +278,8 @@
       },
       "images": [
         {
-          "id": "6-1-1252039-59",
-          "filename": "6-1-1252039-59.jpg",
+          "id": "7-1793814040",
+          "filename": "7-1793814040.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -292,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 720,
-          "height": 720,
+          "width": 1573,
+          "height": 825,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1252039-59.jpg",
+          "bucketPath": "/provider/7/2/7-1793814040.jpg",
           "mediaType": null,
-          "provider": "6"
+          "provider": "7"
         },
         {
-          "id": "7-1795640568",
-          "filename": "7-1795640568.jpg",
+          "id": "7-1793814050",
+          "filename": "7-1793814050.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -315,11 +315,11 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 280,
-          "height": 421,
+          "width": 814,
+          "height": 1100,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1795640568.jpg",
+          "bucketPath": "/provider/7/2/7-1793814050.jpg",
           "mediaType": null,
           "provider": "7"
         }
@@ -327,109 +327,114 @@
       "video": null,
       "genres": [
         {
-          "id": 2300690735,
-          "name": "Arcade"
+          "id": 2300726422,
+          "name": "Roguelike"
         }
       ],
-      "rating": "E10+",
+      "rating": null,
       "countries": [
         "North America",
         "Japan",
         "Europe",
-        "… +1"
+        "… +2"
       ],
       "platforms": [
         {
           "id": 1500000128,
           "name": "PlayStation 5",
           "criticScoreSummary": {
-            "url": "/game/raccoin-chaos-max-edition/critic-reviews/?platform=playstation-5",
+            "url": "/game/crymelight/critic-reviews/?platform=playstation-5",
             "max": 100,
             "score": null,
             "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
+            "reviewCount": 1,
+            "positiveCount": 0,
+            "neutralCount": 1,
+            "negativeCount": 0,
             "sentiment": null
           },
-          "relatedGameId": 1400923917,
+          "relatedGameId": 1400908529,
           "isLeadPlatform": false,
-          "releaseDate": "2026-11-10",
+          "releaseDate": "2026-11-05",
           "slug": "playstation-5"
         },
         {
-          "id": 1500000129,
-          "name": "Xbox Series X",
+          "id": 1500000019,
+          "name": "PC",
           "criticScoreSummary": {
-            "url": "/game/raccoin-chaos-max-edition/critic-reviews/?platform=xbox-series-x",
+            "url": "/game/crymelight/critic-reviews/?platform=pc",
             "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
+            "score": 69,
+            "normalizedScore": 68.5,
+            "reviewCount": 4,
+            "positiveCount": 1,
+            "neutralCount": 3,
+            "negativeCount": 0,
+            "sentiment": "Mixed or average"
           },
-          "relatedGameId": 1400923918,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-11-10",
-          "slug": "xbox-series-x"
+          "relatedGameId": 1400908580,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-12-01",
+          "slug": "pc"
         },
         {
           "id": 1500000154,
           "name": "Nintendo Switch 2",
           "criticScoreSummary": {
-            "url": "/game/raccoin-chaos-max-edition/critic-reviews/?platform=nintendo-switch-2",
+            "url": "/game/crymelight/critic-reviews/?platform=nintendo-switch-2",
             "max": 100,
-            "score": 65,
-            "normalizedScore": 64.5,
-            "reviewCount": 5,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": 3,
             "positiveCount": 1,
-            "neutralCount": 4,
+            "neutralCount": 2,
             "negativeCount": 0,
-            "sentiment": "Mixed or average"
+            "sentiment": null
           },
-          "relatedGameId": 1400923919,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-11-10",
+          "relatedGameId": 1400908581,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-11-04",
           "slug": "nintendo-switch-2"
         }
       ],
       "gameTaxonomy": {
-        "franchises": [],
+        "franchises": [
+          {
+            "id": 1100014738,
+            "name": "CRY (FuRyu Series)"
+          }
+        ],
         "family": {
-          "id": 1200690735,
-          "name": "RACCOIN: Coin Pusher Roguelike"
+          "id": 1200726422,
+          "name": "CRYMELIGHT"
         },
         "title": {
-          "id": 1300776292,
-          "name": "RACCOIN: Chaos Max Edition"
+          "id": 1300734455,
+          "name": "CRYMELIGHT"
         },
         "game": {
-          "id": 1400923919,
-          "name": "RACCOIN: Chaos Max Edition"
+          "id": 1400908580,
+          "name": "CRYMELIGHT"
         },
         "platform": {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2"
+          "id": 1500000019,
+          "name": "PC"
         }
       }
     },
     "mcUser": {
-      "id": "1400923919",
+      "id": "1400908580",
       "max": 10,
-      "score": 6,
+      "score": 7.8,
       "reviewCount": 4,
       "positiveCount": 2,
       "neutralCount": 1,
       "negativeCount": 1,
-      "sentiment": "Mixed or average",
-      "url": "/game/raccoin-chaos-max-edition/user-reviews/?platform=nintendo-switch-2"
+      "sentiment": "Generally favorable",
+      "url": "/game/crymelight/user-reviews/?platform=pc"
     },
     "mcUserPlatform": {
-      "id": "1400961294",
+      "id": "1400908581",
       "max": 10,
       "score": 0,
       "reviewCount": 0,
@@ -437,7 +442,7 @@
       "neutralCount": 0,
       "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/castlebound/user-reviews/?platform=nintendo-switch"
+      "url": "/game/crymelight/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
