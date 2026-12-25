@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-25T05:10:38.979Z",
-  "segundos": 31,
+  "at": "2026-12-25T07:27:53.412Z",
+  "segundos": 28,
   "contagens": {
-    "eshop": 20866,
+    "eshop": 20863,
     "deals": 7271,
     "scored": 2648,
-    "matched": 2660,
+    "matched": 2659,
     "detailed": 3194,
     "detailedV2": 3194
   },
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 11,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -232,179 +232,12 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcProduct": {
-      "id": 1300784277,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "City Road Puzzle: Connect the Streets",
-      "slug": "city-road-puzzle-connect-the-streets",
-      "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "Can you turn a jumble of city roads into one connected network? It looks simple at first, but every turn calls for careful observation and a flash of inspiration.\r\n\r\nView the city map from above and arrange each section until the roads line…",
-      "platform": "Nintendo Switch",
-      "criticScoreSummary": {
-        "url": "/game/city-road-puzzle-connect-the-streets/critic-reviews/",
-        "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": null,
-        "positiveCount": null,
-        "neutralCount": null,
-        "negativeCount": null,
-        "sentiment": null
-      },
-      "releaseDate": "2026-12-24",
-      "releaseDateText": "2026-12-24",
-      "production": {
-        "companies": [
-          {
-            "id": 4000177858,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "Tokyo Tsushin",
-            "url": null
-          },
-          {
-            "id": 4000177858,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Tokyo Tsushin",
-            "url": null
-          }
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "6-1-1322825-52",
-          "filename": "6-1-1322825-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 1600,
-          "height": 900,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1322825-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        },
-        {
-          "id": "6-1-1322825-52",
-          "filename": "6-1-1322825-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 1600,
-          "height": 900,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1322825-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        }
-      ],
-      "video": null,
-      "genres": [
-        {
-          "id": 2300776079,
-          "name": "Puzzle"
-        }
-      ],
-      "rating": null,
-      "countries": [
-        "North America",
-        "Japan",
-        "Europe"
-      ],
-      "platforms": [
-        {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
-          "criticScoreSummary": {
-            "url": "/game/city-road-puzzle-connect-the-streets/critic-reviews/?platform=nintendo-switch",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400979948,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-12-24",
-          "slug": "nintendo-switch"
-        }
-      ],
-      "gameTaxonomy": {
-        "franchises": [],
-        "family": {
-          "id": 1200776079,
-          "name": "City Road Puzzle: Connect the Streets"
-        },
-        "title": {
-          "id": 1300784277,
-          "name": "City Road Puzzle: Connect the Streets"
-        },
-        "game": {
-          "id": 1400979948,
-          "name": "City Road Puzzle: Connect the Streets"
-        },
-        "platform": {
-          "id": 1500000124,
-          "name": "Nintendo Switch"
-        }
-      }
-    },
-    "mcUser": {
-      "id": "1400979948",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/city-road-puzzle-connect-the-streets/user-reviews/?platform=nintendo-switch"
-    },
-    "mcUserPlatform": {
-      "id": "1400700416",
-      "max": 10,
-      "score": 7.8,
-      "reviewCount": 49,
-      "positiveCount": 36,
-      "neutralCount": 6,
-      "negativeCount": 7,
-      "sentiment": "Generally favorable",
-      "url": "/game/professor-layton-and-the-new-world-of-steam/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 744,
-    "depois": 737,
+    "antes": 745,
+    "depois": 738,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
