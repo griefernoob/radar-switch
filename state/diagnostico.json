@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-25T10:57:59.511Z",
-  "segundos": 72,
+  "at": "2026-12-25T13:09:27.411Z",
+  "segundos": 150,
   "contagens": {
-    "eshop": 20872,
-    "deals": 7160,
+    "eshop": 20874,
+    "deals": 7162,
     "scored": 2648,
     "matched": 2660,
     "detailed": 3194,
@@ -11,11 +11,12 @@
   },
   "fontes": {
     "eshop": "ok",
+    "eua": "ok",
     "precos": "ok",
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
-  "algoliaRequests": 208,
-  "metacriticRequests": 186,
+  "algoliaRequests": 858,
+  "metacriticRequests": 69,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +187,12 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000079353,
+      "title_id": 70010000054630,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 13,99",
+        "amount": "R$ 0,00",
         "currency": "BRL",
-        "raw_value": "13.99"
-      },
-      "discount_price": {
-        "amount": "R$ 11,99",
-        "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-17T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "raw_value": "0"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +204,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000079353,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 13,99",
-        "currency": "BRL",
-        "raw_value": "13.99"
-      },
-      "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-17T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -233,219 +227,88 @@
         "gift_rate": "0"
       }
     },
-    "mcProduct": {
-      "id": 1300625144,
+    "mcFinderKeys": [
+      "id",
+      "totalResults",
+      "items",
+      "… +2"
+    ],
+    "mcFinderItem": {
+      "id": 1300679027,
       "type": "game-title",
       "typeId": 13,
-      "title": "Outbound",
-      "slug": "outbound",
-      "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "Outbound is an open-world exploration game set in a utopian near future. \r\n\r\nStart with an empty camper van and turn it into the home of your dreams - alone or together with your friends. Build and explore at your own pace. Scavenge materia…",
-      "platform": "PC",
-      "criticScoreSummary": {
-        "url": "/game/outbound/critic-reviews/",
-        "max": 100,
-        "score": 64,
-        "normalizedScore": 64.16,
-        "reviewCount": 23,
-        "positiveCount": 7,
-        "neutralCount": 12,
-        "negativeCount": 4,
-        "sentiment": "Mixed or average"
-      },
-      "releaseDate": "2026-05-11",
-      "releaseDateText": "2026-05-11",
-      "production": {
-        "companies": [
-          {
-            "id": 4000183605,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "Square Glade Games",
-            "url": null
-          },
-          {
-            "id": 4000231096,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Silver Lining Interactive",
-            "url": null
-          },
-          {
-            "id": 4000183605,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Square Glade Games",
-            "url": null
-          }
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "7-1778172242",
-          "filename": "7-1778172242.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 460,
-          "height": 215,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1778172242.jpg",
-          "mediaType": null,
-          "provider": "7"
+      "title": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
+      "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo",
+      "premiereYear": 2025,
+      "releaseDate": "2025-06-05",
+      "rating": "E10+",
+      "rank": 1,
+      "seoUrl": null,
+      "image": {
+        "id": null,
+        "filename": "7-1749776519.jpg",
+        "dateCreated": {
+          "date": null,
+          "timezone": null
         },
-        {
-          "id": "7-1778172249",
-          "filename": "7-1778172249.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 688,
-          "height": 950,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1778172249.jpg",
-          "mediaType": null,
-          "provider": "7"
-        }
-      ],
-      "video": null,
+        "alt": null,
+        "credits": null,
+        "path": null,
+        "cropGravity": null,
+        "crop": null,
+        "caption": null,
+        "typeName": null,
+        "imageUrl": null,
+        "width": 426,
+        "height": 617,
+        "sType": null,
+        "bucketType": "catalog",
+        "bucketPath": "/provider/7/2/7-1749776519.jpg",
+        "mediaType": null,
+        "provider": null
+      },
+      "criticScoreSummary": {
+        "url": "/game/the-legend-of-zelda-tears-of-the-kingdom-nintendo/critic-reviews/",
+        "max": 100,
+        "score": 95,
+        "reviewCount": 18,
+        "positiveCount": 18,
+        "neutralCount": 0,
+        "negativeCount": 0,
+        "sentiment": "Universal acclaim"
+      },
       "genres": [
         {
-          "id": 2300617761,
+          "id": null,
           "name": "Open-World Action"
         }
       ],
-      "rating": null,
-      "countries": [
-        "North America",
-        "Japan",
-        "Europe",
-        "… +1"
-      ],
+      "numberOfSeasons": 0,
+      "season": null,
+      "network": null,
       "platforms": [
         {
-          "id": 1500000019,
-          "name": "PC",
-          "criticScoreSummary": {
-            "url": "/game/outbound/critic-reviews/?platform=pc",
-            "max": 100,
-            "score": 64,
-            "normalizedScore": 64.16,
-            "reviewCount": 23,
-            "positiveCount": 7,
-            "neutralCount": 12,
-            "negativeCount": 4,
-            "sentiment": "Mixed or average"
-          },
-          "relatedGameId": 1400753359,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-05-11",
-          "slug": "pc"
-        },
-        {
-          "id": 1500000128,
-          "name": "PlayStation 5",
-          "criticScoreSummary": {
-            "url": "/game/outbound/critic-reviews/?platform=playstation-5",
-            "max": 100,
-            "score": 69,
-            "normalizedScore": 68.5,
-            "reviewCount": 16,
-            "positiveCount": 6,
-            "neutralCount": 10,
-            "negativeCount": 0,
-            "sentiment": "Mixed or average"
-          },
-          "relatedGameId": 1400851964,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-05-14",
-          "slug": "playstation-5"
-        },
-        {
-          "id": 1500000129,
-          "name": "Xbox Series X",
-          "criticScoreSummary": {
-            "url": "/game/outbound/critic-reviews/?platform=xbox-series-x",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": 3,
-            "positiveCount": 0,
-            "neutralCount": 3,
-            "negativeCount": 0,
-            "sentiment": null
-          },
-          "relatedGameId": 1400851965,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-05-11",
-          "slug": "xbox-series-x"
-        },
-        "… +2"
-      ],
-      "gameTaxonomy": {
-        "franchises": [],
-        "family": {
-          "id": 1200617761,
-          "name": "Outbound"
-        },
-        "title": {
-          "id": 1300625144,
-          "name": "Outbound"
-        },
-        "game": {
-          "id": 1400753359,
-          "name": "Outbound"
-        },
-        "platform": {
-          "id": 1500000019,
-          "name": "PC"
+          "id": 1500000154,
+          "name": "Nintendo Switch 2"
         }
+      ],
+      "inTheaters": false,
+      "description": "Upgrade your adventures in Hyrule on the Nintendo Switch 2 system! Jump back into the Legend of Zelda: Breath of the Wild and The Legend of Zelda: Tears of the Kingdom games, now with enhanced resolution, increased frame rates, HDR support,…",
+      "duration": 0,
+      "streamingDates": {
+        "videoClosestPastAvailableDate": null,
+        "videoClosestFutureAvailableDate": null,
+        "videoClosestPastExpiryDate": null,
+        "videoClosestFutureExpiryDate": null,
+        "videoClosestPastAvailableNetworkId": null,
+        "videoClosestFutureAvailableNetworkId": null,
+        "videoClosestPastExpiryNetworkId": null,
+        "videoClosestFutureExpiryNetworkId": null,
+        "networkStreamingDates": null
+      },
+      "userScore": {
+        "score": 8.7
       }
-    },
-    "mcUser": {
-      "id": "1400785783",
-      "max": 10,
-      "score": 6.4,
-      "reviewCount": 52,
-      "positiveCount": 24,
-      "neutralCount": 18,
-      "negativeCount": 10,
-      "sentiment": "Mixed or average",
-      "url": "/game/herdling/user-reviews/?platform=pc"
-    },
-    "mcUserPlatform": {
-      "id": "1400885193",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/outbound/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
@@ -453,7 +316,7 @@
     "antes": 744,
     "depois": 737,
     "eua": {
-      "conferidos": 0,
+      "conferidos": 562,
       "aVenda": 0
     },
     "dlc": 7
