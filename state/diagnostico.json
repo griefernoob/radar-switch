@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-25T16:55:51.015Z",
+  "at": "2026-12-25T19:00:17.060Z",
   "segundos": 32,
   "contagens": {
-    "eshop": 20873,
-    "deals": 7162,
+    "eshop": 20874,
+    "deals": 7241,
     "scored": 2648,
     "matched": 2660,
     "detailed": 3194,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 6,
+  "metacriticRequests": 14,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000079353,
+      "title_id": 70010000027965,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 13,99",
+        "amount": "R$ 14,95",
         "currency": "BRL",
-        "raw_value": "13.99"
+        "raw_value": "14.95"
       },
       "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-12-17T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "start_datetime": "2026-12-24T17:00:00Z",
+        "end_datetime": "2027-01-14T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000079353,
+      "title_id": 70010000027965,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 13,99",
+        "amount": "R$ 14,95",
         "currency": "BRL",
-        "raw_value": "13.99"
+        "raw_value": "14.95"
       },
       "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-12-17T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "start_datetime": "2026-12-24T17:00:00Z",
+        "end_datetime": "2027-01-14T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,6 +232,162 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300780024,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Color Jelly",
+      "slug": "color-jelly",
+      "mustPlay": false,
+      "premiereYear": 2026,
+      "description": "Match colorful jelly pieces, create satisfying chains, and trigger explosive combos in a bright puzzle adventure. Plan your moves carefully, clear each goal, and keep the board from filling up.\r\n\r\nMatch, merge, and clear colorful jelly piec…",
+      "platform": "Nintendo Switch",
+      "criticScoreSummary": {
+        "url": "/game/color-jelly/critic-reviews/",
+        "max": 100,
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": null,
+        "positiveCount": null,
+        "neutralCount": null,
+        "negativeCount": null,
+        "sentiment": null
+      },
+      "releaseDate": "2026-11-12",
+      "releaseDateText": "2026-11-12",
+      "production": {
+        "companies": [
+          {
+            "id": 4000128492,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Eathrabaria",
+            "url": "/company/eathrabaria/"
+          },
+          {
+            "id": 4000128492,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Eathrabaria",
+            "url": "/company/eathrabaria/"
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "6-1-1314591-52",
+          "filename": "6-1-1314591-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 1024,
+          "height": 1024,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-1314591-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "6-1-1314591-52",
+          "filename": "6-1-1314591-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 1024,
+          "height": 1024,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-1314591-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        }
+      ],
+      "video": null,
+      "genres": [
+        {
+          "id": 2300771840,
+          "name": "Matching Puzzle"
+        }
+      ],
+      "rating": "E",
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe"
+      ],
+      "platforms": [
+        {
+          "id": 1500000124,
+          "name": "Nintendo Switch",
+          "criticScoreSummary": {
+            "url": "/game/color-jelly/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400973499,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-11-12",
+          "slug": "nintendo-switch"
+        }
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200771840,
+          "name": "Color Jelly"
+        },
+        "title": {
+          "id": 1300780024,
+          "name": "Color Jelly"
+        },
+        "game": {
+          "id": 1400973499,
+          "name": "Color Jelly"
+        },
+        "platform": {
+          "id": 1500000124,
+          "name": "Nintendo Switch"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400973499",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/color-jelly/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
