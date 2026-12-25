@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-25T13:09:27.411Z",
-  "segundos": 150,
+  "at": "2026-12-25T14:57:25.753Z",
+  "segundos": 27,
   "contagens": {
-    "eshop": 20874,
+    "eshop": 20875,
     "deals": 7162,
     "scored": 2648,
     "matched": 2660,
@@ -11,12 +11,11 @@
   },
   "fontes": {
     "eshop": "ok",
-    "eua": "ok",
     "precos": "ok",
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
-  "algoliaRequests": 858,
-  "metacriticRequests": 69,
+  "algoliaRequests": 208,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -187,12 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000054630,
+      "title_id": 70010000079353,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 0,00",
+        "amount": "R$ 13,99",
         "currency": "BRL",
-        "raw_value": "0"
+        "raw_value": "13.99"
+      },
+      "discount_price": {
+        "amount": "R$ 11,99",
+        "currency": "BRL",
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-17T17:00:00Z",
+        "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -204,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000079353,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 13,99",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "13.99"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-17T17:00:00Z",
+        "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -226,89 +232,6 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcFinderKeys": [
-      "id",
-      "totalResults",
-      "items",
-      "… +2"
-    ],
-    "mcFinderItem": {
-      "id": 1300679027,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
-      "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo",
-      "premiereYear": 2025,
-      "releaseDate": "2025-06-05",
-      "rating": "E10+",
-      "rank": 1,
-      "seoUrl": null,
-      "image": {
-        "id": null,
-        "filename": "7-1749776519.jpg",
-        "dateCreated": {
-          "date": null,
-          "timezone": null
-        },
-        "alt": null,
-        "credits": null,
-        "path": null,
-        "cropGravity": null,
-        "crop": null,
-        "caption": null,
-        "typeName": null,
-        "imageUrl": null,
-        "width": 426,
-        "height": 617,
-        "sType": null,
-        "bucketType": "catalog",
-        "bucketPath": "/provider/7/2/7-1749776519.jpg",
-        "mediaType": null,
-        "provider": null
-      },
-      "criticScoreSummary": {
-        "url": "/game/the-legend-of-zelda-tears-of-the-kingdom-nintendo/critic-reviews/",
-        "max": 100,
-        "score": 95,
-        "reviewCount": 18,
-        "positiveCount": 18,
-        "neutralCount": 0,
-        "negativeCount": 0,
-        "sentiment": "Universal acclaim"
-      },
-      "genres": [
-        {
-          "id": null,
-          "name": "Open-World Action"
-        }
-      ],
-      "numberOfSeasons": 0,
-      "season": null,
-      "network": null,
-      "platforms": [
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2"
-        }
-      ],
-      "inTheaters": false,
-      "description": "Upgrade your adventures in Hyrule on the Nintendo Switch 2 system! Jump back into the Legend of Zelda: Breath of the Wild and The Legend of Zelda: Tears of the Kingdom games, now with enhanced resolution, increased frame rates, HDR support,…",
-      "duration": 0,
-      "streamingDates": {
-        "videoClosestPastAvailableDate": null,
-        "videoClosestFutureAvailableDate": null,
-        "videoClosestPastExpiryDate": null,
-        "videoClosestFutureExpiryDate": null,
-        "videoClosestPastAvailableNetworkId": null,
-        "videoClosestFutureAvailableNetworkId": null,
-        "videoClosestPastExpiryNetworkId": null,
-        "videoClosestFutureExpiryNetworkId": null,
-        "networkStreamingDates": null
-      },
-      "userScore": {
-        "score": 8.7
-      }
     }
   },
   "warnings": [],
@@ -316,7 +239,7 @@
     "antes": 744,
     "depois": 737,
     "eua": {
-      "conferidos": 562,
+      "conferidos": 0,
       "aVenda": 0
     },
     "dlc": 7
