@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-25T20:53:02.299Z",
-  "segundos": 38,
+  "at": "2026-12-25T22:51:28.009Z",
+  "segundos": 25,
   "contagens": {
     "eshop": 20874,
-    "deals": 7243,
+    "deals": 7244,
     "scored": 2648,
-    "matched": 2659,
+    "matched": 2660,
     "detailed": 3194,
     "detailedV2": 3194
   },
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 35,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70050000079172,
+      "title_id": 70010000124811,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 15,00",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "15"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 12,12",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "12.12",
+        "start_datetime": "2026-12-23T17:00:00Z",
+        "end_datetime": "2027-01-11T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000124811,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 15,00",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "15"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 12,12",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "12.12",
+        "start_datetime": "2026-12-23T17:00:00Z",
+        "end_datetime": "2027-01-11T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,217 +232,12 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcProduct": {
-      "id": 1300681947,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "The Last Salvage Squad",
-      "slug": "the-last-salvage-squad",
-      "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "Battle enemy forces reminiscent of alien weapons from retro sci-fi works in this single-player 2.5D FPS.\r\n",
-      "platform": "PC",
-      "criticScoreSummary": {
-        "url": "/game/the-last-salvage-squad/critic-reviews/",
-        "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": 1,
-        "positiveCount": 0,
-        "neutralCount": 1,
-        "negativeCount": 0,
-        "sentiment": null
-      },
-      "releaseDate": "2026-06-17",
-      "releaseDateText": "2026-06-17",
-      "production": {
-        "companies": [
-          {
-            "id": 4000239974,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "Sunfish Kumano",
-            "url": null
-          },
-          {
-            "id": 4000179660,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Waku Waku Games",
-            "url": null
-          }
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "6-1-1114916-52",
-          "filename": "6-1-1114916-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 460,
-          "height": 215,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1114916-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        },
-        {
-          "id": "6-1-1114916-52",
-          "filename": "6-1-1114916-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 460,
-          "height": 215,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1114916-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        }
-      ],
-      "video": null,
-      "genres": [
-        {
-          "id": 2300674180,
-          "name": "FPS"
-        }
-      ],
-      "rating": null,
-      "countries": [
-        "North America",
-        "Japan",
-        "Europe"
-      ],
-      "platforms": [
-        {
-          "id": 1500000019,
-          "name": "PC",
-          "criticScoreSummary": {
-            "url": "/game/the-last-salvage-squad/critic-reviews/?platform=pc",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": 1,
-            "positiveCount": 0,
-            "neutralCount": 1,
-            "negativeCount": 0,
-            "sentiment": null
-          },
-          "relatedGameId": 1400832375,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-06-17",
-          "slug": "pc"
-        },
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2",
-          "criticScoreSummary": {
-            "url": "/game/the-last-salvage-squad/critic-reviews/?platform=nintendo-switch-2",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400918711,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-06-18",
-          "slug": "nintendo-switch-2"
-        },
-        {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
-          "criticScoreSummary": {
-            "url": "/game/the-last-salvage-squad/critic-reviews/?platform=nintendo-switch",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400918830,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-06-18",
-          "slug": "nintendo-switch"
-        }
-      ],
-      "gameTaxonomy": {
-        "franchises": [],
-        "family": {
-          "id": 1200674180,
-          "name": "The Last Salvage Squad"
-        },
-        "title": {
-          "id": 1300681947,
-          "name": "The Last Salvage Squad"
-        },
-        "game": {
-          "id": 1400832375,
-          "name": "The Last Salvage Squad"
-        },
-        "platform": {
-          "id": 1500000019,
-          "name": "PC"
-        }
-      }
-    },
-    "mcUser": {
-      "id": "1400949509",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/floor-wiping-race/user-reviews/?platform=nintendo-switch"
-    },
-    "mcUserPlatform": {
-      "id": "1400918830",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/the-last-salvage-squad/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 745,
-    "depois": 738,
+    "antes": 744,
+    "depois": 737,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
