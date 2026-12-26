@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-26T16:51:08.922Z",
-  "segundos": 30,
+  "at": "2026-12-26T18:58:14.572Z",
+  "segundos": 35,
   "contagens": {
-    "eshop": 20879,
-    "deals": 7133,
-    "scored": 2648,
-    "matched": 2659,
-    "detailed": 3194,
-    "detailedV2": 3194
+    "eshop": 20878,
+    "deals": 7199,
+    "scored": 2649,
+    "matched": 2662,
+    "detailed": 3195,
+    "detailedV2": 3195
   },
   "fontes": {
     "eshop": "ok",
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 6,
+  "metacriticRequests": 91,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000117219,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 15,99",
-        "currency": "BRL",
-        "raw_value": "15.99"
-      },
-      "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-10T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000117219,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 15,99",
-        "currency": "BRL",
-        "raw_value": "15.99"
-      },
-      "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-10T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,6 +232,213 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300704141,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "People of Note",
+      "slug": "people-of-note",
+      "mustPlay": false,
+      "premiereYear": 2026,
+      "description": "In this bold turn-based RPG, where musical numbers meet thrilling combat, join pop singer Cadence on her quest for stardom.\r\n\r\nAfter being shut out of the Noteworthy Song Contest, Cadence realizes that her solo act might not be enough for t…",
+      "platform": "PC",
+      "criticScoreSummary": {
+        "url": "/game/people-of-note/critic-reviews/",
+        "max": 100,
+        "score": 78,
+        "normalizedScore": 77.7037,
+        "reviewCount": 24,
+        "positiveCount": 16,
+        "neutralCount": 7,
+        "negativeCount": 0,
+        "sentiment": "Generally favorable"
+      },
+      "releaseDate": "2026-04-07",
+      "releaseDateText": "2026-04-07",
+      "production": {
+        "companies": [
+          {
+            "id": 4000024821,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Iridium Studios",
+            "url": null
+          },
+          {
+            "id": 4000120496,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Annapurna Interactive",
+            "url": "/company/annapurna-interactive/"
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "7-1775456388",
+          "filename": "7-1775456388.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 616,
+          "height": 353,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/7/2/7-1775456388.jpg",
+          "mediaType": null,
+          "provider": "7"
+        },
+        {
+          "id": "7-1775456398",
+          "filename": "7-1775456398.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 329,
+          "height": 504,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/7/2/7-1775456398.jpg",
+          "mediaType": null,
+          "provider": "7"
+        }
+      ],
+      "video": null,
+      "genres": [
+        {
+          "id": 2300696252,
+          "name": "JRPG"
+        }
+      ],
+      "rating": null,
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe",
+        "… +1"
+      ],
+      "platforms": [
+        {
+          "id": 1500000128,
+          "name": "PlayStation 5",
+          "criticScoreSummary": {
+            "url": "/game/people-of-note/critic-reviews/?platform=playstation-5",
+            "max": 100,
+            "score": 80,
+            "normalizedScore": 79.6,
+            "reviewCount": 19,
+            "positiveCount": 14,
+            "neutralCount": 5,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400864164,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-04-07",
+          "slug": "playstation-5"
+        },
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/people-of-note/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": 78,
+            "normalizedScore": 77.7037,
+            "reviewCount": 24,
+            "positiveCount": 16,
+            "neutralCount": 7,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400864166,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-04-07",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000129,
+          "name": "Xbox Series X",
+          "criticScoreSummary": {
+            "url": "/game/people-of-note/critic-reviews/?platform=xbox-series-x",
+            "max": 100,
+            "score": 75,
+            "normalizedScore": 75.1667,
+            "reviewCount": 6,
+            "positiveCount": 4,
+            "neutralCount": 2,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400864165,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-04-07",
+          "slug": "xbox-series-x"
+        },
+        "… +1"
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200696252,
+          "name": "People of Note"
+        },
+        "title": {
+          "id": 1300704141,
+          "name": "People of Note"
+        },
+        "game": {
+          "id": 1400864166,
+          "name": "People of Note"
+        },
+        "platform": {
+          "id": 1500000019,
+          "name": "PC"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400864166",
+      "max": 10,
+      "score": 6.5,
+      "reviewCount": 39,
+      "positiveCount": 24,
+      "neutralCount": 3,
+      "negativeCount": 12,
+      "sentiment": "Mixed or average",
+      "url": "/game/people-of-note/user-reviews/?platform=pc"
+    },
+    "mcUserPlatform": {
+      "id": "1400888453",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 2,
+      "positiveCount": 0,
+      "neutralCount": 1,
+      "negativeCount": 1,
+      "sentiment": null,
+      "url": "/game/people-of-note/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
