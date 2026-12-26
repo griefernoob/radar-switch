@@ -1,21 +1,22 @@
 {
-  "at": "2026-12-26T08:55:46.267Z",
-  "segundos": 26,
+  "at": "2026-12-26T10:48:09.082Z",
+  "segundos": 113,
   "contagens": {
-    "eshop": 20875,
-    "deals": 7113,
+    "eshop": 20881,
+    "deals": 7133,
     "scored": 2648,
-    "matched": 2659,
+    "matched": 2660,
     "detailed": 3194,
     "detailedV2": 3194
   },
   "fontes": {
     "eshop": "ok",
+    "eua": "ok",
     "precos": "ok",
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
-  "algoliaRequests": 208,
-  "metacriticRequests": 18,
+  "algoliaRequests": 858,
+  "metacriticRequests": 73,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +187,12 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70050000079172,
+      "title_id": 70010000095422,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 0,00",
         "currency": "BRL",
-        "raw_value": "11.99"
-      },
-      "discount_price": {
-        "amount": "R$ 10,79",
-        "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "0"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -233,18 +227,101 @@
         "gift_rate": "0"
       }
     },
-    "mcProduct": {
-      "id": 1300721901,
+    "mcFinderKeys": [
+      "id",
+      "totalResults",
+      "items",
+      "… +2"
+    ],
+    "mcFinderItem": {
+      "id": 1300679027,
       "type": "game-title",
       "typeId": 13,
-      "title": "Robo Rangers",
-      "slug": "robo-rangers",
+      "title": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
+      "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo",
+      "premiereYear": 2025,
+      "releaseDate": "2025-06-05",
+      "rating": "E10+",
+      "rank": 1,
+      "seoUrl": null,
+      "image": {
+        "id": null,
+        "filename": "7-1749776519.jpg",
+        "dateCreated": {
+          "date": null,
+          "timezone": null
+        },
+        "alt": null,
+        "credits": null,
+        "path": null,
+        "cropGravity": null,
+        "crop": null,
+        "caption": null,
+        "typeName": null,
+        "imageUrl": null,
+        "width": 426,
+        "height": 617,
+        "sType": null,
+        "bucketType": "catalog",
+        "bucketPath": "/provider/7/2/7-1749776519.jpg",
+        "mediaType": null,
+        "provider": null
+      },
+      "criticScoreSummary": {
+        "url": "/game/the-legend-of-zelda-tears-of-the-kingdom-nintendo/critic-reviews/",
+        "max": 100,
+        "score": 95,
+        "reviewCount": 18,
+        "positiveCount": 18,
+        "neutralCount": 0,
+        "negativeCount": 0,
+        "sentiment": "Universal acclaim"
+      },
+      "genres": [
+        {
+          "id": null,
+          "name": "Open-World Action"
+        }
+      ],
+      "numberOfSeasons": 0,
+      "season": null,
+      "network": null,
+      "platforms": [
+        {
+          "id": 1500000154,
+          "name": "Nintendo Switch 2"
+        }
+      ],
+      "inTheaters": false,
+      "description": "Upgrade your adventures in Hyrule on the Nintendo Switch 2 system! Jump back into the Legend of Zelda: Breath of the Wild and The Legend of Zelda: Tears of the Kingdom games, now with enhanced resolution, increased frame rates, HDR support,…",
+      "duration": 0,
+      "streamingDates": {
+        "videoClosestPastAvailableDate": null,
+        "videoClosestFutureAvailableDate": null,
+        "videoClosestPastExpiryDate": null,
+        "videoClosestFutureExpiryDate": null,
+        "videoClosestPastAvailableNetworkId": null,
+        "videoClosestFutureAvailableNetworkId": null,
+        "videoClosestPastExpiryNetworkId": null,
+        "videoClosestFutureExpiryNetworkId": null,
+        "networkStreamingDates": null
+      },
+      "userScore": {
+        "score": 8.7
+      }
+    },
+    "mcProduct": {
+      "id": 1300778309,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Binary Guardian",
+      "slug": "binary-guardian",
       "mustPlay": false,
       "premiereYear": 2026,
-      "description": "Robo Rangers is a fast-paced top-down twin-stick shooter where you take control of an elite combat robot. Fight your way through vibrant, handcrafted biomes, survive relentless enemy waves, and take down powerful bosses using a wide range o…",
-      "platform": "PlayStation 5",
+      "description": "Protect the 0 in a minimalist puzzle game built around the language of binary code. Your goal is simple: keep the zero safe from incoming 1s and guide it toward its destination.\r\n\r\nEach level challenges you to think ahead, react carefully, …",
+      "platform": "Nintendo Switch",
       "criticScoreSummary": {
-        "url": "/game/robo-rangers/critic-reviews/",
+        "url": "/game/binary-guardian/critic-reviews/",
         "max": 100,
         "score": null,
         "normalizedScore": null,
@@ -254,23 +331,23 @@
         "negativeCount": null,
         "sentiment": null
       },
-      "releaseDate": "2026-02-07",
-      "releaseDateText": "2026-02-07",
+      "releaseDate": "2026-11-05",
+      "releaseDateText": "2026-11-05",
       "production": {
         "companies": [
           {
-            "id": 4000163359,
+            "id": 4000128492,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Gametry",
-            "url": null
+            "name": "Eathrabaria",
+            "url": "/company/eathrabaria/"
           },
           {
-            "id": 4000163359,
+            "id": 4000128492,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Gametry",
-            "url": null
+            "name": "Eathrabaria",
+            "url": "/company/eathrabaria/"
           }
         ],
         "officialSite": null,
@@ -278,8 +355,8 @@
       },
       "images": [
         {
-          "id": "6-1-1204660-52",
-          "filename": "6-1-1204660-52.jpg",
+          "id": "6-1-1311515-52",
+          "filename": "6-1-1311515-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -296,13 +373,13 @@
           "height": 1024,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1204660-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-1311515-52.jpg",
           "mediaType": null,
           "provider": "6"
         },
         {
-          "id": "6-1-1204660-52",
-          "filename": "6-1-1204660-52.jpg",
+          "id": "6-1-1311515-52",
+          "filename": "6-1-1311515-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -319,7 +396,7 @@
           "height": 1024,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1204660-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-1311515-52.jpg",
           "mediaType": null,
           "provider": "6"
         }
@@ -327,61 +404,22 @@
       "video": null,
       "genres": [
         {
-          "id": 2300713922,
-          "name": "Top-Down Shoot-'Em-Up"
+          "id": 2300770133,
+          "name": "Action Puzzle"
         }
       ],
       "rating": "E",
       "countries": [
         "North America",
         "Japan",
-        "Europe",
-        "… +1"
+        "Europe"
       ],
       "platforms": [
-        {
-          "id": 1500000128,
-          "name": "PlayStation 5",
-          "criticScoreSummary": {
-            "url": "/game/robo-rangers/critic-reviews/?platform=playstation-5",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400890381,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-02-07",
-          "slug": "playstation-5"
-        },
-        {
-          "id": 1500000120,
-          "name": "PlayStation 4",
-          "criticScoreSummary": {
-            "url": "/game/robo-rangers/critic-reviews/?platform=playstation-4",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400890383,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-02-07",
-          "slug": "playstation-4"
-        },
         {
           "id": 1500000124,
           "name": "Nintendo Switch",
           "criticScoreSummary": {
-            "url": "/game/robo-rangers/critic-reviews/?platform=nintendo-switch",
+            "url": "/game/binary-guardian/critic-reviews/?platform=nintendo-switch",
             "max": 100,
             "score": null,
             "normalizedScore": null,
@@ -391,34 +429,34 @@
             "negativeCount": null,
             "sentiment": null
           },
-          "relatedGameId": 1400894870,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-02-27",
+          "relatedGameId": 1400971057,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-11-05",
           "slug": "nintendo-switch"
         }
       ],
       "gameTaxonomy": {
         "franchises": [],
         "family": {
-          "id": 1200713922,
-          "name": "Robo Rangers"
+          "id": 1200770133,
+          "name": "Binary Guardian"
         },
         "title": {
-          "id": 1300721901,
-          "name": "Robo Rangers"
+          "id": 1300778309,
+          "name": "Binary Guardian"
         },
         "game": {
-          "id": 1400890381,
-          "name": "Robo Rangers"
+          "id": 1400971057,
+          "name": "Binary Guardian"
         },
         "platform": {
-          "id": 1500000128,
-          "name": "PlayStation 5"
+          "id": 1500000124,
+          "name": "Nintendo Switch"
         }
       }
     },
     "mcUser": {
-      "id": "1400890381",
+      "id": "1400971057",
       "max": 10,
       "score": 0,
       "reviewCount": 0,
@@ -426,26 +464,15 @@
       "neutralCount": 0,
       "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/robo-rangers/user-reviews/?platform=playstation-5"
-    },
-    "mcUserPlatform": {
-      "id": "1400894870",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/robo-rangers/user-reviews/?platform=nintendo-switch"
+      "url": "/game/binary-guardian/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 745,
-    "depois": 738,
+    "antes": 744,
+    "depois": 737,
     "eua": {
-      "conferidos": 0,
+      "conferidos": 562,
       "aVenda": 0
     },
     "dlc": 7
