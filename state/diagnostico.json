@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-26T01:19:57.685Z",
-  "segundos": 298,
+  "at": "2026-12-26T02:58:51.486Z",
+  "segundos": 30,
   "contagens": {
     "eshop": 20875,
-    "deals": 7245,
+    "deals": 7249,
     "scored": 2648,
     "matched": 2660,
     "detailed": 3194,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 2016,
+  "metacriticRequests": 17,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -234,50 +234,43 @@
       }
     },
     "mcProduct": {
-      "id": 1300468563,
+      "id": 1300498887,
       "type": "game-title",
       "typeId": 13,
-      "title": "Mario + Rabbids: Kingdom Battle",
-      "slug": "mario-plus-rabbids-kingdom-battle",
+      "title": "Superliminal",
+      "slug": "superliminal",
       "mustPlay": false,
-      "premiereYear": 2017,
-      "description": "Welcome to the story of an unexpected encounter between Mario and the irreverent Rabbids. To bring order back to a splintered Mushroom Kingdom, Mario, Luigi, Princess Peach, and Yoshi team up with Rabbids heroes in a journey through four di…",
-      "platform": "Nintendo Switch",
+      "premiereYear": 2019,
+      "description": "Perception is reality. In this mind-bending first-person puzzler, you explore a surreal dream world and solve impossible puzzles using the ambiguity of depth and perspective.",
+      "platform": "PC",
       "criticScoreSummary": {
-        "url": "/game/mario-plus-rabbids-kingdom-battle/critic-reviews/",
+        "url": "/game/superliminal/critic-reviews/",
         "max": 100,
-        "score": 85,
-        "normalizedScore": 84.5075,
-        "reviewCount": 111,
-        "positiveCount": 98,
-        "neutralCount": 6,
-        "negativeCount": 0,
-        "sentiment": "Generally favorable"
+        "score": 74,
+        "normalizedScore": 74.25,
+        "reviewCount": 38,
+        "positiveCount": 19,
+        "neutralCount": 15,
+        "negativeCount": 1,
+        "sentiment": "Mixed or average"
       },
-      "releaseDate": "2017-08-29",
-      "releaseDateText": "2017-08-29",
+      "releaseDate": "2019-11-12",
+      "releaseDateText": "2019-11-12",
       "production": {
         "companies": [
           {
-            "id": 4000000761,
+            "id": 4000137983,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Ubisoft Paris",
-            "url": "/company/ubisoft-paris/"
+            "name": "Pillow Castle Games",
+            "url": null
           },
           {
-            "id": 4000000149,
+            "id": 4000137983,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Ubisoft",
-            "url": "/company/ubisoft/"
-          },
-          {
-            "id": 4000000254,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Nintendo",
-            "url": "/company/nintendo/"
+            "name": "Pillow Castle Games",
+            "url": null
           }
         ],
         "officialSite": null,
@@ -285,8 +278,8 @@
       },
       "images": [
         {
-          "id": "6-1-634158-52",
-          "filename": "6-1-634158-52.jpg",
+          "id": "6-1-732046-52",
+          "filename": "6-1-732046-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -299,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 1920,
-          "height": 1080,
+          "width": 640,
+          "height": 854,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-634158-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-732046-52.jpg",
           "mediaType": null,
           "provider": "6"
         },
         {
-          "id": "6-1-634066-13",
-          "filename": "6-1-634066-13.jpg",
+          "id": "6-1-732046-52",
+          "filename": "6-1-732046-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -323,128 +316,129 @@
           "typeName": "cardImage",
           "imageUrl": null,
           "width": 640,
-          "height": 1041,
+          "height": 854,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/3/6-1-634066-13.jpg",
+          "bucketPath": "/provider/6/12/6-1-732046-52.jpg",
           "mediaType": null,
           "provider": "6"
         }
       ],
-      "video": {
-        "videoId": 10118495,
-        "slug": "mario-rabbids-kingdom-battle",
-        "title": "Super Smash Bros. Ultimate - Mii Fighter Costumes 5 Trailer",
-        "videoTitle": "Super Smash Bros. Ultimate - Mii Fighter Costumes 5 Trailer",
-        "duration": 122,
-        "providerId": null,
-        "type": null,
-        "contentType": null,
-        "contentTypeId": 0,
-        "url": null,
-        "description": null,
-        "originalAirDate": "2020-01-16T07:22:00.000+00:00",
-        "displayDatePublished": {
-          "date": "2020-01-16T07:22:00.000+00:00",
-          "timezone": null
-        },
-        "seasonNumber": null,
-        "episodeNumber": null,
-        "images": [],
-        "jwPlayerId": "WzOFUWQk",
-        "manifestUrl": "https://cdn.jwplayer.com/manifests/WzOFUWQk.m3u8",
-        "embedUrl": "https://cdn.jwplayer.com/players/WzOFUWQk.html",
-        "posterImages": [
-          {
-            "width": 720,
-            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/87d5mfpv-720.jpg"
-          },
-          {
-            "width": 1280,
-            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/87d5mfpv-1280.jpg"
-          }
-        ]
-      },
+      "video": null,
       "genres": [
         {
-          "id": 2300465568,
-          "name": "Turn-Based Tactics"
+          "id": 2300494676,
+          "name": "First-Person Adventure"
         }
       ],
-      "rating": "E10+",
+      "rating": null,
       "countries": [
         "North America",
         "Japan",
         "Europe",
-        "… +3"
+        "… +1"
       ],
       "platforms": [
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/superliminal/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": 74,
+            "normalizedScore": 74.25,
+            "reviewCount": 38,
+            "positiveCount": 19,
+            "neutralCount": 15,
+            "negativeCount": 1,
+            "sentiment": "Mixed or average"
+          },
+          "relatedGameId": 1400565849,
+          "isLeadPlatform": true,
+          "releaseDate": "2019-11-12",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000120,
+          "name": "PlayStation 4",
+          "criticScoreSummary": {
+            "url": "/game/superliminal/critic-reviews/?platform=playstation-4",
+            "max": 100,
+            "score": 80,
+            "normalizedScore": 80,
+            "reviewCount": 11,
+            "positiveCount": 10,
+            "neutralCount": 1,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400584069,
+          "isLeadPlatform": false,
+          "releaseDate": "2020-07-07",
+          "slug": "playstation-4"
+        },
         {
           "id": 1500000124,
           "name": "Nintendo Switch",
           "criticScoreSummary": {
-            "url": "/game/mario-plus-rabbids-kingdom-battle/critic-reviews/?platform=nintendo-switch",
+            "url": "/game/superliminal/critic-reviews/?platform=nintendo-switch",
             "max": 100,
-            "score": 85,
-            "normalizedScore": 84.5075,
-            "reviewCount": 111,
-            "positiveCount": 98,
-            "neutralCount": 6,
+            "score": 77,
+            "normalizedScore": 76.75,
+            "reviewCount": 10,
+            "positiveCount": 7,
+            "neutralCount": 3,
             "negativeCount": 0,
             "sentiment": "Generally favorable"
           },
-          "relatedGameId": 1400516393,
-          "isLeadPlatform": true,
-          "releaseDate": "2017-08-29",
+          "relatedGameId": 1400590941,
+          "isLeadPlatform": false,
+          "releaseDate": "2020-07-07",
           "slug": "nintendo-switch"
-        }
+        },
+        "… +3"
       ],
       "gameTaxonomy": {
-        "franchises": [
-          {
-            "id": 1100010276,
-            "name": "Mario + Rabbids"
-          }
-        ],
+        "franchises": [],
         "family": {
-          "id": 1200465568,
-          "name": "Mario + Rabbids: Kingdom Battle"
+          "id": 1200494676,
+          "name": "Superliminal"
         },
         "title": {
-          "id": 1300468563,
-          "name": "Mario + Rabbids: Kingdom Battle"
+          "id": 1300498887,
+          "name": "Superliminal"
         },
         "game": {
-          "id": 1400516393,
-          "name": "Mario + Rabbids: Kingdom Battle"
+          "id": 1400565849,
+          "name": "Superliminal"
         },
         "platform": {
-          "id": 1500000124,
-          "name": "Nintendo Switch"
+          "id": 1500000019,
+          "name": "PC"
         }
       }
     },
     "mcUser": {
-      "id": "1400516393",
+      "id": "1400565849",
       "max": 10,
-      "score": 8.2,
-      "reviewCount": 1749,
-      "positiveCount": 1394,
-      "neutralCount": 265,
-      "negativeCount": 90,
+      "score": 7.7,
+      "reviewCount": 598,
+      "positiveCount": 380,
+      "neutralCount": 180,
+      "negativeCount": 38,
       "sentiment": "Generally favorable",
-      "url": "/game/mario-plus-rabbids-kingdom-battle/user-reviews/?platform=nintendo-switch"
+      "url": "/game/superliminal/user-reviews/?platform=pc"
     },
     "mcUserPlatform": {
-      "id": "1400617444",
+      "id": "1400605908",
       "max": 10,
-      "score": 7.9,
-      "reviewCount": 89,
-      "positiveCount": 69,
-      "neutralCount": 10,
-      "negativeCount": 10,
-      "sentiment": "Generally favorable",
-      "url": "/game/crash-bandicoot-4-its-about-time/user-reviews/?platform=nintendo-switch"
+      "score": 6.2,
+      "reviewCount": 6,
+      "positiveCount": 3,
+      "neutralCount": 2,
+      "negativeCount": 1,
+      "sentiment": "Mixed or average",
+      "url": "/game/pure-pool/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
