@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-26T18:58:14.572Z",
-  "segundos": 35,
+  "at": "2026-12-26T20:50:46.118Z",
+  "segundos": 51,
   "contagens": {
-    "eshop": 20878,
+    "eshop": 20881,
     "deals": 7199,
     "scored": 2649,
     "matched": 2662,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 91,
+  "metacriticRequests": 68,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70050000079172,
+      "title_id": 70010000027965,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 14,95",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "14.95"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-24T17:00:00Z",
+        "end_datetime": "2027-01-14T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000027965,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 14,95",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "14.95"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-24T17:00:00Z",
+        "end_datetime": "2027-01-14T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -234,43 +234,43 @@
       }
     },
     "mcProduct": {
-      "id": 1300704141,
+      "id": 1300398902,
       "type": "game-title",
       "typeId": 13,
-      "title": "People of Note",
-      "slug": "people-of-note",
+      "title": "Chroma Squad",
+      "slug": "chroma-squad",
       "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "In this bold turn-based RPG, where musical numbers meet thrilling combat, join pop singer Cadence on her quest for stardom.\r\n\r\nAfter being shut out of the Noteworthy Song Contest, Cadence realizes that her solo act might not be enough for t…",
+      "premiereYear": 2015,
+      "description": "Chroma Squad is a tactical RPG about five stunt actors who decide to quit their jobs and start their own Power Rangers-inspired TV show! Cast actors, purchase equipment and upgrades for your studio, craft weapons and giant Mechas out of car…",
       "platform": "PC",
       "criticScoreSummary": {
-        "url": "/game/people-of-note/critic-reviews/",
+        "url": "/game/chroma-squad/critic-reviews/",
         "max": 100,
-        "score": 78,
-        "normalizedScore": 77.7037,
-        "reviewCount": 24,
-        "positiveCount": 16,
+        "score": 75,
+        "normalizedScore": 74.5714,
+        "reviewCount": 21,
+        "positiveCount": 13,
         "neutralCount": 7,
-        "negativeCount": 0,
+        "negativeCount": 1,
         "sentiment": "Generally favorable"
       },
-      "releaseDate": "2026-04-07",
-      "releaseDateText": "2026-04-07",
+      "releaseDate": "2015-04-30",
+      "releaseDateText": "2015-04-30",
       "production": {
         "companies": [
           {
-            "id": 4000024821,
+            "id": 4000021306,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Iridium Studios",
-            "url": null
+            "name": "Behold Studios",
+            "url": "/company/behold-studios/"
           },
           {
-            "id": 4000120496,
+            "id": 4000021306,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Annapurna Interactive",
-            "url": "/company/annapurna-interactive/"
+            "name": "Behold Studios",
+            "url": "/company/behold-studios/"
           }
         ],
         "officialSite": null,
@@ -278,8 +278,8 @@
       },
       "images": [
         {
-          "id": "7-1775456388",
-          "filename": "7-1775456388.jpg",
+          "id": "6-1-550178-52",
+          "filename": "6-1-550178-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -292,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 616,
-          "height": 353,
+          "width": 460,
+          "height": 215,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1775456388.jpg",
+          "bucketPath": "/provider/6/12/6-1-550178-52.jpg",
           "mediaType": null,
-          "provider": "7"
+          "provider": "6"
         },
         {
-          "id": "7-1775456398",
-          "filename": "7-1775456398.jpg",
+          "id": "6-1-550178-52",
+          "filename": "6-1-550178-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -315,102 +315,134 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 329,
-          "height": 504,
+          "width": 460,
+          "height": 215,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1775456398.jpg",
+          "bucketPath": "/provider/6/12/6-1-550178-52.jpg",
           "mediaType": null,
-          "provider": "7"
+          "provider": "6"
         }
       ],
-      "video": null,
+      "video": {
+        "videoId": 10111310,
+        "slug": "chroma-squad",
+        "title": "Chroma Squad - Official Release Trailer",
+        "videoTitle": "Chroma Squad - Official Release Trailer",
+        "duration": 77,
+        "providerId": null,
+        "type": null,
+        "contentType": null,
+        "contentTypeId": 0,
+        "url": null,
+        "description": null,
+        "originalAirDate": "2015-04-24T16:41:00.000+00:00",
+        "displayDatePublished": {
+          "date": "2015-04-24T16:41:00.000+00:00",
+          "timezone": null
+        },
+        "seasonNumber": null,
+        "episodeNumber": null,
+        "images": [],
+        "jwPlayerId": "YUoQO0ag",
+        "manifestUrl": "https://cdn.jwplayer.com/manifests/YUoQO0ag.m3u8",
+        "embedUrl": "https://cdn.jwplayer.com/players/YUoQO0ag.html",
+        "posterImages": [
+          {
+            "width": 720,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/Behruh4j-720.jpg"
+          },
+          {
+            "width": 1280,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/Behruh4j-1280.jpg"
+          }
+        ]
+      },
       "genres": [
         {
-          "id": 2300696252,
-          "name": "JRPG"
+          "id": 2300397016,
+          "name": "Turn-Based Tactics"
         }
       ],
       "rating": null,
       "countries": [
         "North America",
-        "Japan",
         "Europe",
-        "… +1"
+        "Australia"
       ],
       "platforms": [
         {
-          "id": 1500000128,
-          "name": "PlayStation 5",
+          "id": 1500000117,
+          "name": "PlayStation Vita",
           "criticScoreSummary": {
-            "url": "/game/people-of-note/critic-reviews/?platform=playstation-5",
+            "url": "/game/chroma-squad/critic-reviews/?platform=playstation-vita",
             "max": 100,
-            "score": 80,
-            "normalizedScore": 79.6,
-            "reviewCount": 19,
-            "positiveCount": 14,
-            "neutralCount": 5,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
           },
-          "relatedGameId": 1400864164,
+          "relatedGameId": 1400432581,
           "isLeadPlatform": false,
-          "releaseDate": "2026-04-07",
-          "slug": "playstation-5"
+          "releaseDate": null,
+          "slug": "playstation-vita"
         },
         {
-          "id": 1500000019,
-          "name": "PC",
+          "id": 1500000120,
+          "name": "PlayStation 4",
           "criticScoreSummary": {
-            "url": "/game/people-of-note/critic-reviews/?platform=pc",
+            "url": "/game/chroma-squad/critic-reviews/?platform=playstation-4",
             "max": 100,
-            "score": 78,
-            "normalizedScore": 77.7037,
-            "reviewCount": 24,
-            "positiveCount": 16,
-            "neutralCount": 7,
+            "score": 74,
+            "normalizedScore": 73.8571,
+            "reviewCount": 7,
+            "positiveCount": 3,
+            "neutralCount": 4,
             "negativeCount": 0,
-            "sentiment": "Generally favorable"
+            "sentiment": "Mixed or average"
           },
-          "relatedGameId": 1400864166,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-04-07",
-          "slug": "pc"
+          "relatedGameId": 1400432582,
+          "isLeadPlatform": false,
+          "releaseDate": "2017-05-19",
+          "slug": "playstation-4"
         },
         {
-          "id": 1500000129,
-          "name": "Xbox Series X",
+          "id": 1500000113,
+          "name": "PlayStation 3",
           "criticScoreSummary": {
-            "url": "/game/people-of-note/critic-reviews/?platform=xbox-series-x",
+            "url": "/game/chroma-squad/critic-reviews/?platform=playstation-3",
             "max": 100,
-            "score": 75,
-            "normalizedScore": 75.1667,
-            "reviewCount": 6,
-            "positiveCount": 4,
-            "neutralCount": 2,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
           },
-          "relatedGameId": 1400864165,
+          "relatedGameId": 1400432583,
           "isLeadPlatform": false,
-          "releaseDate": "2026-04-07",
-          "slug": "xbox-series-x"
+          "releaseDate": null,
+          "slug": "playstation-3"
         },
-        "… +1"
+        "… +4"
       ],
       "gameTaxonomy": {
         "franchises": [],
         "family": {
-          "id": 1200696252,
-          "name": "People of Note"
+          "id": 1200397016,
+          "name": "Chroma Squad"
         },
         "title": {
-          "id": 1300704141,
-          "name": "People of Note"
+          "id": 1300398902,
+          "name": "Chroma Squad"
         },
         "game": {
-          "id": 1400864166,
-          "name": "People of Note"
+          "id": 1400457216,
+          "name": "Chroma Squad"
         },
         "platform": {
           "id": 1500000019,
@@ -419,26 +451,26 @@
       }
     },
     "mcUser": {
-      "id": "1400864166",
+      "id": "1400470276",
       "max": 10,
-      "score": 6.5,
+      "score": 5.9,
       "reviewCount": 39,
-      "positiveCount": 24,
-      "neutralCount": 3,
-      "negativeCount": 12,
+      "positiveCount": 12,
+      "neutralCount": 16,
+      "negativeCount": 11,
       "sentiment": "Mixed or average",
-      "url": "/game/people-of-note/user-reviews/?platform=pc"
+      "url": "/game/whispering-willows/user-reviews/?platform=playstation-4"
     },
     "mcUserPlatform": {
-      "id": "1400888453",
+      "id": "1400553049",
       "max": 10,
-      "score": 0,
-      "reviewCount": 2,
-      "positiveCount": 0,
-      "neutralCount": 1,
+      "score": 7.7,
+      "reviewCount": 9,
+      "positiveCount": 5,
+      "neutralCount": 3,
       "negativeCount": 1,
-      "sentiment": null,
-      "url": "/game/people-of-note/user-reviews/?platform=nintendo-switch-2"
+      "sentiment": "Generally favorable",
+      "url": "/game/whispering-willows/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
