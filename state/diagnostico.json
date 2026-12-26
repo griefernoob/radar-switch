@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-25T22:51:28.009Z",
-  "segundos": 25,
+  "at": "2026-12-26T01:19:57.685Z",
+  "segundos": 298,
   "contagens": {
-    "eshop": 20874,
-    "deals": 7244,
+    "eshop": 20875,
+    "deals": 7245,
     "scored": 2648,
     "matched": 2660,
     "detailed": 3194,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 6,
+  "metacriticRequests": 2016,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000124811,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 15,00",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "15"
+        "raw_value": "11.99"
       },
       "discount_price": {
-        "amount": "R$ 12,12",
+        "amount": "R$ 10,79",
         "currency": "BRL",
-        "raw_value": "12.12",
-        "start_datetime": "2026-12-23T17:00:00Z",
-        "end_datetime": "2027-01-11T07:59:59Z"
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000124811,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 15,00",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "15"
+        "raw_value": "11.99"
       },
       "discount_price": {
-        "amount": "R$ 12,12",
+        "amount": "R$ 10,79",
         "currency": "BRL",
-        "raw_value": "12.12",
-        "start_datetime": "2026-12-23T17:00:00Z",
-        "end_datetime": "2027-01-11T07:59:59Z"
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,6 +232,219 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300468563,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Mario + Rabbids: Kingdom Battle",
+      "slug": "mario-plus-rabbids-kingdom-battle",
+      "mustPlay": false,
+      "premiereYear": 2017,
+      "description": "Welcome to the story of an unexpected encounter between Mario and the irreverent Rabbids. To bring order back to a splintered Mushroom Kingdom, Mario, Luigi, Princess Peach, and Yoshi team up with Rabbids heroes in a journey through four di…",
+      "platform": "Nintendo Switch",
+      "criticScoreSummary": {
+        "url": "/game/mario-plus-rabbids-kingdom-battle/critic-reviews/",
+        "max": 100,
+        "score": 85,
+        "normalizedScore": 84.5075,
+        "reviewCount": 111,
+        "positiveCount": 98,
+        "neutralCount": 6,
+        "negativeCount": 0,
+        "sentiment": "Generally favorable"
+      },
+      "releaseDate": "2017-08-29",
+      "releaseDateText": "2017-08-29",
+      "production": {
+        "companies": [
+          {
+            "id": 4000000761,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Ubisoft Paris",
+            "url": "/company/ubisoft-paris/"
+          },
+          {
+            "id": 4000000149,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Ubisoft",
+            "url": "/company/ubisoft/"
+          },
+          {
+            "id": 4000000254,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Nintendo",
+            "url": "/company/nintendo/"
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "6-1-634158-52",
+          "filename": "6-1-634158-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 1920,
+          "height": 1080,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-634158-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "6-1-634066-13",
+          "filename": "6-1-634066-13.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 640,
+          "height": 1041,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/3/6-1-634066-13.jpg",
+          "mediaType": null,
+          "provider": "6"
+        }
+      ],
+      "video": {
+        "videoId": 10118495,
+        "slug": "mario-rabbids-kingdom-battle",
+        "title": "Super Smash Bros. Ultimate - Mii Fighter Costumes 5 Trailer",
+        "videoTitle": "Super Smash Bros. Ultimate - Mii Fighter Costumes 5 Trailer",
+        "duration": 122,
+        "providerId": null,
+        "type": null,
+        "contentType": null,
+        "contentTypeId": 0,
+        "url": null,
+        "description": null,
+        "originalAirDate": "2020-01-16T07:22:00.000+00:00",
+        "displayDatePublished": {
+          "date": "2020-01-16T07:22:00.000+00:00",
+          "timezone": null
+        },
+        "seasonNumber": null,
+        "episodeNumber": null,
+        "images": [],
+        "jwPlayerId": "WzOFUWQk",
+        "manifestUrl": "https://cdn.jwplayer.com/manifests/WzOFUWQk.m3u8",
+        "embedUrl": "https://cdn.jwplayer.com/players/WzOFUWQk.html",
+        "posterImages": [
+          {
+            "width": 720,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/87d5mfpv-720.jpg"
+          },
+          {
+            "width": 1280,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/87d5mfpv-1280.jpg"
+          }
+        ]
+      },
+      "genres": [
+        {
+          "id": 2300465568,
+          "name": "Turn-Based Tactics"
+        }
+      ],
+      "rating": "E10+",
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe",
+        "… +3"
+      ],
+      "platforms": [
+        {
+          "id": 1500000124,
+          "name": "Nintendo Switch",
+          "criticScoreSummary": {
+            "url": "/game/mario-plus-rabbids-kingdom-battle/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": 85,
+            "normalizedScore": 84.5075,
+            "reviewCount": 111,
+            "positiveCount": 98,
+            "neutralCount": 6,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400516393,
+          "isLeadPlatform": true,
+          "releaseDate": "2017-08-29",
+          "slug": "nintendo-switch"
+        }
+      ],
+      "gameTaxonomy": {
+        "franchises": [
+          {
+            "id": 1100010276,
+            "name": "Mario + Rabbids"
+          }
+        ],
+        "family": {
+          "id": 1200465568,
+          "name": "Mario + Rabbids: Kingdom Battle"
+        },
+        "title": {
+          "id": 1300468563,
+          "name": "Mario + Rabbids: Kingdom Battle"
+        },
+        "game": {
+          "id": 1400516393,
+          "name": "Mario + Rabbids: Kingdom Battle"
+        },
+        "platform": {
+          "id": 1500000124,
+          "name": "Nintendo Switch"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400516393",
+      "max": 10,
+      "score": 8.2,
+      "reviewCount": 1749,
+      "positiveCount": 1394,
+      "neutralCount": 265,
+      "negativeCount": 90,
+      "sentiment": "Generally favorable",
+      "url": "/game/mario-plus-rabbids-kingdom-battle/user-reviews/?platform=nintendo-switch"
+    },
+    "mcUserPlatform": {
+      "id": "1400617444",
+      "max": 10,
+      "score": 7.9,
+      "reviewCount": 89,
+      "positiveCount": 69,
+      "neutralCount": 10,
+      "negativeCount": 10,
+      "sentiment": "Generally favorable",
+      "url": "/game/crash-bandicoot-4-its-about-time/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
