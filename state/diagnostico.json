@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-26T10:48:09.082Z",
-  "segundos": 113,
+  "at": "2026-12-26T13:03:54.280Z",
+  "segundos": 44,
   "contagens": {
-    "eshop": 20881,
-    "deals": 7133,
+    "eshop": 20875,
+    "deals": 7131,
     "scored": 2648,
     "matched": 2660,
     "detailed": 3194,
@@ -11,12 +11,11 @@
   },
   "fontes": {
     "eshop": "ok",
-    "eua": "ok",
     "precos": "ok",
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
-  "algoliaRequests": 858,
-  "metacriticRequests": 73,
+  "algoliaRequests": 208,
+  "metacriticRequests": 148,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -187,12 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000095422,
+      "title_id": 70010000117219,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 0,00",
+        "amount": "R$ 15,99",
         "currency": "BRL",
-        "raw_value": "0"
+        "raw_value": "15.99"
+      },
+      "discount_price": {
+        "amount": "R$ 11,99",
+        "currency": "BRL",
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-10T17:00:00Z",
+        "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -204,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000117219,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 15,99",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "15.99"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-10T17:00:00Z",
+        "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -227,127 +233,44 @@
         "gift_rate": "0"
       }
     },
-    "mcFinderKeys": [
-      "id",
-      "totalResults",
-      "items",
-      "… +2"
-    ],
-    "mcFinderItem": {
-      "id": 1300679027,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
-      "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo",
-      "premiereYear": 2025,
-      "releaseDate": "2025-06-05",
-      "rating": "E10+",
-      "rank": 1,
-      "seoUrl": null,
-      "image": {
-        "id": null,
-        "filename": "7-1749776519.jpg",
-        "dateCreated": {
-          "date": null,
-          "timezone": null
-        },
-        "alt": null,
-        "credits": null,
-        "path": null,
-        "cropGravity": null,
-        "crop": null,
-        "caption": null,
-        "typeName": null,
-        "imageUrl": null,
-        "width": 426,
-        "height": 617,
-        "sType": null,
-        "bucketType": "catalog",
-        "bucketPath": "/provider/7/2/7-1749776519.jpg",
-        "mediaType": null,
-        "provider": null
-      },
-      "criticScoreSummary": {
-        "url": "/game/the-legend-of-zelda-tears-of-the-kingdom-nintendo/critic-reviews/",
-        "max": 100,
-        "score": 95,
-        "reviewCount": 18,
-        "positiveCount": 18,
-        "neutralCount": 0,
-        "negativeCount": 0,
-        "sentiment": "Universal acclaim"
-      },
-      "genres": [
-        {
-          "id": null,
-          "name": "Open-World Action"
-        }
-      ],
-      "numberOfSeasons": 0,
-      "season": null,
-      "network": null,
-      "platforms": [
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2"
-        }
-      ],
-      "inTheaters": false,
-      "description": "Upgrade your adventures in Hyrule on the Nintendo Switch 2 system! Jump back into the Legend of Zelda: Breath of the Wild and The Legend of Zelda: Tears of the Kingdom games, now with enhanced resolution, increased frame rates, HDR support,…",
-      "duration": 0,
-      "streamingDates": {
-        "videoClosestPastAvailableDate": null,
-        "videoClosestFutureAvailableDate": null,
-        "videoClosestPastExpiryDate": null,
-        "videoClosestFutureExpiryDate": null,
-        "videoClosestPastAvailableNetworkId": null,
-        "videoClosestFutureAvailableNetworkId": null,
-        "videoClosestPastExpiryNetworkId": null,
-        "videoClosestFutureExpiryNetworkId": null,
-        "networkStreamingDates": null
-      },
-      "userScore": {
-        "score": 8.7
-      }
-    },
     "mcProduct": {
-      "id": 1300778309,
+      "id": 1300446854,
       "type": "game-title",
       "typeId": 13,
-      "title": "Binary Guardian",
-      "slug": "binary-guardian",
+      "title": "Ancestors: The Humankind Odyssey",
+      "slug": "ancestors-the-humankind-odyssey",
       "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "Protect the 0 in a minimalist puzzle game built around the language of binary code. Your goal is simple: keep the zero safe from incoming 1s and guide it toward its destination.\r\n\r\nEach level challenges you to think ahead, react carefully, …",
-      "platform": "Nintendo Switch",
+      "premiereYear": 2019,
+      "description": "Ancestors: The Humankind Odyssey is a third-person open world survival game from independent studio Panache Digital Games and published by Private Division. From Creative Director Patrice Désilets, experience the beauty and danger of Africa…",
+      "platform": "PC",
       "criticScoreSummary": {
-        "url": "/game/binary-guardian/critic-reviews/",
+        "url": "/game/ancestors-the-humankind-odyssey/critic-reviews/",
         "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": null,
-        "positiveCount": null,
-        "neutralCount": null,
-        "negativeCount": null,
-        "sentiment": null
+        "score": 64,
+        "normalizedScore": 63.8901,
+        "reviewCount": 77,
+        "positiveCount": 28,
+        "neutralCount": 37,
+        "negativeCount": 6,
+        "sentiment": "Mixed or average"
       },
-      "releaseDate": "2026-11-05",
-      "releaseDateText": "2026-11-05",
+      "releaseDate": "2019-08-27",
+      "releaseDateText": "2019-08-27",
       "production": {
         "companies": [
           {
-            "id": 4000128492,
+            "id": 4000109599,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Eathrabaria",
-            "url": "/company/eathrabaria/"
+            "name": "Panache Digital Games",
+            "url": null
           },
           {
-            "id": 4000128492,
+            "id": 4000127606,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Eathrabaria",
-            "url": "/company/eathrabaria/"
+            "name": "Private Division",
+            "url": "/company/private-division/"
           }
         ],
         "officialSite": null,
@@ -355,8 +278,8 @@
       },
       "images": [
         {
-          "id": "6-1-1311515-52",
-          "filename": "6-1-1311515-52.jpg",
+          "id": "6-1-735472-52",
+          "filename": "6-1-735472-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -370,16 +293,16 @@
           "typeName": "mainImage",
           "imageUrl": null,
           "width": 1024,
-          "height": 1024,
+          "height": 576,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1311515-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-735472-52.jpg",
           "mediaType": null,
           "provider": "6"
         },
         {
-          "id": "6-1-1311515-52",
-          "filename": "6-1-1311515-52.jpg",
+          "id": "6-1-735472-52",
+          "filename": "6-1-735472-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -393,70 +316,154 @@
           "typeName": "cardImage",
           "imageUrl": null,
           "width": 1024,
-          "height": 1024,
+          "height": 576,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1311515-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-735472-52.jpg",
           "mediaType": null,
           "provider": "6"
         }
       ],
-      "video": null,
+      "video": {
+        "videoId": 10114894,
+        "slug": "ancestors-the-humankind-odyssey",
+        "title": "Ancestors: The Humankind Odyssey - Expand Trailer",
+        "videoTitle": "Ancestors: The Humankind Odyssey - Expand Trailer",
+        "duration": 169,
+        "providerId": null,
+        "type": null,
+        "contentType": null,
+        "contentTypeId": 0,
+        "url": null,
+        "description": null,
+        "originalAirDate": "2019-05-23T07:49:00.000+00:00",
+        "displayDatePublished": {
+          "date": "2019-05-23T07:49:00.000+00:00",
+          "timezone": null
+        },
+        "seasonNumber": null,
+        "episodeNumber": null,
+        "images": [],
+        "jwPlayerId": "iokchrJw",
+        "manifestUrl": "https://cdn.jwplayer.com/manifests/iokchrJw.m3u8",
+        "embedUrl": "https://cdn.jwplayer.com/players/iokchrJw.html",
+        "posterImages": [
+          {
+            "width": 720,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/rwsy23b6-720.jpg"
+          },
+          {
+            "width": 1280,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/rwsy23b6-1280.jpg"
+          }
+        ]
+      },
       "genres": [
         {
-          "id": 2300770133,
-          "name": "Action Puzzle"
+          "id": 2300444812,
+          "name": "Survival"
         }
       ],
-      "rating": "E",
+      "rating": "T",
       "countries": [
         "North America",
         "Japan",
-        "Europe"
+        "Europe",
+        "… +1"
       ],
       "platforms": [
         {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
+          "id": 1500000120,
+          "name": "PlayStation 4",
           "criticScoreSummary": {
-            "url": "/game/binary-guardian/critic-reviews/?platform=nintendo-switch",
+            "url": "/game/ancestors-the-humankind-odyssey/critic-reviews/?platform=playstation-4",
             "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
+            "score": 70,
+            "normalizedScore": 70,
+            "reviewCount": 16,
+            "positiveCount": 7,
+            "neutralCount": 9,
+            "negativeCount": 0,
+            "sentiment": "Mixed or average"
           },
-          "relatedGameId": 1400971057,
+          "relatedGameId": 1400482676,
+          "isLeadPlatform": false,
+          "releaseDate": "2019-12-06",
+          "slug": "playstation-4"
+        },
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/ancestors-the-humankind-odyssey/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": 64,
+            "normalizedScore": 63.8901,
+            "reviewCount": 77,
+            "positiveCount": 28,
+            "neutralCount": 37,
+            "negativeCount": 6,
+            "sentiment": "Mixed or average"
+          },
+          "relatedGameId": 1400482677,
           "isLeadPlatform": true,
-          "releaseDate": "2026-11-05",
-          "slug": "nintendo-switch"
-        }
+          "releaseDate": "2019-08-27",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000121,
+          "name": "Xbox One",
+          "criticScoreSummary": {
+            "url": "/game/ancestors-the-humankind-odyssey/critic-reviews/?platform=xbox-one",
+            "max": 100,
+            "score": 72,
+            "normalizedScore": 72.0909,
+            "reviewCount": 10,
+            "positiveCount": 3,
+            "neutralCount": 7,
+            "negativeCount": 0,
+            "sentiment": "Mixed or average"
+          },
+          "relatedGameId": 1400482678,
+          "isLeadPlatform": false,
+          "releaseDate": "2019-12-06",
+          "slug": "xbox-one"
+        },
+        "… +3"
       ],
       "gameTaxonomy": {
         "franchises": [],
         "family": {
-          "id": 1200770133,
-          "name": "Binary Guardian"
+          "id": 1200444812,
+          "name": "Ancestors: The Humankind Odyssey"
         },
         "title": {
-          "id": 1300778309,
-          "name": "Binary Guardian"
+          "id": 1300446854,
+          "name": "Ancestors: The Humankind Odyssey"
         },
         "game": {
-          "id": 1400971057,
-          "name": "Binary Guardian"
+          "id": 1400482677,
+          "name": "Ancestors: The Humankind Odyssey"
         },
         "platform": {
-          "id": 1500000124,
-          "name": "Nintendo Switch"
+          "id": 1500000019,
+          "name": "PC"
         }
       }
     },
     "mcUser": {
-      "id": "1400971057",
+      "id": "1400785783",
+      "max": 10,
+      "score": 6.4,
+      "reviewCount": 52,
+      "positiveCount": 24,
+      "neutralCount": 18,
+      "negativeCount": 10,
+      "sentiment": "Mixed or average",
+      "url": "/game/herdling/user-reviews/?platform=pc"
+    },
+    "mcUserPlatform": {
+      "id": "1400979174",
       "max": 10,
       "score": 0,
       "reviewCount": 0,
@@ -464,7 +471,7 @@
       "neutralCount": 0,
       "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/binary-guardian/user-reviews/?platform=nintendo-switch"
+      "url": "/game/demon-turf/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
@@ -472,7 +479,7 @@
     "antes": 744,
     "depois": 737,
     "eua": {
-      "conferidos": 562,
+      "conferidos": 0,
       "aVenda": 0
     },
     "dlc": 7
