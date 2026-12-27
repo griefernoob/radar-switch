@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-27T16:51:23.994Z",
-  "segundos": 26,
+  "at": "2026-12-27T18:59:06.404Z",
+  "segundos": 42,
   "contagens": {
     "eshop": 20843,
-    "deals": 7044,
+    "deals": 7068,
     "scored": 2650,
-    "matched": 2625,
+    "matched": 2626,
     "detailed": 3196,
     "detailedV2": 3196
   },
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 6,
+  "metacriticRequests": 68,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70050000079172,
+      "title_id": 70010000116173,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 15,99",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "15.99"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-10T17:00:00Z",
+        "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000116173,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 15,99",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "15.99"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-10T17:00:00Z",
+        "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,12 +232,222 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300324404,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "50 Pinch Barrage!!",
+      "slug": "50-pinch-barrage",
+      "mustPlay": false,
+      "premiereYear": 2015,
+      "description": "Can you survive a 50 Pinch Barrage? Cinematic PINCH-delivering action!!\r\n\r\n50 Pinch Barrage!! is a cinematic PINCH-delivering action title that will ignite your inner adventurer.\r\n\r\nYou will assume the role of a treasure hunter that makes a…",
+      "platform": "3DS",
+      "criticScoreSummary": {
+        "url": "/game/50-pinch-barrage/critic-reviews/",
+        "max": 100,
+        "score": 72,
+        "normalizedScore": 72,
+        "reviewCount": 5,
+        "positiveCount": 3,
+        "neutralCount": 1,
+        "negativeCount": 1,
+        "sentiment": "Mixed or average"
+      },
+      "releaseDate": "2015-03-12",
+      "releaseDateText": "2015-03-12",
+      "production": {
+        "companies": [
+          {
+            "id": 4000005335,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Mobile & Game Studio",
+            "url": null
+          },
+          {
+            "id": 4000005335,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Mobile & Game Studio",
+            "url": null
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "6-1-533756-59",
+          "filename": "6-1-533756-59.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 1900,
+          "height": 1900,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-533756-59.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "6-1-533756-59",
+          "filename": "6-1-533756-59.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 1900,
+          "height": 1900,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-533756-59.jpg",
+          "mediaType": null,
+          "provider": "6"
+        }
+      ],
+      "video": null,
+      "genres": [
+        {
+          "id": 2300322584,
+          "name": "2D Platformer"
+        }
+      ],
+      "rating": "E10+",
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe"
+      ],
+      "platforms": [
+        {
+          "id": 1500000116,
+          "name": "3DS",
+          "criticScoreSummary": {
+            "url": "/game/50-pinch-barrage/critic-reviews/?platform=3ds",
+            "max": 100,
+            "score": 72,
+            "normalizedScore": 72,
+            "reviewCount": 5,
+            "positiveCount": 3,
+            "neutralCount": 1,
+            "negativeCount": 1,
+            "sentiment": "Mixed or average"
+          },
+          "relatedGameId": 1400356027,
+          "isLeadPlatform": true,
+          "releaseDate": "2015-03-12",
+          "slug": "3ds"
+        },
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/50-pinch-barrage/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400759311,
+          "isLeadPlatform": false,
+          "releaseDate": "2024-08-01",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000124,
+          "name": "Nintendo Switch",
+          "criticScoreSummary": {
+            "url": "/game/50-pinch-barrage/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400769572,
+          "isLeadPlatform": false,
+          "releaseDate": "2024-05-22",
+          "slug": "nintendo-switch"
+        }
+      ],
+      "gameTaxonomy": {
+        "franchises": [
+          {
+            "id": 1100012373,
+            "name": "Pinch 50 Renpatsu!!"
+          }
+        ],
+        "family": {
+          "id": 1200322584,
+          "name": "50 Pinch Barrage!!"
+        },
+        "title": {
+          "id": 1300324404,
+          "name": "50 Pinch Barrage!!"
+        },
+        "game": {
+          "id": 1400356027,
+          "name": "50 Pinch Barrage!!"
+        },
+        "platform": {
+          "id": 1500000116,
+          "name": "3DS"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400356027",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 2,
+      "positiveCount": 2,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/50-pinch-barrage/user-reviews/?platform=3ds"
+    },
+    "mcUserPlatform": {
+      "id": "1400657906",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/exitman-deluxe/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 779,
-    "depois": 772,
+    "antes": 778,
+    "depois": 771,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
