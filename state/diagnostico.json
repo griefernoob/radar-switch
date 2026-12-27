@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-27T14:50:16.479Z",
-  "segundos": 30,
+  "at": "2026-12-27T16:51:23.994Z",
+  "segundos": 26,
   "contagens": {
-    "eshop": 20845,
-    "deals": 7047,
+    "eshop": 20843,
+    "deals": 7044,
     "scored": 2650,
-    "matched": 2626,
+    "matched": 2625,
     "detailed": 3196,
     "detailedV2": 3196
   },
@@ -236,8 +236,8 @@
   },
   "warnings": [],
   "semProduto": {
-    "antes": 778,
-    "depois": 771,
+    "antes": 779,
+    "depois": 772,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
