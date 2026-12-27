@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-27T20:50:14.834Z",
-  "segundos": 35,
+  "at": "2026-12-27T22:50:20.511Z",
+  "segundos": 36,
   "contagens": {
-    "eshop": 20843,
+    "eshop": 20845,
     "deals": 7068,
     "scored": 2650,
     "matched": 2626,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 52,
+  "metacriticRequests": 66,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -234,43 +234,43 @@
       }
     },
     "mcProduct": {
-      "id": 1300646364,
+      "id": 1300592862,
       "type": "game-title",
       "typeId": 13,
-      "title": "BOKURA: planet",
-      "slug": "bokura-planet",
+      "title": "Rack and Slay",
+      "slug": "rack-and-slay",
       "mustPlay": false,
-      "premiereYear": 2025,
-      "description": "\"There's something I can't tell you...\" Explore new frontiers of co-op gaming in BOKURA: planet, a puzzle adventure game that you can only play with two players. Take on the role of a spaceship's exploration crew and try to escape from the …",
-      "platform": "Nintendo Switch 2",
+      "premiereYear": 2024,
+      "description": "The rogue-like dungeon crawler where you're a billiard ball! Push monster balls into holes or traps in randomly generated levels. Stack up countless game-changing items to create broken builds. Find combos to create your own synergies and c…",
+      "platform": "PC",
       "criticScoreSummary": {
-        "url": "/game/bokura-planet/critic-reviews/",
+        "url": "/game/rack-and-slay/critic-reviews/",
         "max": 100,
         "score": null,
         "normalizedScore": null,
-        "reviewCount": 1,
+        "reviewCount": 2,
         "positiveCount": 1,
         "neutralCount": 0,
-        "negativeCount": 0,
+        "negativeCount": 1,
         "sentiment": null
       },
-      "releaseDate": "2025-08-07",
-      "releaseDateText": "2025-08-07",
+      "releaseDate": "2024-05-27",
+      "releaseDateText": "2024-05-27",
       "production": {
         "companies": [
           {
-            "id": 4000137704,
+            "id": 4000178260,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "tokoronyori",
+            "name": "Ludokultur",
             "url": null
           },
           {
-            "id": 4000056305,
+            "id": 4000178260,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Kodansha",
-            "url": "/company/kodansha/"
+            "name": "Ludokultur",
+            "url": null
           }
         ],
         "officialSite": null,
@@ -278,8 +278,8 @@
       },
       "images": [
         {
-          "id": "6-1-1149616-52",
-          "filename": "6-1-1149616-52.jpg",
+          "id": "6-1-930217-52",
+          "filename": "6-1-930217-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -292,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
+          "width": 460,
+          "height": 215,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1149616-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-930217-52.jpg",
           "mediaType": null,
           "provider": "6"
         },
         {
-          "id": "6-1-1149616-52",
-          "filename": "6-1-1149616-52.jpg",
+          "id": "6-1-930217-52",
+          "filename": "6-1-930217-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -315,11 +315,11 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
+          "width": 460,
+          "height": 215,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1149616-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-930217-52.jpg",
           "mediaType": null,
           "provider": "6"
         }
@@ -327,11 +327,11 @@
       "video": null,
       "genres": [
         {
-          "id": 2300638755,
-          "name": "Action Adventure"
+          "id": 2300586366,
+          "name": "Strategy"
         }
       ],
-      "rating": "T",
+      "rating": null,
       "countries": [
         "North America",
         "Japan",
@@ -342,45 +342,26 @@
           "id": 1500000019,
           "name": "PC",
           "criticScoreSummary": {
-            "url": "/game/bokura-planet/critic-reviews/?platform=pc",
+            "url": "/game/rack-and-slay/critic-reviews/?platform=pc",
             "max": 100,
             "score": null,
             "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400783228,
-          "isLeadPlatform": false,
-          "releaseDate": "2025-04-24",
-          "slug": "pc"
-        },
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2",
-          "criticScoreSummary": {
-            "url": "/game/bokura-planet/critic-reviews/?platform=nintendo-switch-2",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": 1,
+            "reviewCount": 2,
             "positiveCount": 1,
             "neutralCount": 0,
-            "negativeCount": 0,
+            "negativeCount": 1,
             "sentiment": null
           },
-          "relatedGameId": 1400854337,
+          "relatedGameId": 1400707056,
           "isLeadPlatform": true,
-          "releaseDate": "2025-08-07",
-          "slug": "nintendo-switch-2"
+          "releaseDate": "2024-05-27",
+          "slug": "pc"
         },
         {
           "id": 1500000124,
           "name": "Nintendo Switch",
           "criticScoreSummary": {
-            "url": "/game/bokura-planet/critic-reviews/?platform=nintendo-switch",
+            "url": "/game/rack-and-slay/critic-reviews/?platform=nintendo-switch",
             "max": 100,
             "score": null,
             "normalizedScore": null,
@@ -390,50 +371,34 @@
             "negativeCount": null,
             "sentiment": null
           },
-          "relatedGameId": 1400854606,
+          "relatedGameId": 1400779437,
           "isLeadPlatform": false,
-          "releaseDate": "2025-08-07",
+          "releaseDate": "2024-08-19",
           "slug": "nintendo-switch"
         }
       ],
       "gameTaxonomy": {
-        "franchises": [
-          {
-            "id": 1100010360,
-            "name": "BOKURA"
-          }
-        ],
+        "franchises": [],
         "family": {
-          "id": 1200638755,
-          "name": "BOKURA: planet"
+          "id": 1200586366,
+          "name": "Rack and Slay"
         },
         "title": {
-          "id": 1300646364,
-          "name": "BOKURA: planet"
+          "id": 1300592862,
+          "name": "Rack and Slay"
         },
         "game": {
-          "id": 1400854337,
-          "name": "BOKURA: planet"
+          "id": 1400707056,
+          "name": "Rack and Slay"
         },
         "platform": {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2"
+          "id": 1500000019,
+          "name": "PC"
         }
       }
     },
     "mcUser": {
-      "id": "1400678553",
-      "max": 10,
-      "score": 6,
-      "reviewCount": 61,
-      "positiveCount": 21,
-      "neutralCount": 21,
-      "negativeCount": 19,
-      "sentiment": "Mixed or average",
-      "url": "/game/squirrel-with-a-gun/user-reviews/?platform=pc"
-    },
-    "mcUserPlatform": {
-      "id": "1400868008",
+      "id": "1400631616",
       "max": 10,
       "score": 0,
       "reviewCount": 0,
@@ -441,7 +406,18 @@
       "neutralCount": 0,
       "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/squirrel-with-a-gun/user-reviews/?platform=nintendo-switch-2"
+      "url": "/game/iin/user-reviews/?platform=xbox-one"
+    },
+    "mcUserPlatform": {
+      "id": "1400704390",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/iin/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],

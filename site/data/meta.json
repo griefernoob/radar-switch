@@ -1,14 +1,14 @@
 {
   "status": "ok",
-  "cv": "90c7ccae1eb2",
-  "pv": "4dac88c81703",
-  "hv": "e5c9bb84d650",
-  "updatedAt": "2026-12-27T20:50:14.834Z",
-  "pricesAt": "2026-12-27T20:50:14.834Z",
-  "catalogAt": "2026-12-27T20:50:14.834Z",
+  "cv": "0945d8173da7",
+  "pv": "78623d531b3a",
+  "hv": "fcb46b930418",
+  "updatedAt": "2026-12-27T22:50:20.511Z",
+  "pricesAt": "2026-12-27T22:50:20.511Z",
+  "catalogAt": "2026-12-27T22:50:20.511Z",
   "mcListsAt": "2026-12-27T07:16:08.806Z",
   "counts": {
-    "eshop": 20843,
+    "eshop": 20845,
     "deals": 7068,
     "scored": 2650,
     "matched": 2626,
@@ -21,5 +21,5 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "since": "2026-12-15",
-  "run": 157
+  "run": 158
 }
