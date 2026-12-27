@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-27T13:07:35.768Z",
-  "segundos": 48,
+  "at": "2026-12-27T14:50:16.479Z",
+  "segundos": 30,
   "contagens": {
     "eshop": 20845,
-    "deals": 7048,
+    "deals": 7047,
     "scored": 2650,
     "matched": 2626,
     "detailed": 3196,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 180,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000079353,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 13,99",
-        "currency": "BRL",
-        "raw_value": "13.99"
-      },
-      "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-17T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000079353,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 13,99",
-        "currency": "BRL",
-        "raw_value": "13.99"
-      },
-      "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-17T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,235 +232,9 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcProduct": {
-      "id": 1300518462,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "Demon Turf",
-      "slug": "demon-turf",
-      "mustPlay": false,
-      "premiereYear": 2021,
-      "description": "The Demon World is inhabited by all kinds of nasties... Most of them lumped into gangs battling for dominion, each led by its own head honcho. Yet even these bad dudes are no match for the Demon King himself! Instead, the task falls to Beeb…",
-      "platform": "Nintendo Switch",
-      "criticScoreSummary": {
-        "url": "/game/demon-turf/critic-reviews/",
-        "max": 100,
-        "score": 76,
-        "normalizedScore": 76.1875,
-        "reviewCount": 13,
-        "positiveCount": 7,
-        "neutralCount": 6,
-        "negativeCount": 0,
-        "sentiment": "Generally favorable"
-      },
-      "releaseDate": "2021-11-04",
-      "releaseDateText": "2021-11-04",
-      "production": {
-        "companies": [
-          {
-            "id": 4000115740,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "Fabraz",
-            "url": "/company/fabraz/"
-          },
-          {
-            "id": 4000157619,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Playtonic Friends",
-            "url": "/company/playtonic-friends/"
-          },
-          {
-            "id": 4000115638,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Limited Run Games",
-            "url": "/company/limited-run-games/"
-          },
-          "… +1"
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "6-1-755682-52",
-          "filename": "6-1-755682-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 1920,
-          "height": 1080,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-755682-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        },
-        {
-          "id": "6-1-755682-52",
-          "filename": "6-1-755682-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 1920,
-          "height": 1080,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-755682-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        }
-      ],
-      "video": null,
-      "genres": [
-        {
-          "id": 2300513762,
-          "name": "3D Platformer"
-        }
-      ],
-      "rating": "E10+",
-      "countries": [
-        "North America",
-        "Japan",
-        "Europe",
-        "… +1"
-      ],
-      "platforms": [
-        {
-          "id": 1500000019,
-          "name": "PC",
-          "criticScoreSummary": {
-            "url": "/game/demon-turf/critic-reviews/?platform=pc",
-            "max": 100,
-            "score": 68,
-            "normalizedScore": 68.3333,
-            "reviewCount": 9,
-            "positiveCount": 3,
-            "neutralCount": 5,
-            "negativeCount": 0,
-            "sentiment": "Mixed or average"
-          },
-          "relatedGameId": 1400597586,
-          "isLeadPlatform": false,
-          "releaseDate": "2021-11-04",
-          "slug": "pc"
-        },
-        {
-          "id": 1500000121,
-          "name": "Xbox One",
-          "criticScoreSummary": {
-            "url": "/game/demon-turf/critic-reviews/?platform=xbox-one",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": 1,
-            "positiveCount": 1,
-            "neutralCount": 0,
-            "negativeCount": 0,
-            "sentiment": null
-          },
-          "relatedGameId": 1400597587,
-          "isLeadPlatform": false,
-          "releaseDate": "2021-11-04",
-          "slug": "xbox-one"
-        },
-        {
-          "id": 1500000129,
-          "name": "Xbox Series X",
-          "criticScoreSummary": {
-            "url": "/game/demon-turf/critic-reviews/?platform=xbox-series-x",
-            "max": 100,
-            "score": 75,
-            "normalizedScore": 75.2,
-            "reviewCount": 5,
-            "positiveCount": 3,
-            "neutralCount": 2,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
-          },
-          "relatedGameId": 1400597588,
-          "isLeadPlatform": false,
-          "releaseDate": "2021-11-04",
-          "slug": "xbox-series-x"
-        },
-        "… +4"
-      ],
-      "gameTaxonomy": {
-        "franchises": [
-          {
-            "id": 1100015000,
-            "name": "Demon Turf"
-          }
-        ],
-        "family": {
-          "id": 1200513762,
-          "name": "Demon Turf"
-        },
-        "title": {
-          "id": 1300518462,
-          "name": "Demon Turf"
-        },
-        "game": {
-          "id": 1400597589,
-          "name": "Demon Turf"
-        },
-        "platform": {
-          "id": 1500000124,
-          "name": "Nintendo Switch"
-        }
-      }
-    },
-    "mcUser": {
-      "id": "1400482677",
-      "max": 10,
-      "score": 6,
-      "reviewCount": 329,
-      "positiveCount": 157,
-      "neutralCount": 58,
-      "negativeCount": 114,
-      "sentiment": "Mixed or average",
-      "url": "/game/ancestors-the-humankind-odyssey/user-reviews/?platform=pc"
-    },
-    "mcUserPlatform": {
-      "id": "1400962317",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/ancestors-the-humankind-odyssey/user-reviews/?platform=nintendo-switch-2"
     }
   },
-  "warnings": [
-    "13:07:57 preços: HTTP 403 em https://api.ec.nintendo.com/v1/price?country=BR&lang=pt&ids=70010000130274,70010000072948,70010000026368,70010000053572,70010000029195,70010000051332,70010000067698,70010000039161,70010000049799,70070000019876,70010000055153,70010000042607,70010000060444,70010000113529,7001000005",
-    "13:07:57 preços: HTTP 403 em https://api.ec.nintendo.com/v1/price?country=BR&lang=pt&ids=70010000104078,70010000111502,70010000104292,70010000091799,70010000106684,70010000106166,70010000091705,70010000025520,70070000032240,70070000031505,70010000023790,70010000100990,70010000100385,70070000029264,7001000009",
-    "13:07:57 preços: HTTP 403 em https://api.ec.nintendo.com/v1/price?country=BR&lang=pt&ids=70010000060139,70010000055292,70010000035177,70010000054131,70010000045094,70010000034453,70010000034452,70010000039779,70010000045141,70010000047077,70010000040678,70010000025461,70010000036980,70010000024294,7001000004",
-    "13:07:57 API de preços parece fora do ar; usando os preços do catálogo.",
-    "13:08:23 preços: HTTP 403 em https://api.ec.nintendo.com/v1/price?country=BR&lang=pt&ids=70050000022708,70050000007543,70050000000704,70050000062442,70070000001541,70070000013723,70050000030669"
-  ],
+  "warnings": [],
   "semProduto": {
     "antes": 778,
     "depois": 771,
