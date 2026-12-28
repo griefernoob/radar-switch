@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-28T09:20:22.080Z",
-  "segundos": 29,
+  "at": "2026-12-28T11:06:38.030Z",
+  "segundos": 37,
   "contagens": {
-    "eshop": 20877,
-    "deals": 6875,
+    "eshop": 20896,
+    "deals": 6899,
     "scored": 2650,
-    "matched": 2661,
-    "detailed": 3196,
-    "detailedV2": 3196
+    "matched": 2662,
+    "detailed": 3197,
+    "detailedV2": 3197
   },
   "fontes": {
     "eshop": "ok",
     "precos": "ok",
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
-  "algoliaRequests": 208,
-  "metacriticRequests": 34,
+  "algoliaRequests": 211,
+  "metacriticRequests": 58,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70050000079172,
+      "title_id": 70010000077438,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 14,50",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "14.5"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-10T08:00:00Z",
+        "end_datetime": "2026-12-31T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000077438,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 14,50",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "14.5"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-10T08:00:00Z",
+        "end_datetime": "2026-12-31T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -234,43 +234,43 @@
       }
     },
     "mcProduct": {
-      "id": 1300769880,
+      "id": 1300458317,
       "type": "game-title",
       "typeId": 13,
-      "title": "Beautiful Women Around the World Photo Puzzle",
-      "slug": "beautiful-women-around-the-world-photo-puzzle",
+      "title": "Replica",
+      "slug": "replica",
       "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "A poolside photo\npuzzle, anyone?",
+      "premiereYear": 2020,
+      "description": "An interactive \"novel game\" played through a cellphone and social media. The experience of peeping into someone's private life through a cellphone will transform you into the state's greatest patriot. ",
       "platform": "Nintendo Switch",
       "criticScoreSummary": {
-        "url": "/game/beautiful-women-around-the-world-photo-puzzle/critic-reviews/",
+        "url": "/game/replica/critic-reviews/",
         "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": null,
-        "positiveCount": null,
-        "neutralCount": null,
-        "negativeCount": null,
-        "sentiment": null
+        "score": 53,
+        "normalizedScore": 52.5,
+        "reviewCount": 4,
+        "positiveCount": 0,
+        "neutralCount": 4,
+        "negativeCount": 0,
+        "sentiment": "Mixed or average"
       },
-      "releaseDate": "2026-11-05",
-      "releaseDateText": "2026-11-05",
+      "releaseDate": "2020-11-07",
+      "releaseDateText": "2020-11-07",
       "production": {
         "companies": [
           {
-            "id": 4000128964,
+            "id": 4000114572,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Mask",
-            "url": "/company/mask/"
+            "name": "SOMI",
+            "url": null
           },
           {
-            "id": 4000128964,
+            "id": 4000056976,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Mask",
-            "url": "/company/mask/"
+            "name": "Playism",
+            "url": "/company/playism/"
           }
         ],
         "officialSite": null,
@@ -278,31 +278,8 @@
       },
       "images": [
         {
-          "id": "6-1-1308330-52",
-          "filename": "6-1-1308330-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1308330-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        },
-        {
-          "id": "6-1-1308330-52",
-          "filename": "6-1-1308330-52.jpg",
+          "id": "6-1-768534-52",
+          "filename": "6-1-768534-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -315,11 +292,34 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
+          "width": 300,
+          "height": 287,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1308330-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-768534-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "6-1-768534-52",
+          "filename": "6-1-768534-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 300,
+          "height": 287,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-768534-52.jpg",
           "mediaType": null,
           "provider": "6"
         }
@@ -327,50 +327,95 @@
       "video": null,
       "genres": [
         {
-          "id": 2300761722,
-          "name": "Puzzle"
+          "id": 2300455818,
+          "name": "Point-and-Click"
         }
       ],
       "rating": "T",
       "countries": [
         "North America",
         "Japan",
-        "Europe"
+        "Europe",
+        "… +1"
       ],
       "platforms": [
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/replica/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": 4,
+            "positiveCount": 0,
+            "neutralCount": 3,
+            "negativeCount": 0,
+            "sentiment": null
+          },
+          "relatedGameId": 1400499902,
+          "isLeadPlatform": false,
+          "releaseDate": "2016-07-11",
+          "slug": "pc"
+        },
         {
           "id": 1500000124,
           "name": "Nintendo Switch",
           "criticScoreSummary": {
-            "url": "/game/beautiful-women-around-the-world-photo-puzzle/critic-reviews/?platform=nintendo-switch",
+            "url": "/game/replica/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": 53,
+            "normalizedScore": 52.5,
+            "reviewCount": 4,
+            "positiveCount": 0,
+            "neutralCount": 4,
+            "negativeCount": 0,
+            "sentiment": "Mixed or average"
+          },
+          "relatedGameId": 1400606218,
+          "isLeadPlatform": true,
+          "releaseDate": "2020-11-07",
+          "slug": "nintendo-switch"
+        },
+        {
+          "id": 1500000121,
+          "name": "Xbox One",
+          "criticScoreSummary": {
+            "url": "/game/replica/critic-reviews/?platform=xbox-one",
             "max": 100,
             "score": null,
             "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
+            "reviewCount": 1,
+            "positiveCount": 0,
+            "neutralCount": 1,
+            "negativeCount": 0,
             "sentiment": null
           },
-          "relatedGameId": 1400958746,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-11-05",
-          "slug": "nintendo-switch"
-        }
+          "relatedGameId": 1400625686,
+          "isLeadPlatform": false,
+          "releaseDate": "2022-04-05",
+          "slug": "xbox-one"
+        },
+        "… +1"
       ],
       "gameTaxonomy": {
-        "franchises": [],
+        "franchises": [
+          {
+            "id": 1100007295,
+            "name": "Guilt Trilogy"
+          }
+        ],
         "family": {
-          "id": 1200761722,
-          "name": "Beautiful Women Around the World Photo Puzzle"
+          "id": 1200455818,
+          "name": "Replica"
         },
         "title": {
-          "id": 1300769880,
-          "name": "Beautiful Women Around the World Photo Puzzle"
+          "id": 1300458317,
+          "name": "Replica"
         },
         "game": {
-          "id": 1400958746,
-          "name": "Beautiful Women Around the World Photo Puzzle"
+          "id": 1400606218,
+          "name": "Replica"
         },
         "platform": {
           "id": 1500000124,
@@ -379,32 +424,32 @@
       }
     },
     "mcUser": {
-      "id": "1400928209",
+      "id": "1400501128",
       "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/chilling-urban-legends/user-reviews/?platform=nintendo-switch"
+      "score": 7.8,
+      "reviewCount": 9,
+      "positiveCount": 6,
+      "neutralCount": 2,
+      "negativeCount": 1,
+      "sentiment": "Generally favorable",
+      "url": "/game/guards/user-reviews/?platform=pc"
     },
     "mcUserPlatform": {
-      "id": "1400895323",
+      "id": "1400623997",
       "max": 10,
       "score": 0,
       "reviewCount": 2,
-      "positiveCount": 2,
-      "neutralCount": 0,
+      "positiveCount": 1,
+      "neutralCount": 1,
       "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/schrodingers-call/user-reviews/?platform=nintendo-switch"
+      "url": "/game/guards/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 746,
-    "depois": 739,
+    "antes": 745,
+    "depois": 738,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
