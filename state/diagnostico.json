@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-28T07:46:34.409Z",
-  "segundos": 28,
+  "at": "2026-12-28T09:20:22.080Z",
+  "segundos": 29,
   "contagens": {
     "eshop": 20877,
-    "deals": 7070,
+    "deals": 6875,
     "scored": 2650,
-    "matched": 2662,
+    "matched": 2661,
     "detailed": 3196,
     "detailedV2": 3196
   },
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 6,
+  "metacriticRequests": 34,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -232,12 +232,179 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300769880,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Beautiful Women Around the World Photo Puzzle",
+      "slug": "beautiful-women-around-the-world-photo-puzzle",
+      "mustPlay": false,
+      "premiereYear": 2026,
+      "description": "A poolside photo\npuzzle, anyone?",
+      "platform": "Nintendo Switch",
+      "criticScoreSummary": {
+        "url": "/game/beautiful-women-around-the-world-photo-puzzle/critic-reviews/",
+        "max": 100,
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": null,
+        "positiveCount": null,
+        "neutralCount": null,
+        "negativeCount": null,
+        "sentiment": null
+      },
+      "releaseDate": "2026-11-05",
+      "releaseDateText": "2026-11-05",
+      "production": {
+        "companies": [
+          {
+            "id": 4000128964,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Mask",
+            "url": "/company/mask/"
+          },
+          {
+            "id": 4000128964,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Mask",
+            "url": "/company/mask/"
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "6-1-1308330-52",
+          "filename": "6-1-1308330-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 1024,
+          "height": 1024,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-1308330-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "6-1-1308330-52",
+          "filename": "6-1-1308330-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 1024,
+          "height": 1024,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-1308330-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        }
+      ],
+      "video": null,
+      "genres": [
+        {
+          "id": 2300761722,
+          "name": "Puzzle"
+        }
+      ],
+      "rating": "T",
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe"
+      ],
+      "platforms": [
+        {
+          "id": 1500000124,
+          "name": "Nintendo Switch",
+          "criticScoreSummary": {
+            "url": "/game/beautiful-women-around-the-world-photo-puzzle/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400958746,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-11-05",
+          "slug": "nintendo-switch"
+        }
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200761722,
+          "name": "Beautiful Women Around the World Photo Puzzle"
+        },
+        "title": {
+          "id": 1300769880,
+          "name": "Beautiful Women Around the World Photo Puzzle"
+        },
+        "game": {
+          "id": 1400958746,
+          "name": "Beautiful Women Around the World Photo Puzzle"
+        },
+        "platform": {
+          "id": 1500000124,
+          "name": "Nintendo Switch"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400928209",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/chilling-urban-legends/user-reviews/?platform=nintendo-switch"
+    },
+    "mcUserPlatform": {
+      "id": "1400895323",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 2,
+      "positiveCount": 2,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/schrodingers-call/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 745,
-    "depois": 738,
+    "antes": 746,
+    "depois": 739,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
