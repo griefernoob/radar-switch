@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-27T22:50:20.511Z",
-  "segundos": 36,
+  "at": "2026-12-28T01:29:00.956Z",
+  "segundos": 33,
   "contagens": {
     "eshop": 20845,
-    "deals": 7068,
+    "deals": 7067,
     "scored": 2650,
     "matched": 2626,
     "detailed": 3196,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 66,
+  "metacriticRequests": 73,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70050000079172,
+      "title_id": 70010000079353,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 13,99",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "13.99"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-17T17:00:00Z",
+        "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000079353,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 13,99",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "13.99"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-17T17:00:00Z",
+        "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -234,43 +234,43 @@
       }
     },
     "mcProduct": {
-      "id": 1300592862,
+      "id": 1300512992,
       "type": "game-title",
       "typeId": 13,
-      "title": "Rack and Slay",
-      "slug": "rack-and-slay",
+      "title": "Ego Protocol: Remastered",
+      "slug": "ego-protocol-remastered",
       "mustPlay": false,
-      "premiereYear": 2024,
-      "description": "The rogue-like dungeon crawler where you're a billiard ball! Push monster balls into holes or traps in randomly generated levels. Stack up countless game-changing items to create broken builds. Find combos to create your own synergies and c…",
-      "platform": "PC",
+      "premiereYear": 2020,
+      "description": "Ego Protocol: Remastered is a mix of classic platformer and logical game with retro, handmade graphics. Be smart and quick, solve puzzles and avoid traps! Guide your robot safely!",
+      "platform": "Nintendo Switch",
       "criticScoreSummary": {
-        "url": "/game/rack-and-slay/critic-reviews/",
+        "url": "/game/ego-protocol-remastered/critic-reviews/",
         "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": 2,
-        "positiveCount": 1,
-        "neutralCount": 0,
-        "negativeCount": 1,
-        "sentiment": null
+        "score": 46,
+        "normalizedScore": 45.8333,
+        "reviewCount": 6,
+        "positiveCount": 0,
+        "neutralCount": 3,
+        "negativeCount": 3,
+        "sentiment": "Generally unfavorable"
       },
-      "releaseDate": "2024-05-27",
-      "releaseDateText": "2024-05-27",
+      "releaseDate": "2020-02-21",
+      "releaseDateText": "2020-02-21",
       "production": {
         "companies": [
           {
-            "id": 4000178260,
+            "id": 4000139923,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Ludokultur",
-            "url": null
+            "name": "No Gravity Games",
+            "url": "/company/no-gravity-games/"
           },
           {
-            "id": 4000178260,
+            "id": 4000139923,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Ludokultur",
-            "url": null
+            "name": "No Gravity Games",
+            "url": "/company/no-gravity-games/"
           }
         ],
         "officialSite": null,
@@ -278,8 +278,8 @@
       },
       "images": [
         {
-          "id": "6-1-930217-52",
-          "filename": "6-1-930217-52.jpg",
+          "id": "6-1-742838-52",
+          "filename": "6-1-742838-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -292,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 460,
-          "height": 215,
+          "width": 300,
+          "height": 287,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-930217-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-742838-52.jpg",
           "mediaType": null,
           "provider": "6"
         },
         {
-          "id": "6-1-930217-52",
-          "filename": "6-1-930217-52.jpg",
+          "id": "6-1-742838-52",
+          "filename": "6-1-742838-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -315,11 +315,11 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 460,
-          "height": 215,
+          "width": 300,
+          "height": 287,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-930217-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-742838-52.jpg",
           "mediaType": null,
           "provider": "6"
         }
@@ -327,97 +327,78 @@
       "video": null,
       "genres": [
         {
-          "id": 2300586366,
-          "name": "Strategy"
+          "id": 2300452636,
+          "name": "Action Puzzle"
         }
       ],
-      "rating": null,
+      "rating": "E",
       "countries": [
         "North America",
-        "Japan",
-        "Europe"
+        "Europe",
+        "Asia"
       ],
       "platforms": [
-        {
-          "id": 1500000019,
-          "name": "PC",
-          "criticScoreSummary": {
-            "url": "/game/rack-and-slay/critic-reviews/?platform=pc",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": 2,
-            "positiveCount": 1,
-            "neutralCount": 0,
-            "negativeCount": 1,
-            "sentiment": null
-          },
-          "relatedGameId": 1400707056,
-          "isLeadPlatform": true,
-          "releaseDate": "2024-05-27",
-          "slug": "pc"
-        },
         {
           "id": 1500000124,
           "name": "Nintendo Switch",
           "criticScoreSummary": {
-            "url": "/game/rack-and-slay/critic-reviews/?platform=nintendo-switch",
+            "url": "/game/ego-protocol-remastered/critic-reviews/?platform=nintendo-switch",
             "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
+            "score": 46,
+            "normalizedScore": 45.8333,
+            "reviewCount": 6,
+            "positiveCount": 0,
+            "neutralCount": 3,
+            "negativeCount": 3,
+            "sentiment": "Generally unfavorable"
           },
-          "relatedGameId": 1400779437,
-          "isLeadPlatform": false,
-          "releaseDate": "2024-08-19",
+          "relatedGameId": 1400588815,
+          "isLeadPlatform": true,
+          "releaseDate": "2020-02-21",
           "slug": "nintendo-switch"
         }
       ],
       "gameTaxonomy": {
         "franchises": [],
         "family": {
-          "id": 1200586366,
-          "name": "Rack and Slay"
+          "id": 1200452636,
+          "name": "Ego Protocol"
         },
         "title": {
-          "id": 1300592862,
-          "name": "Rack and Slay"
+          "id": 1300512992,
+          "name": "Ego Protocol: Remastered"
         },
         "game": {
-          "id": 1400707056,
-          "name": "Rack and Slay"
+          "id": 1400588815,
+          "name": "Ego Protocol: Remastered"
         },
         "platform": {
-          "id": 1500000019,
-          "name": "PC"
+          "id": 1500000124,
+          "name": "Nintendo Switch"
         }
       }
     },
     "mcUser": {
-      "id": "1400631616",
+      "id": "1400588815",
       "max": 10,
       "score": 0,
-      "reviewCount": 0,
+      "reviewCount": 3,
       "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
+      "neutralCount": 1,
+      "negativeCount": 2,
       "sentiment": null,
-      "url": "/game/iin/user-reviews/?platform=xbox-one"
+      "url": "/game/ego-protocol-remastered/user-reviews/?platform=nintendo-switch"
     },
     "mcUserPlatform": {
-      "id": "1400704390",
+      "id": "1400625948",
       "max": 10,
       "score": 0,
-      "reviewCount": 0,
+      "reviewCount": 2,
       "positiveCount": 0,
-      "neutralCount": 0,
+      "neutralCount": 2,
       "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/iin/user-reviews/?platform=nintendo-switch"
+      "url": "/game/long-ago-a-puzzle-tale/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
