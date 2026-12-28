@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-28T19:08:43.765Z",
-  "segundos": 55,
+  "at": "2026-12-28T20:56:05.135Z",
+  "segundos": 28,
   "contagens": {
-    "eshop": 20899,
-    "deals": 7046,
+    "eshop": 20917,
+    "deals": 7055,
     "scored": 2650,
-    "matched": 2662,
+    "matched": 2663,
     "detailed": 3197,
     "detailedV2": 3197
   },
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 211,
-  "metacriticRequests": 142,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -232,226 +232,6 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcProduct": {
-      "id": 1300727664,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "Minecraft Dungeons II",
-      "slug": "minecraft-dungeons-ii",
-      "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "A hero’s work is never done! Disorder is brewing, and the world stands before a threat unlike any other. A new danger is growing in power, ready to descend upon the land and unleash mayhem.\r\n\r\nReturn to the world of Minecraft Dungeons in an…",
-      "platform": "Xbox Series X",
-      "criticScoreSummary": {
-        "url": "/game/minecraft-dungeons-ii/critic-reviews/",
-        "max": 100,
-        "score": 75,
-        "normalizedScore": 75.0667,
-        "reviewCount": 39,
-        "positiveCount": 20,
-        "neutralCount": 17,
-        "negativeCount": 0,
-        "sentiment": "Generally favorable"
-      },
-      "releaseDate": "2026-09-29",
-      "releaseDateText": "2026-09-29",
-      "production": {
-        "companies": [
-          {
-            "id": 4000019367,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "Mojang AB",
-            "url": "/company/mojang-ab/"
-          },
-          {
-            "id": 4000025150,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "Double Eleven",
-            "url": "/company/double-eleven/"
-          },
-          {
-            "id": 4000136917,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Xbox Game Studios",
-            "url": "/company/xbox-game-studios/"
-          },
-          "… +1"
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "7-1790542927",
-          "filename": "7-1790542927.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 796,
-          "height": 450,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1790542927.jpg",
-          "mediaType": null,
-          "provider": "7"
-        },
-        {
-          "id": "7-1781632154",
-          "filename": "7-1781632154.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 363,
-          "height": 559,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1781632154.jpg",
-          "mediaType": null,
-          "provider": "7"
-        }
-      ],
-      "video": null,
-      "genres": [
-        {
-          "id": 2300719648,
-          "name": "Action RPG"
-        }
-      ],
-      "rating": "E10+",
-      "countries": [
-        "North America",
-        "Japan",
-        "Europe",
-        "… +1"
-      ],
-      "platforms": [
-        {
-          "id": 1500000128,
-          "name": "PlayStation 5",
-          "criticScoreSummary": {
-            "url": "/game/minecraft-dungeons-ii/critic-reviews/?platform=playstation-5",
-            "max": 100,
-            "score": 71,
-            "normalizedScore": 70.5,
-            "reviewCount": 6,
-            "positiveCount": 4,
-            "neutralCount": 2,
-            "negativeCount": 0,
-            "sentiment": "Mixed or average"
-          },
-          "relatedGameId": 1400899071,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-09-29",
-          "slug": "playstation-5"
-        },
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2",
-          "criticScoreSummary": {
-            "url": "/game/minecraft-dungeons-ii/critic-reviews/?platform=nintendo-switch-2",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": 3,
-            "positiveCount": 1,
-            "neutralCount": 2,
-            "negativeCount": 0,
-            "sentiment": null
-          },
-          "relatedGameId": 1400899075,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-09-29",
-          "slug": "nintendo-switch-2"
-        },
-        {
-          "id": 1500000129,
-          "name": "Xbox Series X",
-          "criticScoreSummary": {
-            "url": "/game/minecraft-dungeons-ii/critic-reviews/?platform=xbox-series-x",
-            "max": 100,
-            "score": 75,
-            "normalizedScore": 75.0667,
-            "reviewCount": 39,
-            "positiveCount": 20,
-            "neutralCount": 17,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
-          },
-          "relatedGameId": 1400899072,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-09-29",
-          "slug": "xbox-series-x"
-        },
-        "… +2"
-      ],
-      "gameTaxonomy": {
-        "franchises": [
-          {
-            "id": 1100001494,
-            "name": "Minecraft"
-          }
-        ],
-        "family": {
-          "id": 1200719648,
-          "name": "Minecraft Dungeons II"
-        },
-        "title": {
-          "id": 1300727664,
-          "name": "Minecraft Dungeons II"
-        },
-        "game": {
-          "id": 1400899072,
-          "name": "Minecraft Dungeons II"
-        },
-        "platform": {
-          "id": 1500000129,
-          "name": "Xbox Series X"
-        }
-      }
-    },
-    "mcUser": {
-      "id": "1400899072",
-      "max": 10,
-      "score": 7.5,
-      "reviewCount": 182,
-      "positiveCount": 112,
-      "neutralCount": 48,
-      "negativeCount": 22,
-      "sentiment": "Generally favorable",
-      "url": "/game/minecraft-dungeons-ii/user-reviews/?platform=xbox-series-x"
-    },
-    "mcUserPlatform": {
-      "id": "1400810548",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 2,
-      "positiveCount": 1,
-      "neutralCount": 1,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/amnesia-rebirth/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
