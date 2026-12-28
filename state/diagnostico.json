@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-28T20:56:05.135Z",
-  "segundos": 28,
+  "at": "2026-12-28T22:55:56.539Z",
+  "segundos": 46,
   "contagens": {
-    "eshop": 20917,
-    "deals": 7055,
+    "eshop": 20919,
+    "deals": 7056,
     "scored": 2650,
     "matched": 2663,
     "detailed": 3197,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 211,
-  "metacriticRequests": 6,
+  "metacriticRequests": 49,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70050000079172,
+      "title_id": 70010000079353,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 13,99",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "13.99"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-17T17:00:00Z",
+        "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000079353,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 13,99",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "13.99"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-17T17:00:00Z",
+        "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,6 +232,251 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300706321,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Avatar Legends: The Fighting Game",
+      "slug": "avatar-legends-the-fighting-game",
+      "mustPlay": false,
+      "premiereYear": 2026,
+      "description": "Avatar Legends: The Fighting Game is a fast-paced 1v1 fighter where you battle as your favorite characters from the Avatar franchise. Featuring hand-drawn 2D animation true to the series’ roots, proprietary rollback netcode, and full cross-…",
+      "platform": "PlayStation 5",
+      "criticScoreSummary": {
+        "url": "/game/avatar-legends-the-fighting-game/critic-reviews/",
+        "max": 100,
+        "score": 77,
+        "normalizedScore": 76.8889,
+        "reviewCount": 27,
+        "positiveCount": 20,
+        "neutralCount": 7,
+        "negativeCount": 0,
+        "sentiment": "Generally favorable"
+      },
+      "releaseDate": "2026-07-23",
+      "releaseDateText": "2026-07-23",
+      "production": {
+        "companies": [
+          {
+            "id": 4000255405,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Gameplay Group",
+            "url": null
+          },
+          {
+            "id": 4000003370,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "PM Studios Inc.",
+            "url": "/company/pm-studios-inc/"
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "7-1784094725",
+          "filename": "7-1784094725.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 596,
+          "height": 335,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/7/2/7-1784094725.jpg",
+          "mediaType": null,
+          "provider": "7"
+        },
+        {
+          "id": "7-1784094733",
+          "filename": "7-1784094733.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 373,
+          "height": 561,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/7/2/7-1784094733.jpg",
+          "mediaType": null,
+          "provider": "7"
+        }
+      ],
+      "video": {
+        "videoId": 10276012,
+        "slug": "avatar-legends-the-fighting-game",
+        "title": "Best EVO 2026 Trailers",
+        "videoTitle": "Best EVO 2026 Trailers",
+        "duration": 1293,
+        "providerId": null,
+        "type": null,
+        "contentType": null,
+        "contentTypeId": 0,
+        "url": null,
+        "description": null,
+        "originalAirDate": "2026-06-28T22:13:20.000+00:00",
+        "displayDatePublished": {
+          "date": "2026-06-28T22:13:20.000+00:00",
+          "timezone": null
+        },
+        "seasonNumber": null,
+        "episodeNumber": null,
+        "images": [],
+        "jwPlayerId": "vyizf4m8",
+        "manifestUrl": "https://cdn.jwplayer.com/manifests/vyizf4m8.m3u8",
+        "embedUrl": "https://cdn.jwplayer.com/players/vyizf4m8.html",
+        "posterImages": [
+          {
+            "width": 720,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/djb1ulkv-720.jpg"
+          },
+          {
+            "width": 1280,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/djb1ulkv-1280.jpg"
+          }
+        ]
+      },
+      "genres": [
+        {
+          "id": 2300698415,
+          "name": "2D Fighting"
+        }
+      ],
+      "rating": "T",
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe",
+        "… +1"
+      ],
+      "platforms": [
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/avatar-legends-the-fighting-game/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": 80,
+            "normalizedScore": 79.6154,
+            "reviewCount": 13,
+            "positiveCount": 8,
+            "neutralCount": 3,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400867427,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-07-23",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000128,
+          "name": "PlayStation 5",
+          "criticScoreSummary": {
+            "url": "/game/avatar-legends-the-fighting-game/critic-reviews/?platform=playstation-5",
+            "max": 100,
+            "score": 77,
+            "normalizedScore": 76.8889,
+            "reviewCount": 27,
+            "positiveCount": 20,
+            "neutralCount": 7,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400867425,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-07-23",
+          "slug": "playstation-5"
+        },
+        {
+          "id": 1500000129,
+          "name": "Xbox Series X",
+          "criticScoreSummary": {
+            "url": "/game/avatar-legends-the-fighting-game/critic-reviews/?platform=xbox-series-x",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400867426,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-09-03",
+          "slug": "xbox-series-x"
+        },
+        "… +2"
+      ],
+      "gameTaxonomy": {
+        "franchises": [
+          {
+            "id": 1100001095,
+            "name": "Avatar: The Last Airbender"
+          }
+        ],
+        "family": {
+          "id": 1200698415,
+          "name": "Avatar Legends: The Fighting Game"
+        },
+        "title": {
+          "id": 1300706321,
+          "name": "Avatar Legends: The Fighting Game"
+        },
+        "game": {
+          "id": 1400867425,
+          "name": "Avatar Legends: The Fighting Game"
+        },
+        "platform": {
+          "id": 1500000128,
+          "name": "PlayStation 5"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400846988",
+      "max": 10,
+      "score": 5.1,
+      "reviewCount": 50,
+      "positiveCount": 16,
+      "neutralCount": 14,
+      "negativeCount": 20,
+      "sentiment": "Mixed or average",
+      "url": "/game/my-hero-academia-alls-justice/user-reviews/?platform=playstation-5"
+    },
+    "mcUserPlatform": {
+      "id": "1400967453",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 2,
+      "positiveCount": 2,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/the-outlast-trials/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
