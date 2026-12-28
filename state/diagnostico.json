@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-28T01:29:00.956Z",
-  "segundos": 33,
+  "at": "2026-12-28T03:03:27.997Z",
+  "segundos": 26,
   "contagens": {
-    "eshop": 20845,
+    "eshop": 20844,
     "deals": 7067,
     "scored": 2650,
     "matched": 2626,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 208,
-  "metacriticRequests": 73,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000079353,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 13,99",
-        "currency": "BRL",
-        "raw_value": "13.99"
-      },
-      "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-17T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000079353,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 13,99",
-        "currency": "BRL",
-        "raw_value": "13.99"
-      },
-      "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-17T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,173 +232,6 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcProduct": {
-      "id": 1300512992,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "Ego Protocol: Remastered",
-      "slug": "ego-protocol-remastered",
-      "mustPlay": false,
-      "premiereYear": 2020,
-      "description": "Ego Protocol: Remastered is a mix of classic platformer and logical game with retro, handmade graphics. Be smart and quick, solve puzzles and avoid traps! Guide your robot safely!",
-      "platform": "Nintendo Switch",
-      "criticScoreSummary": {
-        "url": "/game/ego-protocol-remastered/critic-reviews/",
-        "max": 100,
-        "score": 46,
-        "normalizedScore": 45.8333,
-        "reviewCount": 6,
-        "positiveCount": 0,
-        "neutralCount": 3,
-        "negativeCount": 3,
-        "sentiment": "Generally unfavorable"
-      },
-      "releaseDate": "2020-02-21",
-      "releaseDateText": "2020-02-21",
-      "production": {
-        "companies": [
-          {
-            "id": 4000139923,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "No Gravity Games",
-            "url": "/company/no-gravity-games/"
-          },
-          {
-            "id": 4000139923,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "No Gravity Games",
-            "url": "/company/no-gravity-games/"
-          }
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "6-1-742838-52",
-          "filename": "6-1-742838-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 300,
-          "height": 287,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-742838-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        },
-        {
-          "id": "6-1-742838-52",
-          "filename": "6-1-742838-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 300,
-          "height": 287,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-742838-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        }
-      ],
-      "video": null,
-      "genres": [
-        {
-          "id": 2300452636,
-          "name": "Action Puzzle"
-        }
-      ],
-      "rating": "E",
-      "countries": [
-        "North America",
-        "Europe",
-        "Asia"
-      ],
-      "platforms": [
-        {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
-          "criticScoreSummary": {
-            "url": "/game/ego-protocol-remastered/critic-reviews/?platform=nintendo-switch",
-            "max": 100,
-            "score": 46,
-            "normalizedScore": 45.8333,
-            "reviewCount": 6,
-            "positiveCount": 0,
-            "neutralCount": 3,
-            "negativeCount": 3,
-            "sentiment": "Generally unfavorable"
-          },
-          "relatedGameId": 1400588815,
-          "isLeadPlatform": true,
-          "releaseDate": "2020-02-21",
-          "slug": "nintendo-switch"
-        }
-      ],
-      "gameTaxonomy": {
-        "franchises": [],
-        "family": {
-          "id": 1200452636,
-          "name": "Ego Protocol"
-        },
-        "title": {
-          "id": 1300512992,
-          "name": "Ego Protocol: Remastered"
-        },
-        "game": {
-          "id": 1400588815,
-          "name": "Ego Protocol: Remastered"
-        },
-        "platform": {
-          "id": 1500000124,
-          "name": "Nintendo Switch"
-        }
-      }
-    },
-    "mcUser": {
-      "id": "1400588815",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 3,
-      "positiveCount": 0,
-      "neutralCount": 1,
-      "negativeCount": 2,
-      "sentiment": null,
-      "url": "/game/ego-protocol-remastered/user-reviews/?platform=nintendo-switch"
-    },
-    "mcUserPlatform": {
-      "id": "1400625948",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 2,
-      "positiveCount": 0,
-      "neutralCount": 2,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/long-ago-a-puzzle-tale/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
