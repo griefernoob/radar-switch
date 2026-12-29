@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-29T07:38:49.305Z",
-  "segundos": 28,
+  "at": "2026-12-29T09:11:37.334Z",
+  "segundos": 29,
   "contagens": {
-    "eshop": 20911,
-    "deals": 7052,
+    "eshop": 20918,
+    "deals": 7008,
     "scored": 2650,
-    "matched": 2661,
+    "matched": 2663,
     "detailed": 3197,
     "detailedV2": 3197
   },
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 211,
-  "metacriticRequests": 6,
+  "metacriticRequests": 9,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -232,12 +232,218 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300700200,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Dot Connect",
+      "slug": "dot-connect",
+      "mustPlay": false,
+      "premiereYear": 2025,
+      "description": "Get ready to dive into a world of logic and flow with Dot Connect, a modern puzzle game designed to challenge your brain and keep you entertained for hours!\r\n\r\nConnect the dots, avoid obstacles, and fill the grid in over 1280 hand-crafted l…",
+      "platform": "PlayStation 5",
+      "criticScoreSummary": {
+        "url": "/game/dot-connect/critic-reviews/",
+        "max": 100,
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": null,
+        "positiveCount": null,
+        "neutralCount": null,
+        "negativeCount": null,
+        "sentiment": null
+      },
+      "releaseDate": "2025-08-23",
+      "releaseDateText": "2025-08-23",
+      "production": {
+        "companies": [
+          {
+            "id": 4000163359,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Gametry",
+            "url": null
+          },
+          {
+            "id": 4000163359,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Gametry",
+            "url": null
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "6-1-1155680-52",
+          "filename": "6-1-1155680-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 1024,
+          "height": 1024,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-1155680-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "6-1-1155680-52",
+          "filename": "6-1-1155680-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 1024,
+          "height": 1024,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-1155680-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        }
+      ],
+      "video": null,
+      "genres": [
+        {
+          "id": 2300692339,
+          "name": "Puzzle"
+        }
+      ],
+      "rating": "E",
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe",
+        "… +1"
+      ],
+      "platforms": [
+        {
+          "id": 1500000128,
+          "name": "PlayStation 5",
+          "criticScoreSummary": {
+            "url": "/game/dot-connect/critic-reviews/?platform=playstation-5",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400858380,
+          "isLeadPlatform": true,
+          "releaseDate": "2025-08-23",
+          "slug": "playstation-5"
+        },
+        {
+          "id": 1500000120,
+          "name": "PlayStation 4",
+          "criticScoreSummary": {
+            "url": "/game/dot-connect/critic-reviews/?platform=playstation-4",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400858389,
+          "isLeadPlatform": false,
+          "releaseDate": "2025-08-23",
+          "slug": "playstation-4"
+        },
+        {
+          "id": 1500000124,
+          "name": "Nintendo Switch",
+          "criticScoreSummary": {
+            "url": "/game/dot-connect/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400861883,
+          "isLeadPlatform": false,
+          "releaseDate": "2025-09-12",
+          "slug": "nintendo-switch"
+        }
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200692339,
+          "name": "Dot Connect"
+        },
+        "title": {
+          "id": 1300700200,
+          "name": "Dot Connect"
+        },
+        "game": {
+          "id": 1400858380,
+          "name": "Dot Connect"
+        },
+        "platform": {
+          "id": 1500000128,
+          "name": "PlayStation 5"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400858380",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/dot-connect/user-reviews/?platform=playstation-5"
+    },
+    "mcUserPlatform": {
+      "id": "1400861883",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/dot-connect/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 747,
-    "depois": 740,
+    "antes": 745,
+    "depois": 738,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
