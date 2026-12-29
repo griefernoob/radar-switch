@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-29T11:03:10.689Z",
-  "segundos": 25,
+  "at": "2026-12-29T13:17:51.066Z",
+  "segundos": 31,
   "contagens": {
-    "eshop": 20917,
-    "deals": 7036,
+    "eshop": 20923,
+    "deals": 7040,
     "scored": 2650,
-    "matched": 2661,
+    "matched": 2663,
     "detailed": 3197,
     "detailedV2": 3197
   },
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 211,
-  "metacriticRequests": 11,
+  "metacriticRequests": 10,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,18 +186,18 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000079353,
+      "title_id": 70010000117219,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 13,99",
+        "amount": "R$ 15,99",
         "currency": "BRL",
-        "raw_value": "13.99"
+        "raw_value": "15.99"
       },
       "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-12-17T17:00:00Z",
+        "start_datetime": "2026-12-10T17:00:00Z",
         "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
@@ -210,18 +210,18 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000079353,
+      "title_id": 70010000117219,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 13,99",
+        "amount": "R$ 15,99",
         "currency": "BRL",
-        "raw_value": "13.99"
+        "raw_value": "15.99"
       },
       "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-12-17T17:00:00Z",
+        "start_datetime": "2026-12-10T17:00:00Z",
         "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
@@ -234,78 +234,52 @@
       }
     },
     "mcProduct": {
-      "id": 1300588447,
+      "id": 1300609127,
       "type": "game-title",
       "typeId": 13,
-      "title": "Professor Layton and the New World of Steam",
-      "slug": "professor-layton-and-the-new-world-of-steam",
+      "title": "Vivid World",
+      "slug": "vivid-world",
       "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "This game depicts the world one year after the events of \"Professor Layton and the Unwound Future\". The story takes place in Steam Bison, America. There, the power of highly advanced steam engines has ushered in a new world, greatly surpass…",
-      "platform": "Nintendo Switch 2",
+      "premiereYear": 2025,
+      "description": "A follow-up to the hit game Vivid Knight, Vivid World is a completely new party-building, roguelike strategy game! Our story takes place in the Underworld, a land ruled by demons. Utilize and master our protagonist, Lemuria's new Jewel Magi…",
+      "platform": "PC",
       "criticScoreSummary": {
-        "url": "/game/professor-layton-and-the-new-world-of-steam/critic-reviews/",
+        "url": "/game/vivid-world/critic-reviews/",
         "max": 100,
-        "score": 74,
-        "normalizedScore": 73.6364,
-        "reviewCount": 10,
-        "positiveCount": 5,
-        "neutralCount": 4,
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": 3,
+        "positiveCount": 2,
+        "neutralCount": 1,
         "negativeCount": 0,
-        "sentiment": "Mixed or average"
+        "sentiment": null
       },
-      "releaseDate": "2026-12-10",
-      "releaseDateText": "2026-12-10",
+      "releaseDate": "2025-11-05",
+      "releaseDateText": "2025-11-05",
       "production": {
         "companies": [
           {
-            "id": 4000000511,
+            "id": 4000169205,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Level 5",
-            "url": "/company/level-5/"
+            "name": "Asobism",
+            "url": null
           },
           {
-            "id": 4000000511,
+            "id": 4000169205,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Level 5",
-            "url": "/company/level-5/"
+            "name": "Asobism",
+            "url": null
           }
         ],
         "officialSite": null,
-        "crew": [
-          {
-            "id": 3007242611,
-            "name": "Mio Imada",
-            "roles": [
-              "Cast: Luke Triton"
-            ],
-            "slug": "mio-imada"
-          },
-          {
-            "id": 3003305911,
-            "name": "Shinya Kote",
-            "roles": [
-              "Cast: Bolt Allinston"
-            ],
-            "slug": "shinya-kote"
-          },
-          {
-            "id": 3000960033,
-            "name": "Akio Ôtsuka",
-            "roles": [
-              "Cast: Falcon"
-            ],
-            "slug": "akio-otsuka"
-          },
-          "… +25"
-        ]
+        "crew": []
       },
       "images": [
         {
-          "id": "7-1796191993",
-          "filename": "7-1796191993.jpg",
+          "id": "6-1-965828-52",
+          "filename": "6-1-965828-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -318,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 795,
-          "height": 446,
+          "width": 460,
+          "height": 215,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1796191993.jpg",
+          "bucketPath": "/provider/6/12/6-1-965828-52.jpg",
           "mediaType": null,
-          "provider": "7"
+          "provider": "6"
         },
         {
-          "id": "7-1796192000",
-          "filename": "7-1796192000.jpg",
+          "id": "6-1-965828-52",
+          "filename": "6-1-965828-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -341,68 +315,52 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 398,
-          "height": 559,
+          "width": 460,
+          "height": 215,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1796192000.jpg",
+          "bucketPath": "/provider/6/12/6-1-965828-52.jpg",
           "mediaType": null,
-          "provider": "7"
+          "provider": "6"
         }
       ],
-      "video": {
-        "videoId": 9125545,
-        "slug": "professor-layton-and-the-new-world-of-steam",
-        "title": "Professor Layton and the New World of Steam - Trailer",
-        "videoTitle": "Professor Layton and the New World of Steam - Trailer",
-        "duration": 174,
-        "providerId": null,
-        "type": null,
-        "contentType": null,
-        "contentTypeId": 0,
-        "url": null,
-        "description": null,
-        "originalAirDate": "2024-09-24T06:55:00.000+00:00",
-        "displayDatePublished": {
-          "date": "2024-09-24T06:55:00.000+00:00",
-          "timezone": null
-        },
-        "seasonNumber": null,
-        "episodeNumber": null,
-        "images": [],
-        "jwPlayerId": "ohVsoF65",
-        "manifestUrl": "https://cdn.jwplayer.com/manifests/ohVsoF65.m3u8",
-        "embedUrl": "https://cdn.jwplayer.com/players/ohVsoF65.html",
-        "posterImages": [
-          {
-            "width": 720,
-            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/0w3ogonr-720.jpg"
-          },
-          {
-            "width": 1280,
-            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/0w3ogonr-1280.jpg"
-          }
-        ]
-      },
+      "video": null,
       "genres": [
         {
-          "id": 2300581997,
-          "name": "Adventure"
+          "id": 2300602513,
+          "name": "Real-Time Strategy"
         }
       ],
-      "rating": "E10+",
+      "rating": null,
       "countries": [
         "North America",
-        "Japan",
-        "Europe",
-        "… +1"
+        "Japan"
       ],
       "platforms": [
         {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
+          "id": 1500000019,
+          "name": "PC",
           "criticScoreSummary": {
-            "url": "/game/professor-layton-and-the-new-world-of-steam/critic-reviews/?platform=nintendo-switch",
+            "url": "/game/vivid-world/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": 3,
+            "positiveCount": 2,
+            "neutralCount": 1,
+            "negativeCount": 0,
+            "sentiment": null
+          },
+          "relatedGameId": 1400730078,
+          "isLeadPlatform": true,
+          "releaseDate": "2025-11-05",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000154,
+          "name": "Nintendo Switch 2",
+          "criticScoreSummary": {
+            "url": "/game/vivid-world/critic-reviews/?platform=nintendo-switch-2",
             "max": 100,
             "score": null,
             "normalizedScore": null,
@@ -412,103 +370,83 @@
             "negativeCount": null,
             "sentiment": null
           },
-          "relatedGameId": 1400700416,
+          "relatedGameId": 1400982189,
           "isLeadPlatform": false,
-          "releaseDate": "2026-12-10",
-          "slug": "nintendo-switch"
-        },
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2",
-          "criticScoreSummary": {
-            "url": "/game/professor-layton-and-the-new-world-of-steam/critic-reviews/?platform=nintendo-switch-2",
-            "max": 100,
-            "score": 74,
-            "normalizedScore": 73.6364,
-            "reviewCount": 10,
-            "positiveCount": 5,
-            "neutralCount": 4,
-            "negativeCount": 0,
-            "sentiment": "Mixed or average"
-          },
-          "relatedGameId": 1400828421,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-12-10",
+          "releaseDate": "2026-12-28",
           "slug": "nintendo-switch-2"
         },
         {
-          "id": 1500000128,
-          "name": "PlayStation 5",
+          "id": 1500000124,
+          "name": "Nintendo Switch",
           "criticScoreSummary": {
-            "url": "/game/professor-layton-and-the-new-world-of-steam/critic-reviews/?platform=playstation-5",
+            "url": "/game/vivid-world/critic-reviews/?platform=nintendo-switch",
             "max": 100,
-            "score": 77,
-            "normalizedScore": 76.75,
-            "reviewCount": 4,
-            "positiveCount": 2,
-            "neutralCount": 2,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
           },
-          "relatedGameId": 1400904454,
+          "relatedGameId": 1400982190,
           "isLeadPlatform": false,
-          "releaseDate": "2026-12-10",
-          "slug": "playstation-5"
-        },
-        "… +1"
+          "releaseDate": "2026-12-28",
+          "slug": "nintendo-switch"
+        }
       ],
       "gameTaxonomy": {
         "franchises": [
           {
-            "id": 1100001141,
-            "name": "Professor Layton"
+            "id": 1100012937,
+            "name": "Vivid Knight"
           }
         ],
         "family": {
-          "id": 1200581997,
-          "name": "Professor Layton and the New World of Steam"
+          "id": 1200602513,
+          "name": "Vivid World"
         },
         "title": {
-          "id": 1300588447,
-          "name": "Professor Layton and the New World of Steam"
+          "id": 1300609127,
+          "name": "Vivid World"
         },
         "game": {
-          "id": 1400828421,
-          "name": "Professor Layton and the New World of Steam"
+          "id": 1400730078,
+          "name": "Vivid World"
         },
         "platform": {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2"
+          "id": 1500000019,
+          "name": "PC"
         }
       }
     },
     "mcUser": {
-      "id": "1400828421",
+      "id": "1400730078",
       "max": 10,
-      "score": 6.8,
-      "reviewCount": 103,
-      "positiveCount": 62,
-      "neutralCount": 18,
-      "negativeCount": 23,
-      "sentiment": "Mixed or average",
-      "url": "/game/professor-layton-and-the-new-world-of-steam/user-reviews/?platform=nintendo-switch-2"
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/vivid-world/user-reviews/?platform=pc"
     },
     "mcUserPlatform": {
-      "id": "1400700416",
+      "id": "1400982190",
       "max": 10,
-      "score": 7.8,
-      "reviewCount": 49,
-      "positiveCount": 36,
-      "neutralCount": 6,
-      "negativeCount": 7,
-      "sentiment": "Generally favorable",
-      "url": "/game/professor-layton-and-the-new-world-of-steam/user-reviews/?platform=nintendo-switch"
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/vivid-world/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 746,
-    "depois": 739,
+    "antes": 745,
+    "depois": 738,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
