@@ -1,21 +1,22 @@
 {
-  "at": "2026-12-28T22:55:56.539Z",
-  "segundos": 46,
+  "at": "2026-12-29T02:04:51.354Z",
+  "segundos": 107,
   "contagens": {
-    "eshop": 20919,
-    "deals": 7056,
+    "eshop": 20915,
+    "deals": 7054,
     "scored": 2650,
-    "matched": 2663,
+    "matched": 2662,
     "detailed": 3197,
     "detailedV2": 3197
   },
   "fontes": {
     "eshop": "ok",
+    "eua": "ok",
     "precos": "ok",
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
-  "algoliaRequests": 211,
-  "metacriticRequests": 49,
+  "algoliaRequests": 861,
+  "metacriticRequests": 79,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +187,12 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000079353,
+      "title_id": 70010000054630,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 13,99",
+        "amount": "R$ 0,00",
         "currency": "BRL",
-        "raw_value": "13.99"
-      },
-      "discount_price": {
-        "amount": "R$ 11,99",
-        "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-17T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "raw_value": "0"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +204,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000079353,
+      "title_id": 70010000087046,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 13,99",
+        "amount": "R$ 14,99",
         "currency": "BRL",
-        "raw_value": "13.99"
+        "raw_value": "14.99"
       },
       "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
         "start_datetime": "2026-12-17T17:00:00Z",
-        "end_datetime": "2027-01-08T07:59:59Z"
+        "end_datetime": "2027-01-16T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -233,44 +227,127 @@
         "gift_rate": "0"
       }
     },
-    "mcProduct": {
-      "id": 1300706321,
+    "mcFinderKeys": [
+      "id",
+      "totalResults",
+      "items",
+      "… +2"
+    ],
+    "mcFinderItem": {
+      "id": 1300679027,
       "type": "game-title",
       "typeId": 13,
-      "title": "Avatar Legends: The Fighting Game",
-      "slug": "avatar-legends-the-fighting-game",
+      "title": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
+      "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo",
+      "premiereYear": 2025,
+      "releaseDate": "2025-06-05",
+      "rating": "E10+",
+      "rank": 1,
+      "seoUrl": null,
+      "image": {
+        "id": null,
+        "filename": "7-1749776519.jpg",
+        "dateCreated": {
+          "date": null,
+          "timezone": null
+        },
+        "alt": null,
+        "credits": null,
+        "path": null,
+        "cropGravity": null,
+        "crop": null,
+        "caption": null,
+        "typeName": null,
+        "imageUrl": null,
+        "width": 426,
+        "height": 617,
+        "sType": null,
+        "bucketType": "catalog",
+        "bucketPath": "/provider/7/2/7-1749776519.jpg",
+        "mediaType": null,
+        "provider": null
+      },
+      "criticScoreSummary": {
+        "url": "/game/the-legend-of-zelda-tears-of-the-kingdom-nintendo/critic-reviews/",
+        "max": 100,
+        "score": 95,
+        "reviewCount": 18,
+        "positiveCount": 18,
+        "neutralCount": 0,
+        "negativeCount": 0,
+        "sentiment": "Universal acclaim"
+      },
+      "genres": [
+        {
+          "id": null,
+          "name": "Open-World Action"
+        }
+      ],
+      "numberOfSeasons": 0,
+      "season": null,
+      "network": null,
+      "platforms": [
+        {
+          "id": 1500000154,
+          "name": "Nintendo Switch 2"
+        }
+      ],
+      "inTheaters": false,
+      "description": "Upgrade your adventures in Hyrule on the Nintendo Switch 2 system! Jump back into the Legend of Zelda: Breath of the Wild and The Legend of Zelda: Tears of the Kingdom games, now with enhanced resolution, increased frame rates, HDR support,…",
+      "duration": 0,
+      "streamingDates": {
+        "videoClosestPastAvailableDate": null,
+        "videoClosestFutureAvailableDate": null,
+        "videoClosestPastExpiryDate": null,
+        "videoClosestFutureExpiryDate": null,
+        "videoClosestPastAvailableNetworkId": null,
+        "videoClosestFutureAvailableNetworkId": null,
+        "videoClosestPastExpiryNetworkId": null,
+        "videoClosestFutureExpiryNetworkId": null,
+        "networkStreamingDates": null
+      },
+      "userScore": {
+        "score": 8.7
+      }
+    },
+    "mcProduct": {
+      "id": 1300738613,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "SOMBRAS: negative frames",
+      "slug": "sombras-negative-frames",
       "mustPlay": false,
       "premiereYear": 2026,
-      "description": "Avatar Legends: The Fighting Game is a fast-paced 1v1 fighter where you battle as your favorite characters from the Avatar franchise. Featuring hand-drawn 2D animation true to the series’ roots, proprietary rollback netcode, and full cross-…",
-      "platform": "PlayStation 5",
+      "description": "Shiomi Alterio, a Japanese-Spanish photography student, lives with her father in a quaint Japanese town after her parents’ recent divorce, far from the life in Europe she was forced to leave behind.\r\n\r\nOne night, Shiomi is engulfed by a dar…",
+      "platform": "PC",
       "criticScoreSummary": {
-        "url": "/game/avatar-legends-the-fighting-game/critic-reviews/",
+        "url": "/game/sombras-negative-frames/critic-reviews/",
         "max": 100,
-        "score": 77,
-        "normalizedScore": 76.8889,
-        "reviewCount": 27,
-        "positiveCount": 20,
-        "neutralCount": 7,
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": 2,
+        "positiveCount": 0,
+        "neutralCount": 2,
         "negativeCount": 0,
-        "sentiment": "Generally favorable"
+        "sentiment": null
       },
-      "releaseDate": "2026-07-23",
-      "releaseDateText": "2026-07-23",
+      "releaseDate": "2026-12-03",
+      "releaseDateText": "2026-12-03",
       "production": {
         "companies": [
           {
-            "id": 4000255405,
+            "id": 4000173773,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Gameplay Group",
+            "name": "Maboroshi Artworks",
             "url": null
           },
           {
-            "id": 4000003370,
+            "id": 4000192103,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "PM Studios Inc.",
-            "url": "/company/pm-studios-inc/"
+            "name": "Entalto Publishing",
+            "url": null
           }
         ],
         "officialSite": null,
@@ -278,8 +355,8 @@
       },
       "images": [
         {
-          "id": "7-1784094725",
-          "filename": "7-1784094725.jpg",
+          "id": "6-1-1238876-52",
+          "filename": "6-1-1238876-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -292,17 +369,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 596,
-          "height": 335,
+          "width": 460,
+          "height": 215,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1784094725.jpg",
+          "bucketPath": "/provider/6/12/6-1-1238876-52.jpg",
           "mediaType": null,
-          "provider": "7"
+          "provider": "6"
         },
         {
-          "id": "7-1784094733",
-          "filename": "7-1784094733.jpg",
+          "id": "6-1-1238876-52",
+          "filename": "6-1-1238876-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -315,56 +392,23 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 373,
-          "height": 561,
+          "width": 460,
+          "height": 215,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1784094733.jpg",
+          "bucketPath": "/provider/6/12/6-1-1238876-52.jpg",
           "mediaType": null,
-          "provider": "7"
+          "provider": "6"
         }
       ],
-      "video": {
-        "videoId": 10276012,
-        "slug": "avatar-legends-the-fighting-game",
-        "title": "Best EVO 2026 Trailers",
-        "videoTitle": "Best EVO 2026 Trailers",
-        "duration": 1293,
-        "providerId": null,
-        "type": null,
-        "contentType": null,
-        "contentTypeId": 0,
-        "url": null,
-        "description": null,
-        "originalAirDate": "2026-06-28T22:13:20.000+00:00",
-        "displayDatePublished": {
-          "date": "2026-06-28T22:13:20.000+00:00",
-          "timezone": null
-        },
-        "seasonNumber": null,
-        "episodeNumber": null,
-        "images": [],
-        "jwPlayerId": "vyizf4m8",
-        "manifestUrl": "https://cdn.jwplayer.com/manifests/vyizf4m8.m3u8",
-        "embedUrl": "https://cdn.jwplayer.com/players/vyizf4m8.html",
-        "posterImages": [
-          {
-            "width": 720,
-            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/djb1ulkv-720.jpg"
-          },
-          {
-            "width": 1280,
-            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/djb1ulkv-1280.jpg"
-          }
-        ]
-      },
+      "video": null,
       "genres": [
         {
-          "id": 2300698415,
-          "name": "2D Fighting"
+          "id": 2300730569,
+          "name": "First-Person Adventure"
         }
       ],
-      "rating": "T",
+      "rating": null,
       "countries": [
         "North America",
         "Japan",
@@ -376,45 +420,26 @@
           "id": 1500000019,
           "name": "PC",
           "criticScoreSummary": {
-            "url": "/game/avatar-legends-the-fighting-game/critic-reviews/?platform=pc",
+            "url": "/game/sombras-negative-frames/critic-reviews/?platform=pc",
             "max": 100,
-            "score": 80,
-            "normalizedScore": 79.6154,
-            "reviewCount": 13,
-            "positiveCount": 8,
-            "neutralCount": 3,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": 2,
+            "positiveCount": 0,
+            "neutralCount": 2,
             "negativeCount": 0,
-            "sentiment": "Generally favorable"
+            "sentiment": null
           },
-          "relatedGameId": 1400867427,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-07-23",
-          "slug": "pc"
-        },
-        {
-          "id": 1500000128,
-          "name": "PlayStation 5",
-          "criticScoreSummary": {
-            "url": "/game/avatar-legends-the-fighting-game/critic-reviews/?platform=playstation-5",
-            "max": 100,
-            "score": 77,
-            "normalizedScore": 76.8889,
-            "reviewCount": 27,
-            "positiveCount": 20,
-            "neutralCount": 7,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
-          },
-          "relatedGameId": 1400867425,
+          "relatedGameId": 1400914481,
           "isLeadPlatform": true,
-          "releaseDate": "2026-07-23",
-          "slug": "playstation-5"
+          "releaseDate": "2026-12-03",
+          "slug": "pc"
         },
         {
           "id": 1500000129,
           "name": "Xbox Series X",
           "criticScoreSummary": {
-            "url": "/game/avatar-legends-the-fighting-game/critic-reviews/?platform=xbox-series-x",
+            "url": "/game/sombras-negative-frames/critic-reviews/?platform=xbox-series-x",
             "max": 100,
             "score": null,
             "normalizedScore": null,
@@ -424,59 +449,73 @@
             "negativeCount": null,
             "sentiment": null
           },
-          "relatedGameId": 1400867426,
+          "relatedGameId": 1400914650,
           "isLeadPlatform": false,
-          "releaseDate": "2026-09-03",
+          "releaseDate": "2026-12-03",
           "slug": "xbox-series-x"
         },
-        "… +2"
+        {
+          "id": 1500000128,
+          "name": "PlayStation 5",
+          "criticScoreSummary": {
+            "url": "/game/sombras-negative-frames/critic-reviews/?platform=playstation-5",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400914649,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-12-03",
+          "slug": "playstation-5"
+        },
+        "… +1"
       ],
       "gameTaxonomy": {
-        "franchises": [
-          {
-            "id": 1100001095,
-            "name": "Avatar: The Last Airbender"
-          }
-        ],
+        "franchises": [],
         "family": {
-          "id": 1200698415,
-          "name": "Avatar Legends: The Fighting Game"
+          "id": 1200730569,
+          "name": "SOMBRAS: negative frames"
         },
         "title": {
-          "id": 1300706321,
-          "name": "Avatar Legends: The Fighting Game"
+          "id": 1300738613,
+          "name": "SOMBRAS: negative frames"
         },
         "game": {
-          "id": 1400867425,
-          "name": "Avatar Legends: The Fighting Game"
+          "id": 1400914481,
+          "name": "SOMBRAS: negative frames"
         },
         "platform": {
-          "id": 1500000128,
-          "name": "PlayStation 5"
+          "id": 1500000019,
+          "name": "PC"
         }
       }
     },
     "mcUser": {
-      "id": "1400846988",
-      "max": 10,
-      "score": 5.1,
-      "reviewCount": 50,
-      "positiveCount": 16,
-      "neutralCount": 14,
-      "negativeCount": 20,
-      "sentiment": "Mixed or average",
-      "url": "/game/my-hero-academia-alls-justice/user-reviews/?platform=playstation-5"
-    },
-    "mcUserPlatform": {
-      "id": "1400967453",
+      "id": "1400530007",
       "max": 10,
       "score": 0,
-      "reviewCount": 2,
-      "positiveCount": 2,
+      "reviewCount": 0,
+      "positiveCount": 0,
       "neutralCount": 0,
       "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/the-outlast-trials/user-reviews/?platform=nintendo-switch-2"
+      "url": "/game/fantasy-of-eden/user-reviews/?platform=pc"
+    },
+    "mcUserPlatform": {
+      "id": "1400914651",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 1,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 1,
+      "sentiment": null,
+      "url": "/game/sombras-negative-frames/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
@@ -484,7 +523,7 @@
     "antes": 745,
     "depois": 738,
     "eua": {
-      "conferidos": 0,
+      "conferidos": 562,
       "aVenda": 0
     },
     "dlc": 7
