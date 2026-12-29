@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-29T06:00:27.210Z",
-  "segundos": 32,
+  "at": "2026-12-29T07:38:49.305Z",
+  "segundos": 28,
   "contagens": {
-    "eshop": 20916,
-    "deals": 7053,
+    "eshop": 20911,
+    "deals": 7052,
     "scored": 2650,
-    "matched": 2662,
+    "matched": 2661,
     "detailed": 3197,
     "detailedV2": 3197
   },
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 211,
-  "metacriticRequests": 21,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -232,197 +232,12 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcProduct": {
-      "id": 1300657120,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "A Night Duty",
-      "slug": "a-night-duty",
-      "mustPlay": false,
-      "premiereYear": 2024,
-      "description": "Your duty as a South Korean army officer just began. You must check out mysterious anomalies to finish this endless night.\r\n",
-      "platform": "PC",
-      "criticScoreSummary": {
-        "url": "/game/a-night-duty/critic-reviews/",
-        "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": null,
-        "positiveCount": null,
-        "neutralCount": null,
-        "negativeCount": null,
-        "sentiment": null
-      },
-      "releaseDate": "2024-11-22",
-      "releaseDateText": "2024-11-22",
-      "production": {
-        "companies": [
-          {
-            "id": 4000226093,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "Achimphang Studio",
-            "url": null
-          },
-          {
-            "id": 4000226093,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Achimphang Studio",
-            "url": null
-          }
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "7-1783653984",
-          "filename": "7-1783653984.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 460,
-          "height": 215,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1783653984.jpg",
-          "mediaType": null,
-          "provider": "7"
-        },
-        {
-          "id": "6-1-1068215-52",
-          "filename": "6-1-1068215-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 460,
-          "height": 215,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1068215-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        }
-      ],
-      "video": null,
-      "genres": [
-        {
-          "id": 2300649462,
-          "name": "First-Person Adventure"
-        }
-      ],
-      "rating": null,
-      "countries": [
-        "North America",
-        "Japan"
-      ],
-      "platforms": [
-        {
-          "id": 1500000019,
-          "name": "PC",
-          "criticScoreSummary": {
-            "url": "/game/a-night-duty/critic-reviews/?platform=pc",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400798547,
-          "isLeadPlatform": true,
-          "releaseDate": "2024-11-22",
-          "slug": "pc"
-        },
-        {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
-          "criticScoreSummary": {
-            "url": "/game/a-night-duty/critic-reviews/?platform=nintendo-switch",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400978180,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-12-18",
-          "slug": "nintendo-switch"
-        }
-      ],
-      "gameTaxonomy": {
-        "franchises": [],
-        "family": {
-          "id": 1200649462,
-          "name": "A Night Duty"
-        },
-        "title": {
-          "id": 1300657120,
-          "name": "A Night Duty"
-        },
-        "game": {
-          "id": 1400798547,
-          "name": "A Night Duty"
-        },
-        "platform": {
-          "id": 1500000019,
-          "name": "PC"
-        }
-      }
-    },
-    "mcUser": {
-      "id": "1400798547",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/a-night-duty/user-reviews/?platform=pc"
-    },
-    "mcUserPlatform": {
-      "id": "1400981937",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/the-precinct/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 746,
-    "depois": 739,
+    "antes": 747,
+    "depois": 740,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
