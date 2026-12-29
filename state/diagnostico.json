@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-29T17:03:10.946Z",
-  "segundos": 27,
+  "at": "2026-12-29T19:12:40.928Z",
+  "segundos": 56,
   "contagens": {
     "eshop": 20923,
-    "deals": 7038,
+    "deals": 7040,
     "scored": 2650,
     "matched": 2663,
     "detailed": 3197,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 211,
-  "metacriticRequests": 6,
+  "metacriticRequests": 112,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70050000079172,
+      "title_id": 70010000079353,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 13,99",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "13.99"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-17T17:00:00Z",
+        "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000079353,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 13,99",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "13.99"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-17T17:00:00Z",
+        "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,6 +232,213 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300525660,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Gecko Gods",
+      "slug": "gecko-gods",
+      "mustPlay": false,
+      "premiereYear": 2026,
+      "description": "The Gecko Gods is a chill puzzle platformer about a tiny gecko exploring a mysterious island while on a mission to save their friend. With unique, immersive gameplay that allows you to climb anything, solve ancient contraptions, and clamber…",
+      "platform": "PC",
+      "criticScoreSummary": {
+        "url": "/game/gecko-gods/critic-reviews/",
+        "max": 100,
+        "score": 75,
+        "normalizedScore": 74.5,
+        "reviewCount": 10,
+        "positiveCount": 5,
+        "neutralCount": 5,
+        "negativeCount": 0,
+        "sentiment": "Generally favorable"
+      },
+      "releaseDate": "2026-04-16",
+      "releaseDateText": "2026-04-16",
+      "production": {
+        "companies": [
+          {
+            "id": 4000202854,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Inresin",
+            "url": null
+          },
+          {
+            "id": 4000172357,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Super Rare Originals",
+            "url": null
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "7-1776263806",
+          "filename": "7-1776263806.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 1576,
+          "height": 886,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/7/2/7-1776263806.jpg",
+          "mediaType": null,
+          "provider": "7"
+        },
+        {
+          "id": "7-1776263814",
+          "filename": "7-1776263814.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 403,
+          "height": 560,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/7/2/7-1776263814.jpg",
+          "mediaType": null,
+          "provider": "7"
+        }
+      ],
+      "video": null,
+      "genres": [
+        {
+          "id": 2300520832,
+          "name": "3D Platformer"
+        }
+      ],
+      "rating": null,
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe",
+        "… +1"
+      ],
+      "platforms": [
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/gecko-gods/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": 75,
+            "normalizedScore": 74.5,
+            "reviewCount": 10,
+            "positiveCount": 5,
+            "neutralCount": 5,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400608716,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-04-16",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000124,
+          "name": "Nintendo Switch",
+          "criticScoreSummary": {
+            "url": "/game/gecko-gods/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": 69,
+            "normalizedScore": 69.2,
+            "reviewCount": 5,
+            "positiveCount": 3,
+            "neutralCount": 1,
+            "negativeCount": 1,
+            "sentiment": "Mixed or average"
+          },
+          "relatedGameId": 1400695114,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-04-16",
+          "slug": "nintendo-switch"
+        },
+        {
+          "id": 1500000128,
+          "name": "PlayStation 5",
+          "criticScoreSummary": {
+            "url": "/game/gecko-gods/critic-reviews/?platform=playstation-5",
+            "max": 100,
+            "score": 83,
+            "normalizedScore": 83,
+            "reviewCount": 4,
+            "positiveCount": 4,
+            "neutralCount": 0,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400734820,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-04-16",
+          "slug": "playstation-5"
+        },
+        "… +1"
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200520832,
+          "name": "Gecko Gods"
+        },
+        "title": {
+          "id": 1300525660,
+          "name": "Gecko Gods"
+        },
+        "game": {
+          "id": 1400608716,
+          "name": "Gecko Gods"
+        },
+        "platform": {
+          "id": 1500000019,
+          "name": "PC"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400608716",
+      "max": 10,
+      "score": 7.1,
+      "reviewCount": 13,
+      "positiveCount": 5,
+      "neutralCount": 7,
+      "negativeCount": 1,
+      "sentiment": "Mixed or average",
+      "url": "/game/gecko-gods/user-reviews/?platform=pc"
+    },
+    "mcUserPlatform": {
+      "id": "1400695114",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 1,
+      "positiveCount": 1,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/gecko-gods/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
