@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-29T22:50:47.355Z",
-  "segundos": 100,
+  "at": "2026-12-30T01:21:22.827Z",
+  "segundos": 30,
   "contagens": {
-    "eshop": 20925,
+    "eshop": 20927,
     "deals": 7043,
     "scored": 2651,
     "matched": 2664,
@@ -11,12 +11,11 @@
   },
   "fontes": {
     "eshop": "ok",
-    "eua": "ok",
     "precos": "ok",
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
-  "algoliaRequests": 861,
-  "metacriticRequests": 71,
+  "algoliaRequests": 211,
+  "metacriticRequests": 10,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -187,12 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000133323,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 0,00",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "0"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -204,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000087046,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 14,99",
-        "currency": "BRL",
-        "raw_value": "14.99"
-      },
-      "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-17T17:00:00Z",
-        "end_datetime": "2027-01-16T07:59:59Z"
+        "raw_value": "11.99"
+      },
+      "discount_price": {
+        "amount": "R$ 10,79",
+        "currency": "BRL",
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -227,127 +233,44 @@
         "gift_rate": "0"
       }
     },
-    "mcFinderKeys": [
-      "id",
-      "totalResults",
-      "items",
-      "… +2"
-    ],
-    "mcFinderItem": {
-      "id": 1300679027,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
-      "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo",
-      "premiereYear": 2025,
-      "releaseDate": "2025-06-05",
-      "rating": "E10+",
-      "rank": 1,
-      "seoUrl": null,
-      "image": {
-        "id": null,
-        "filename": "7-1749776519.jpg",
-        "dateCreated": {
-          "date": null,
-          "timezone": null
-        },
-        "alt": null,
-        "credits": null,
-        "path": null,
-        "cropGravity": null,
-        "crop": null,
-        "caption": null,
-        "typeName": null,
-        "imageUrl": null,
-        "width": 426,
-        "height": 617,
-        "sType": null,
-        "bucketType": "catalog",
-        "bucketPath": "/provider/7/2/7-1749776519.jpg",
-        "mediaType": null,
-        "provider": null
-      },
-      "criticScoreSummary": {
-        "url": "/game/the-legend-of-zelda-tears-of-the-kingdom-nintendo/critic-reviews/",
-        "max": 100,
-        "score": 95,
-        "reviewCount": 18,
-        "positiveCount": 18,
-        "neutralCount": 0,
-        "negativeCount": 0,
-        "sentiment": "Universal acclaim"
-      },
-      "genres": [
-        {
-          "id": null,
-          "name": "Open-World Action"
-        }
-      ],
-      "numberOfSeasons": 0,
-      "season": null,
-      "network": null,
-      "platforms": [
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2"
-        }
-      ],
-      "inTheaters": false,
-      "description": "Upgrade your adventures in Hyrule on the Nintendo Switch 2 system! Jump back into the Legend of Zelda: Breath of the Wild and The Legend of Zelda: Tears of the Kingdom games, now with enhanced resolution, increased frame rates, HDR support,…",
-      "duration": 0,
-      "streamingDates": {
-        "videoClosestPastAvailableDate": null,
-        "videoClosestFutureAvailableDate": null,
-        "videoClosestPastExpiryDate": null,
-        "videoClosestFutureExpiryDate": null,
-        "videoClosestPastAvailableNetworkId": null,
-        "videoClosestFutureAvailableNetworkId": null,
-        "videoClosestPastExpiryNetworkId": null,
-        "videoClosestFutureExpiryNetworkId": null,
-        "networkStreamingDates": null
-      },
-      "userScore": {
-        "score": 8.7
-      }
-    },
     "mcProduct": {
-      "id": 1300679452,
+      "id": 1300781727,
       "type": "game-title",
       "typeId": 13,
-      "title": "Mouse Work",
-      "slug": "mouse-work",
+      "title": "Square Flow",
+      "slug": "square-flow",
       "mustPlay": false,
       "premiereYear": 2026,
-      "description": "Quit mousin' around and get yourselves down to the job centre! Team up with friends or go it alone, facing a range of mini game challenges using the Switch 2 mouse controls. Each job features a unique and inventive mechanic making full use …",
-      "platform": "Nintendo Switch 2",
+      "description": "※本作は日本語に対応しておりません。\nカラフルな四角いブロックを、巧みなルートや納得感のあるロジックパズルが待ち受ける世界へと導きましょう。各ステージの配置をよく観察し、手順を計画して正しい道筋を見つけ出してください。難易度は徐々に上がり、より複雑な挑戦があなたを待っています。\nどのレベルでも、先を読み、様々な解法を試すことが求められます。正しいルートをつなぎ、ミスを避け、慎重な配置でゴールへと続く流れを作り出しましょう。ルールはシンプルで誰でもすぐに始められますが、後半のパ…",
+      "platform": "Nintendo Switch",
       "criticScoreSummary": {
-        "url": "/game/mouse-work/critic-reviews/",
+        "url": "/game/square-flow/critic-reviews/",
         "max": 100,
-        "score": 81,
-        "normalizedScore": 80.875,
-        "reviewCount": 8,
-        "positiveCount": 8,
-        "neutralCount": 0,
-        "negativeCount": 0,
-        "sentiment": "Generally favorable"
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": null,
+        "positiveCount": null,
+        "neutralCount": null,
+        "negativeCount": null,
+        "sentiment": null
       },
-      "releaseDate": "2026-12-07",
-      "releaseDateText": "2026-12-07",
+      "releaseDate": "2026-11-19",
+      "releaseDateText": "2026-11-19",
       "production": {
         "companies": [
           {
-            "id": 4000087950,
+            "id": 4000128492,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Nitrome",
-            "url": "/company/nitrome/"
+            "name": "Eathrabaria",
+            "url": "/company/eathrabaria/"
           },
           {
-            "id": 4000003370,
+            "id": 4000128492,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "PM Studios Inc.",
-            "url": "/company/pm-studios-inc/"
+            "name": "Eathrabaria",
+            "url": "/company/eathrabaria/"
           }
         ],
         "officialSite": null,
@@ -355,8 +278,8 @@
       },
       "images": [
         {
-          "id": "6-1-1110481-59",
-          "filename": "6-1-1110481-59.jpg",
+          "id": "6-1-1317838-52",
+          "filename": "6-1-1317838-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -369,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 520,
-          "height": 520,
+          "width": 1024,
+          "height": 1024,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1110481-59.jpg",
+          "bucketPath": "/provider/6/12/6-1-1317838-52.jpg",
           "mediaType": null,
           "provider": "6"
         },
         {
-          "id": "7-1796885330",
-          "filename": "7-1796885330.jpg",
+          "id": "6-1-1317838-52",
+          "filename": "6-1-1317838-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -392,20 +315,20 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 385,
-          "height": 562,
+          "width": 1024,
+          "height": 1024,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1796885330.jpg",
+          "bucketPath": "/provider/6/12/6-1-1317838-52.jpg",
           "mediaType": null,
-          "provider": "7"
+          "provider": "6"
         }
       ],
       "video": null,
       "genres": [
         {
-          "id": 2300671693,
-          "name": "Party"
+          "id": 2300773542,
+          "name": "Puzzle"
         }
       ],
       "rating": "E",
@@ -416,55 +339,55 @@
       ],
       "platforms": [
         {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2",
+          "id": 1500000124,
+          "name": "Nintendo Switch",
           "criticScoreSummary": {
-            "url": "/game/mouse-work/critic-reviews/?platform=nintendo-switch-2",
+            "url": "/game/square-flow/critic-reviews/?platform=nintendo-switch",
             "max": 100,
-            "score": 81,
-            "normalizedScore": 80.875,
-            "reviewCount": 8,
-            "positiveCount": 8,
-            "neutralCount": 0,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
           },
-          "relatedGameId": 1400829137,
+          "relatedGameId": 1400976045,
           "isLeadPlatform": true,
-          "releaseDate": "2026-12-07",
-          "slug": "nintendo-switch-2"
+          "releaseDate": "2026-11-19",
+          "slug": "nintendo-switch"
         }
       ],
       "gameTaxonomy": {
         "franchises": [],
         "family": {
-          "id": 1200671693,
-          "name": "Mouse Work"
+          "id": 1200773542,
+          "name": "Square Flow"
         },
         "title": {
-          "id": 1300679452,
-          "name": "Mouse Work"
+          "id": 1300781727,
+          "name": "Square Flow"
         },
         "game": {
-          "id": 1400829137,
-          "name": "Mouse Work"
+          "id": 1400976045,
+          "name": "Square Flow"
         },
         "platform": {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2"
+          "id": 1500000124,
+          "name": "Nintendo Switch"
         }
       }
     },
     "mcUser": {
-      "id": "1400829137",
+      "id": "1400976045",
       "max": 10,
-      "score": 7.8,
-      "reviewCount": 5,
-      "positiveCount": 2,
-      "neutralCount": 3,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
       "negativeCount": 0,
-      "sentiment": "Generally favorable",
-      "url": "/game/mouse-work/user-reviews/?platform=nintendo-switch-2"
+      "sentiment": null,
+      "url": "/game/square-flow/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
@@ -472,7 +395,7 @@
     "antes": 745,
     "depois": 738,
     "eua": {
-      "conferidos": 562,
+      "conferidos": 0,
       "aVenda": 0
     },
     "dlc": 7
