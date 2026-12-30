@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-30T15:03:28.289Z",
-  "segundos": 52,
+  "at": "2026-12-30T16:59:42.608Z",
+  "segundos": 34,
   "contagens": {
-    "eshop": 20927,
-    "deals": 7021,
+    "eshop": 20929,
+    "deals": 7008,
     "scored": 2651,
     "matched": 2664,
     "detailed": 3198,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 211,
-  "metacriticRequests": 95,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70050000079172,
+      "title_id": 70010000079353,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 13,99",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "13.99"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-17T17:00:00Z",
+        "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000079353,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 13,99",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "13.99"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-17T17:00:00Z",
+        "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,212 +232,6 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcProduct": {
-      "id": 1300701203,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "STARDUST: Wish of Witch",
-      "slug": "stardust-wish-of-witch",
-      "mustPlay": false,
-      "premiereYear": 2026,
-      "description": " STARDUST: Wish of Witch is a single-player SRPG beautifully crafted in pixel art. Follow the secret of the wish-granting star and join the adventure of the girl “Star” and the mage “Yu”. ",
-      "platform": "PC",
-      "criticScoreSummary": {
-        "url": "/game/stardust-wish-of-witch/critic-reviews/",
-        "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": 3,
-        "positiveCount": 2,
-        "neutralCount": 1,
-        "negativeCount": 0,
-        "sentiment": null
-      },
-      "releaseDate": "2026-05-28",
-      "releaseDateText": "2026-05-28",
-      "production": {
-        "companies": [
-          {
-            "id": 4000252056,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "Kniv Studio Co., Ltd.",
-            "url": null
-          },
-          {
-            "id": 4000252056,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Kniv Studio Co., Ltd.",
-            "url": null
-          }
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "6-1-1157783-52",
-          "filename": "6-1-1157783-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 460,
-          "height": 215,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1157783-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        },
-        {
-          "id": "6-1-1157783-52",
-          "filename": "6-1-1157783-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 460,
-          "height": 215,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1157783-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        }
-      ],
-      "video": null,
-      "genres": [
-        {
-          "id": 2300693339,
-          "name": "Strategy"
-        }
-      ],
-      "rating": null,
-      "countries": [
-        "North America",
-        "Japan",
-        "Europe",
-        "… +1"
-      ],
-      "platforms": [
-        {
-          "id": 1500000019,
-          "name": "PC",
-          "criticScoreSummary": {
-            "url": "/game/stardust-wish-of-witch/critic-reviews/?platform=pc",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": 3,
-            "positiveCount": 2,
-            "neutralCount": 1,
-            "negativeCount": 0,
-            "sentiment": null
-          },
-          "relatedGameId": 1400859759,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-05-28",
-          "slug": "pc"
-        },
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2",
-          "criticScoreSummary": {
-            "url": "/game/stardust-wish-of-witch/critic-reviews/?platform=nintendo-switch-2",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": 1,
-            "positiveCount": 1,
-            "neutralCount": 0,
-            "negativeCount": 0,
-            "sentiment": null
-          },
-          "relatedGameId": 1400960057,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-12-14",
-          "slug": "nintendo-switch-2"
-        },
-        {
-          "id": 1500000128,
-          "name": "PlayStation 5",
-          "criticScoreSummary": {
-            "url": "/game/stardust-wish-of-witch/critic-reviews/?platform=playstation-5",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400960058,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-12-14",
-          "slug": "playstation-5"
-        }
-      ],
-      "gameTaxonomy": {
-        "franchises": [],
-        "family": {
-          "id": 1200693339,
-          "name": "STARDUST: Wish of Witch"
-        },
-        "title": {
-          "id": 1300701203,
-          "name": "STARDUST: Wish of Witch"
-        },
-        "game": {
-          "id": 1400859759,
-          "name": "STARDUST: Wish of Witch"
-        },
-        "platform": {
-          "id": 1500000019,
-          "name": "PC"
-        }
-      }
-    },
-    "mcUser": {
-      "id": "1400859759",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 3,
-      "positiveCount": 2,
-      "neutralCount": 1,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/stardust-wish-of-witch/user-reviews/?platform=pc"
-    },
-    "mcUserPlatform": {
-      "id": "1400960057",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/stardust-wish-of-witch/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
