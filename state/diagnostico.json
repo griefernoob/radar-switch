@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-30T01:21:22.827Z",
-  "segundos": 30,
+  "at": "2026-12-30T03:03:12.596Z",
+  "segundos": 140,
   "contagens": {
-    "eshop": 20927,
-    "deals": 7043,
+    "eshop": 20926,
+    "deals": 7042,
     "scored": 2651,
-    "matched": 2664,
+    "matched": 2663,
     "detailed": 3198,
     "detailedV2": 3198
   },
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 211,
-  "metacriticRequests": 10,
+  "metacriticRequests": 854,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -234,43 +234,43 @@
       }
     },
     "mcProduct": {
-      "id": 1300781727,
+      "id": 1300518509,
       "type": "game-title",
       "typeId": 13,
-      "title": "Square Flow",
-      "slug": "square-flow",
+      "title": "PRAGMATA",
+      "slug": "pragmata",
       "mustPlay": false,
       "premiereYear": 2026,
-      "description": "※本作は日本語に対応しておりません。\nカラフルな四角いブロックを、巧みなルートや納得感のあるロジックパズルが待ち受ける世界へと導きましょう。各ステージの配置をよく観察し、手順を計画して正しい道筋を見つけ出してください。難易度は徐々に上がり、より複雑な挑戦があなたを待っています。\nどのレベルでも、先を読み、様々な解法を試すことが求められます。正しいルートをつなぎ、ミスを避け、慎重な配置でゴールへと続く流れを作り出しましょう。ルールはシンプルで誰でもすぐに始められますが、後半のパ…",
-      "platform": "Nintendo Switch",
+      "description": "Pragmata is a unique, sci-fi action-adventure game from Capcom. Follow Hugh, a member of an ill-fated investigation team, and Diana, a young android, as they navigate a lunar facility taken over by rogue AI in search of a way to Earth. At a…",
+      "platform": "PlayStation 5",
       "criticScoreSummary": {
-        "url": "/game/square-flow/critic-reviews/",
+        "url": "/game/pragmata/critic-reviews/",
         "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": null,
-        "positiveCount": null,
-        "neutralCount": null,
-        "negativeCount": null,
-        "sentiment": null
+        "score": 85,
+        "normalizedScore": 85.1653,
+        "reviewCount": 110,
+        "positiveCount": 101,
+        "neutralCount": 5,
+        "negativeCount": 0,
+        "sentiment": "Generally favorable"
       },
-      "releaseDate": "2026-11-19",
-      "releaseDateText": "2026-11-19",
+      "releaseDate": "2026-04-17",
+      "releaseDateText": "2026-04-17",
       "production": {
         "companies": [
           {
-            "id": 4000128492,
+            "id": 4000000247,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Eathrabaria",
-            "url": "/company/eathrabaria/"
+            "name": "Capcom",
+            "url": "/company/capcom/"
           },
           {
-            "id": 4000128492,
+            "id": 4000000247,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Eathrabaria",
-            "url": "/company/eathrabaria/"
+            "name": "Capcom",
+            "url": "/company/capcom/"
           }
         ],
         "officialSite": null,
@@ -278,8 +278,8 @@
       },
       "images": [
         {
-          "id": "6-1-1317838-52",
-          "filename": "6-1-1317838-52.jpg",
+          "id": "7-1775251425",
+          "filename": "7-1775251425.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -292,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
+          "width": 1438,
+          "height": 810,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1317838-52.jpg",
+          "bucketPath": "/provider/7/2/7-1775251425.jpg",
           "mediaType": null,
-          "provider": "6"
+          "provider": "7"
         },
         {
-          "id": "6-1-1317838-52",
-          "filename": "6-1-1317838-52.jpg",
+          "id": "7-1775251434",
+          "filename": "7-1775251434.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -315,79 +315,163 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
+          "width": 787,
+          "height": 1151,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1317838-52.jpg",
+          "bucketPath": "/provider/7/2/7-1775251434.jpg",
           "mediaType": null,
-          "provider": "6"
+          "provider": "7"
         }
       ],
-      "video": null,
+      "video": {
+        "videoId": 10258417,
+        "slug": "pragmata",
+        "title": "PRAGMATA - Shelter Overview",
+        "videoTitle": "PRAGMATA - Shelter Overview",
+        "duration": 169,
+        "providerId": null,
+        "type": null,
+        "contentType": null,
+        "contentTypeId": 0,
+        "url": null,
+        "description": null,
+        "originalAirDate": "2025-09-24T07:55:00.000+00:00",
+        "displayDatePublished": {
+          "date": "2025-09-24T07:55:00.000+00:00",
+          "timezone": null
+        },
+        "seasonNumber": null,
+        "episodeNumber": null,
+        "images": [],
+        "jwPlayerId": "krYT7Dyx",
+        "manifestUrl": "https://cdn.jwplayer.com/manifests/krYT7Dyx.m3u8",
+        "embedUrl": "https://cdn.jwplayer.com/players/krYT7Dyx.html",
+        "posterImages": [
+          {
+            "width": 720,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/yg65z1xl-720.jpg"
+          },
+          {
+            "width": 1280,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/yg65z1xl-1280.jpg"
+          }
+        ]
+      },
       "genres": [
         {
-          "id": 2300773542,
-          "name": "Puzzle"
+          "id": 2300513798,
+          "name": "Action Adventure"
         }
       ],
-      "rating": "E",
+      "rating": "T",
       "countries": [
         "North America",
         "Japan",
-        "Europe"
+        "Europe",
+        "… +2"
       ],
       "platforms": [
         {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
+          "id": 1500000128,
+          "name": "PlayStation 5",
           "criticScoreSummary": {
-            "url": "/game/square-flow/critic-reviews/?platform=nintendo-switch",
+            "url": "/game/pragmata/critic-reviews/?platform=playstation-5",
             "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
+            "score": 85,
+            "normalizedScore": 85.1653,
+            "reviewCount": 110,
+            "positiveCount": 101,
+            "neutralCount": 5,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
           },
-          "relatedGameId": 1400976045,
+          "relatedGameId": 1400597669,
           "isLeadPlatform": true,
-          "releaseDate": "2026-11-19",
-          "slug": "nintendo-switch"
-        }
+          "releaseDate": "2026-04-17",
+          "slug": "playstation-5"
+        },
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/pragmata/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": 87,
+            "normalizedScore": 86.5577,
+            "reviewCount": 46,
+            "positiveCount": 45,
+            "neutralCount": 1,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400597743,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-04-16",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000129,
+          "name": "Xbox Series X",
+          "criticScoreSummary": {
+            "url": "/game/pragmata/critic-reviews/?platform=xbox-series-x",
+            "max": 100,
+            "score": 87,
+            "normalizedScore": 87.0667,
+            "reviewCount": 16,
+            "positiveCount": 14,
+            "neutralCount": 1,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400597827,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-04-17",
+          "slug": "xbox-series-x"
+        },
+        "… +1"
       ],
       "gameTaxonomy": {
         "franchises": [],
         "family": {
-          "id": 1200773542,
-          "name": "Square Flow"
+          "id": 1200513798,
+          "name": "PRAGMATA"
         },
         "title": {
-          "id": 1300781727,
-          "name": "Square Flow"
+          "id": 1300518509,
+          "name": "PRAGMATA"
         },
         "game": {
-          "id": 1400976045,
-          "name": "Square Flow"
+          "id": 1400597669,
+          "name": "PRAGMATA"
         },
         "platform": {
-          "id": 1500000124,
-          "name": "Nintendo Switch"
+          "id": 1500000128,
+          "name": "PlayStation 5"
         }
       }
     },
     "mcUser": {
-      "id": "1400976045",
+      "id": "1400597669",
       "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/square-flow/user-reviews/?platform=nintendo-switch"
+      "score": 8.7,
+      "reviewCount": 3215,
+      "positiveCount": 2804,
+      "neutralCount": 277,
+      "negativeCount": 134,
+      "sentiment": "Generally favorable",
+      "url": "/game/pragmata/user-reviews/?platform=playstation-5"
+    },
+    "mcUserPlatform": {
+      "id": "1400879632",
+      "max": 10,
+      "score": 9,
+      "reviewCount": 121,
+      "positiveCount": 111,
+      "neutralCount": 5,
+      "negativeCount": 5,
+      "sentiment": "Universal acclaim",
+      "url": "/game/pragmata/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
