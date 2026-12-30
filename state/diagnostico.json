@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-30T13:15:18.386Z",
-  "segundos": 34,
+  "at": "2026-12-30T15:03:28.289Z",
+  "segundos": 52,
   "contagens": {
-    "eshop": 20929,
-    "deals": 7020,
+    "eshop": 20927,
+    "deals": 7021,
     "scored": 2651,
     "matched": 2664,
     "detailed": 3198,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 211,
-  "metacriticRequests": 11,
+  "metacriticRequests": 95,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -234,78 +234,52 @@
       }
     },
     "mcProduct": {
-      "id": 1300588447,
+      "id": 1300701203,
       "type": "game-title",
       "typeId": 13,
-      "title": "Professor Layton and the New World of Steam",
-      "slug": "professor-layton-and-the-new-world-of-steam",
+      "title": "STARDUST: Wish of Witch",
+      "slug": "stardust-wish-of-witch",
       "mustPlay": false,
       "premiereYear": 2026,
-      "description": "This game depicts the world one year after the events of \"Professor Layton and the Unwound Future\". The story takes place in Steam Bison, America. There, the power of highly advanced steam engines has ushered in a new world, greatly surpass…",
-      "platform": "Nintendo Switch 2",
+      "description": " STARDUST: Wish of Witch is a single-player SRPG beautifully crafted in pixel art. Follow the secret of the wish-granting star and join the adventure of the girl “Star” and the mage “Yu”. ",
+      "platform": "PC",
       "criticScoreSummary": {
-        "url": "/game/professor-layton-and-the-new-world-of-steam/critic-reviews/",
+        "url": "/game/stardust-wish-of-witch/critic-reviews/",
         "max": 100,
-        "score": 74,
-        "normalizedScore": 73.6364,
-        "reviewCount": 10,
-        "positiveCount": 5,
-        "neutralCount": 4,
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": 3,
+        "positiveCount": 2,
+        "neutralCount": 1,
         "negativeCount": 0,
-        "sentiment": "Mixed or average"
+        "sentiment": null
       },
-      "releaseDate": "2026-12-10",
-      "releaseDateText": "2026-12-10",
+      "releaseDate": "2026-05-28",
+      "releaseDateText": "2026-05-28",
       "production": {
         "companies": [
           {
-            "id": 4000000511,
+            "id": 4000252056,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Level 5",
-            "url": "/company/level-5/"
+            "name": "Kniv Studio Co., Ltd.",
+            "url": null
           },
           {
-            "id": 4000000511,
+            "id": 4000252056,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Level 5",
-            "url": "/company/level-5/"
+            "name": "Kniv Studio Co., Ltd.",
+            "url": null
           }
         ],
         "officialSite": null,
-        "crew": [
-          {
-            "id": 3007242611,
-            "name": "Mio Imada",
-            "roles": [
-              "Cast: Luke Triton"
-            ],
-            "slug": "mio-imada"
-          },
-          {
-            "id": 3003305911,
-            "name": "Shinya Kote",
-            "roles": [
-              "Cast: Bolt Allinston"
-            ],
-            "slug": "shinya-kote"
-          },
-          {
-            "id": 3000960033,
-            "name": "Akio Ôtsuka",
-            "roles": [
-              "Cast: Falcon"
-            ],
-            "slug": "akio-otsuka"
-          },
-          "… +25"
-        ]
+        "crew": []
       },
       "images": [
         {
-          "id": "7-1796191993",
-          "filename": "7-1796191993.jpg",
+          "id": "6-1-1157783-52",
+          "filename": "6-1-1157783-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -318,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 795,
-          "height": 446,
+          "width": 460,
+          "height": 215,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1796191993.jpg",
+          "bucketPath": "/provider/6/12/6-1-1157783-52.jpg",
           "mediaType": null,
-          "provider": "7"
+          "provider": "6"
         },
         {
-          "id": "7-1796192000",
-          "filename": "7-1796192000.jpg",
+          "id": "6-1-1157783-52",
+          "filename": "6-1-1157783-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -341,56 +315,23 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 398,
-          "height": 559,
+          "width": 460,
+          "height": 215,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1796192000.jpg",
+          "bucketPath": "/provider/6/12/6-1-1157783-52.jpg",
           "mediaType": null,
-          "provider": "7"
+          "provider": "6"
         }
       ],
-      "video": {
-        "videoId": 9125545,
-        "slug": "professor-layton-and-the-new-world-of-steam",
-        "title": "Professor Layton and the New World of Steam - Trailer",
-        "videoTitle": "Professor Layton and the New World of Steam - Trailer",
-        "duration": 174,
-        "providerId": null,
-        "type": null,
-        "contentType": null,
-        "contentTypeId": 0,
-        "url": null,
-        "description": null,
-        "originalAirDate": "2024-09-24T06:55:00.000+00:00",
-        "displayDatePublished": {
-          "date": "2024-09-24T06:55:00.000+00:00",
-          "timezone": null
-        },
-        "seasonNumber": null,
-        "episodeNumber": null,
-        "images": [],
-        "jwPlayerId": "ohVsoF65",
-        "manifestUrl": "https://cdn.jwplayer.com/manifests/ohVsoF65.m3u8",
-        "embedUrl": "https://cdn.jwplayer.com/players/ohVsoF65.html",
-        "posterImages": [
-          {
-            "width": 720,
-            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/0w3ogonr-720.jpg"
-          },
-          {
-            "width": 1280,
-            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/0w3ogonr-1280.jpg"
-          }
-        ]
-      },
+      "video": null,
       "genres": [
         {
-          "id": 2300581997,
-          "name": "Adventure"
+          "id": 2300693339,
+          "name": "Strategy"
         }
       ],
-      "rating": "E10+",
+      "rating": null,
       "countries": [
         "North America",
         "Japan",
@@ -399,10 +340,48 @@
       ],
       "platforms": [
         {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
+          "id": 1500000019,
+          "name": "PC",
           "criticScoreSummary": {
-            "url": "/game/professor-layton-and-the-new-world-of-steam/critic-reviews/?platform=nintendo-switch",
+            "url": "/game/stardust-wish-of-witch/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": 3,
+            "positiveCount": 2,
+            "neutralCount": 1,
+            "negativeCount": 0,
+            "sentiment": null
+          },
+          "relatedGameId": 1400859759,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-05-28",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000154,
+          "name": "Nintendo Switch 2",
+          "criticScoreSummary": {
+            "url": "/game/stardust-wish-of-witch/critic-reviews/?platform=nintendo-switch-2",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": 1,
+            "positiveCount": 1,
+            "neutralCount": 0,
+            "negativeCount": 0,
+            "sentiment": null
+          },
+          "relatedGameId": 1400960057,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-12-14",
+          "slug": "nintendo-switch-2"
+        },
+        {
+          "id": 1500000128,
+          "name": "PlayStation 5",
+          "criticScoreSummary": {
+            "url": "/game/stardust-wish-of-witch/critic-reviews/?platform=playstation-5",
             "max": 100,
             "score": null,
             "normalizedScore": null,
@@ -412,97 +391,53 @@
             "negativeCount": null,
             "sentiment": null
           },
-          "relatedGameId": 1400700416,
+          "relatedGameId": 1400960058,
           "isLeadPlatform": false,
-          "releaseDate": "2026-12-10",
-          "slug": "nintendo-switch"
-        },
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2",
-          "criticScoreSummary": {
-            "url": "/game/professor-layton-and-the-new-world-of-steam/critic-reviews/?platform=nintendo-switch-2",
-            "max": 100,
-            "score": 74,
-            "normalizedScore": 73.6364,
-            "reviewCount": 10,
-            "positiveCount": 5,
-            "neutralCount": 4,
-            "negativeCount": 0,
-            "sentiment": "Mixed or average"
-          },
-          "relatedGameId": 1400828421,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-12-10",
-          "slug": "nintendo-switch-2"
-        },
-        {
-          "id": 1500000128,
-          "name": "PlayStation 5",
-          "criticScoreSummary": {
-            "url": "/game/professor-layton-and-the-new-world-of-steam/critic-reviews/?platform=playstation-5",
-            "max": 100,
-            "score": 77,
-            "normalizedScore": 76.75,
-            "reviewCount": 4,
-            "positiveCount": 2,
-            "neutralCount": 2,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
-          },
-          "relatedGameId": 1400904454,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-12-10",
+          "releaseDate": "2026-12-14",
           "slug": "playstation-5"
-        },
-        "… +1"
+        }
       ],
       "gameTaxonomy": {
-        "franchises": [
-          {
-            "id": 1100001141,
-            "name": "Professor Layton"
-          }
-        ],
+        "franchises": [],
         "family": {
-          "id": 1200581997,
-          "name": "Professor Layton and the New World of Steam"
+          "id": 1200693339,
+          "name": "STARDUST: Wish of Witch"
         },
         "title": {
-          "id": 1300588447,
-          "name": "Professor Layton and the New World of Steam"
+          "id": 1300701203,
+          "name": "STARDUST: Wish of Witch"
         },
         "game": {
-          "id": 1400828421,
-          "name": "Professor Layton and the New World of Steam"
+          "id": 1400859759,
+          "name": "STARDUST: Wish of Witch"
         },
         "platform": {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2"
+          "id": 1500000019,
+          "name": "PC"
         }
       }
     },
     "mcUser": {
-      "id": "1400828421",
+      "id": "1400859759",
       "max": 10,
-      "score": 6.8,
-      "reviewCount": 104,
-      "positiveCount": 62,
-      "neutralCount": 19,
-      "negativeCount": 23,
-      "sentiment": "Mixed or average",
-      "url": "/game/professor-layton-and-the-new-world-of-steam/user-reviews/?platform=nintendo-switch-2"
+      "score": 0,
+      "reviewCount": 3,
+      "positiveCount": 2,
+      "neutralCount": 1,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/stardust-wish-of-witch/user-reviews/?platform=pc"
     },
     "mcUserPlatform": {
-      "id": "1400700416",
+      "id": "1400960057",
       "max": 10,
-      "score": 7.8,
-      "reviewCount": 49,
-      "positiveCount": 36,
-      "neutralCount": 6,
-      "negativeCount": 7,
-      "sentiment": "Generally favorable",
-      "url": "/game/professor-layton-and-the-new-world-of-steam/user-reviews/?platform=nintendo-switch"
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/stardust-wish-of-witch/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
