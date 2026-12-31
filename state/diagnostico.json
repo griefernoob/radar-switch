@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-31T20:54:43.364Z",
-  "segundos": 46,
+  "at": "2026-12-31T22:51:39.421Z",
+  "segundos": 37,
   "contagens": {
     "eshop": 20979,
-    "deals": 7100,
+    "deals": 7101,
     "scored": 2666,
     "matched": 2680,
     "detailed": 3229,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 213,
-  "metacriticRequests": 74,
+  "metacriticRequests": 23,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -234,50 +234,43 @@
       }
     },
     "mcProduct": {
-      "id": 1300670720,
+      "id": 1300606574,
       "type": "game-title",
       "typeId": 13,
-      "title": "Darwin's Paradox!",
-      "slug": "darwins-paradox",
+      "title": "Little Nightmares III",
+      "slug": "little-nightmares-iii",
       "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "In the peaceful vastness of the ocean, Darwin, a young octopus, explores the deep sea... until a strange beam of light pierces the abyss and pulls him toward the surface. Thrust out of his aquatic world, he wakes up disoriented in the middl…",
+      "premiereYear": 2025,
+      "description": "Embark on a new adventure in the unique world of Little Nightmares.\n\nIn Little Nightmares III, you follow the journey of Low & Alone, as they search for a path that could lead them out of the Nowhere.\n\nTrapped within the Spiral, a cluster o…",
       "platform": "PlayStation 5",
       "criticScoreSummary": {
-        "url": "/game/darwins-paradox/critic-reviews/",
+        "url": "/game/little-nightmares-iii/critic-reviews/",
         "max": 100,
-        "score": 73,
-        "normalizedScore": 72.587,
-        "reviewCount": 39,
-        "positiveCount": 21,
-        "neutralCount": 18,
+        "score": 71,
+        "normalizedScore": 70.6292,
+        "reviewCount": 78,
+        "positiveCount": 40,
+        "neutralCount": 35,
         "negativeCount": 0,
         "sentiment": "Mixed or average"
       },
-      "releaseDate": "2026-04-02",
-      "releaseDateText": "2026-04-02",
+      "releaseDate": "2025-10-10",
+      "releaseDateText": "2025-10-10",
       "production": {
         "companies": [
           {
-            "id": 4000233971,
+            "id": 4000018342,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "ZDT Studio",
-            "url": null
+            "name": "Supermassive Games",
+            "url": "/company/supermassive-games/"
           },
           {
-            "id": 4000000347,
+            "id": 4000001716,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Konami",
-            "url": "/company/konami/"
-          },
-          {
-            "id": 4000115638,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Limited Run Games",
-            "url": "/company/limited-run-games/"
+            "name": "Bandai Namco Games",
+            "url": "/company/bandai-namco-games/"
           }
         ],
         "officialSite": null,
@@ -285,8 +278,8 @@
       },
       "images": [
         {
-          "id": "7-1773261365",
-          "filename": "7-1773261365.jpg",
+          "id": "7-1753293853",
+          "filename": "7-1753293853.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -299,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 1233,
-          "height": 694,
+          "width": 616,
+          "height": 353,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1773261365.jpg",
+          "bucketPath": "/provider/7/2/7-1753293853.jpg",
           "mediaType": null,
           "provider": "7"
         },
         {
-          "id": "7-1773261373",
-          "filename": "7-1773261373.jpg",
+          "id": "7-1753293864",
+          "filename": "7-1753293864.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -322,102 +315,140 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 316,
-          "height": 477,
+          "width": 297,
+          "height": 436,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1773261373.jpg",
+          "bucketPath": "/provider/7/2/7-1753293864.jpg",
           "mediaType": null,
           "provider": "7"
         }
       ],
-      "video": null,
+      "video": {
+        "videoId": 9134118,
+        "slug": "little-nightmares-iii",
+        "title": "Little Nightmares III – 'You're Being Watched' Trailer",
+        "videoTitle": "Little Nightmares III – 'You're Being Watched' Trailer",
+        "duration": 104,
+        "providerId": null,
+        "type": null,
+        "contentType": null,
+        "contentTypeId": 0,
+        "url": null,
+        "description": null,
+        "originalAirDate": "2024-10-31T06:37:00.000+00:00",
+        "displayDatePublished": {
+          "date": "2024-10-31T06:37:00.000+00:00",
+          "timezone": null
+        },
+        "seasonNumber": null,
+        "episodeNumber": null,
+        "images": [],
+        "jwPlayerId": "7WlY9UKK",
+        "manifestUrl": "https://cdn.jwplayer.com/manifests/7WlY9UKK.m3u8",
+        "embedUrl": "https://cdn.jwplayer.com/players/7WlY9UKK.html",
+        "posterImages": [
+          {
+            "width": 720,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/610172ai-720.jpg"
+          },
+          {
+            "width": 1280,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/610172ai-1280.jpg"
+          }
+        ]
+      },
       "genres": [
         {
-          "id": 2300663009,
-          "name": "Action Adventure"
+          "id": 2300599972,
+          "name": "2D Platformer"
         }
       ],
-      "rating": "E10+",
+      "rating": "T",
       "countries": [
         "North America",
         "Japan",
         "Europe",
-        "… +1"
+        "… +3"
       ],
       "platforms": [
         {
           "id": 1500000128,
           "name": "PlayStation 5",
           "criticScoreSummary": {
-            "url": "/game/darwins-paradox/critic-reviews/?platform=playstation-5",
+            "url": "/game/little-nightmares-iii/critic-reviews/?platform=playstation-5",
             "max": 100,
-            "score": 73,
-            "normalizedScore": 72.587,
-            "reviewCount": 39,
-            "positiveCount": 21,
-            "neutralCount": 18,
+            "score": 71,
+            "normalizedScore": 70.6292,
+            "reviewCount": 78,
+            "positiveCount": 40,
+            "neutralCount": 35,
             "negativeCount": 0,
             "sentiment": "Mixed or average"
           },
-          "relatedGameId": 1400817325,
+          "relatedGameId": 1400726562,
           "isLeadPlatform": true,
-          "releaseDate": "2026-04-02",
+          "releaseDate": "2025-10-10",
           "slug": "playstation-5"
-        },
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2",
-          "criticScoreSummary": {
-            "url": "/game/darwins-paradox/critic-reviews/?platform=nintendo-switch-2",
-            "max": 100,
-            "score": 72,
-            "normalizedScore": 71.875,
-            "reviewCount": 7,
-            "positiveCount": 3,
-            "neutralCount": 4,
-            "negativeCount": 0,
-            "sentiment": "Mixed or average"
-          },
-          "relatedGameId": 1400817489,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-04-02",
-          "slug": "nintendo-switch-2"
         },
         {
           "id": 1500000129,
           "name": "Xbox Series X",
           "criticScoreSummary": {
-            "url": "/game/darwins-paradox/critic-reviews/?platform=xbox-series-x",
+            "url": "/game/little-nightmares-iii/critic-reviews/?platform=xbox-series-x",
             "max": 100,
-            "score": 75,
-            "normalizedScore": 75.3636,
-            "reviewCount": 11,
-            "positiveCount": 9,
+            "score": 72,
+            "normalizedScore": 72,
+            "reviewCount": 6,
+            "positiveCount": 3,
             "neutralCount": 2,
             "negativeCount": 0,
-            "sentiment": "Generally favorable"
+            "sentiment": "Mixed or average"
           },
-          "relatedGameId": 1400817490,
+          "relatedGameId": 1400726563,
           "isLeadPlatform": false,
-          "releaseDate": "2026-04-02",
+          "releaseDate": "2025-10-10",
           "slug": "xbox-series-x"
         },
-        "… +1"
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/little-nightmares-iii/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": 69,
+            "normalizedScore": 68.5385,
+            "reviewCount": 23,
+            "positiveCount": 7,
+            "neutralCount": 14,
+            "negativeCount": 1,
+            "sentiment": "Mixed or average"
+          },
+          "relatedGameId": 1400726564,
+          "isLeadPlatform": false,
+          "releaseDate": "2025-10-10",
+          "slug": "pc"
+        },
+        "… +4"
       ],
       "gameTaxonomy": {
-        "franchises": [],
+        "franchises": [
+          {
+            "id": 1100006926,
+            "name": "Little Nightmares"
+          }
+        ],
         "family": {
-          "id": 1200663009,
-          "name": "Darwin's Paradox!"
+          "id": 1200599972,
+          "name": "Little Nightmares III"
         },
         "title": {
-          "id": 1300670720,
-          "name": "Darwin's Paradox!"
+          "id": 1300606574,
+          "name": "Little Nightmares III"
         },
         "game": {
-          "id": 1400817325,
-          "name": "Darwin's Paradox!"
+          "id": 1400726562,
+          "name": "Little Nightmares III"
         },
         "platform": {
           "id": 1500000128,
@@ -426,26 +457,26 @@
       }
     },
     "mcUser": {
-      "id": "1400817325",
+      "id": "1400744256",
       "max": 10,
-      "score": 7.9,
-      "reviewCount": 153,
-      "positiveCount": 92,
-      "neutralCount": 56,
-      "negativeCount": 5,
+      "score": 8.2,
+      "reviewCount": 1502,
+      "positiveCount": 1108,
+      "neutralCount": 271,
+      "negativeCount": 123,
       "sentiment": "Generally favorable",
-      "url": "/game/darwins-paradox/user-reviews/?platform=playstation-5"
+      "url": "/game/dragon-ball-sparking-zero/user-reviews/?platform=playstation-5"
     },
     "mcUserPlatform": {
-      "id": "1400817489",
+      "id": "1400853167",
       "max": 10,
-      "score": 7.6,
-      "reviewCount": 7,
-      "positiveCount": 4,
-      "neutralCount": 3,
-      "negativeCount": 0,
-      "sentiment": "Generally favorable",
-      "url": "/game/darwins-paradox/user-reviews/?platform=nintendo-switch-2"
+      "score": 0,
+      "reviewCount": 1,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 1,
+      "sentiment": null,
+      "url": "/game/dragon-ball-sparking-zero/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
