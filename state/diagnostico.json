@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-31T10:59:41.452Z",
-  "segundos": 36,
+  "at": "2026-12-31T13:13:19.776Z",
+  "segundos": 27,
   "contagens": {
     "eshop": 20944,
     "deals": 6958,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 213,
-  "metacriticRequests": 124,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70050000079172,
+      "title_id": 70010000077375,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 14,50",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "14.5"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-21T17:00:00Z",
+        "end_datetime": "2027-01-11T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000077375,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 14,50",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "14.5"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "11.99",
+        "start_datetime": "2026-12-21T17:00:00Z",
+        "end_datetime": "2027-01-11T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,217 +232,6 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcProduct": {
-      "id": 1300480547,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "Scribblenauts Showdown",
-      "slug": "scribblenauts-showdown",
-      "mustPlay": false,
-      "premiereYear": 2018,
-      "description": "The game is designed primarily to be played with friends: up to four players can partake in \"more than\" 25 mini-games, which are served up in different forms depending on which mode you select. Showdown is a competitive mode in which findin…",
-      "platform": "Nintendo Switch",
-      "criticScoreSummary": {
-        "url": "/game/scribblenauts-showdown/critic-reviews/",
-        "max": 100,
-        "score": 47,
-        "normalizedScore": 46.64,
-        "reviewCount": 20,
-        "positiveCount": 1,
-        "neutralCount": 11,
-        "negativeCount": 8,
-        "sentiment": "Generally unfavorable"
-      },
-      "releaseDate": "2018-03-06",
-      "releaseDateText": "2018-03-06",
-      "production": {
-        "companies": [
-          {
-            "id": 4000214193,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "Shiver Entertainment",
-            "url": "/company/shiver-entertainment/"
-          },
-          {
-            "id": 4000003816,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Warner Bros. Interactive Entertainment",
-            "url": "/company/warner-bros-interactive-entertainment/"
-          }
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "6-1-660500-52",
-          "filename": "6-1-660500-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 500,
-          "height": 500,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-660500-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        },
-        {
-          "id": "6-1-660343-13",
-          "filename": "6-1-660343-13.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 640,
-          "height": 1047,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/3/6-1-660343-13.jpg",
-          "mediaType": null,
-          "provider": "6"
-        }
-      ],
-      "video": null,
-      "genres": [
-        {
-          "id": 2300477188,
-          "name": "Action Puzzle"
-        }
-      ],
-      "rating": "E10+",
-      "countries": [
-        "North America",
-        "Europe",
-        "Australia",
-        "… +1"
-      ],
-      "platforms": [
-        {
-          "id": 1500000120,
-          "name": "PlayStation 4",
-          "criticScoreSummary": {
-            "url": "/game/scribblenauts-showdown/critic-reviews/?platform=playstation-4",
-            "max": 100,
-            "score": 64,
-            "normalizedScore": 64.25,
-            "reviewCount": 17,
-            "positiveCount": 3,
-            "neutralCount": 13,
-            "negativeCount": 1,
-            "sentiment": "Mixed or average"
-          },
-          "relatedGameId": 1400535688,
-          "isLeadPlatform": false,
-          "releaseDate": "2018-03-06",
-          "slug": "playstation-4"
-        },
-        {
-          "id": 1500000121,
-          "name": "Xbox One",
-          "criticScoreSummary": {
-            "url": "/game/scribblenauts-showdown/critic-reviews/?platform=xbox-one",
-            "max": 100,
-            "score": 66,
-            "normalizedScore": 65.5556,
-            "reviewCount": 9,
-            "positiveCount": 2,
-            "neutralCount": 7,
-            "negativeCount": 0,
-            "sentiment": "Mixed or average"
-          },
-          "relatedGameId": 1400535689,
-          "isLeadPlatform": false,
-          "releaseDate": "2018-03-06",
-          "slug": "xbox-one"
-        },
-        {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
-          "criticScoreSummary": {
-            "url": "/game/scribblenauts-showdown/critic-reviews/?platform=nintendo-switch",
-            "max": 100,
-            "score": 47,
-            "normalizedScore": 46.64,
-            "reviewCount": 20,
-            "positiveCount": 1,
-            "neutralCount": 11,
-            "negativeCount": 8,
-            "sentiment": "Generally unfavorable"
-          },
-          "relatedGameId": 1400535690,
-          "isLeadPlatform": true,
-          "releaseDate": "2018-03-06",
-          "slug": "nintendo-switch"
-        }
-      ],
-      "gameTaxonomy": {
-        "franchises": [
-          {
-            "id": 1100001287,
-            "name": "Scribblenauts"
-          }
-        ],
-        "family": {
-          "id": 1200477188,
-          "name": "Scribblenauts Showdown"
-        },
-        "title": {
-          "id": 1300480547,
-          "name": "Scribblenauts Showdown"
-        },
-        "game": {
-          "id": 1400535690,
-          "name": "Scribblenauts Showdown"
-        },
-        "platform": {
-          "id": 1500000124,
-          "name": "Nintendo Switch"
-        }
-      }
-    },
-    "mcUser": {
-      "id": "1400535690",
-      "max": 10,
-      "score": 4.3,
-      "reviewCount": 43,
-      "positiveCount": 9,
-      "neutralCount": 10,
-      "negativeCount": 24,
-      "sentiment": "Generally unfavorable",
-      "url": "/game/scribblenauts-showdown/user-reviews/?platform=nintendo-switch"
-    },
-    "mcUserPlatform": {
-      "id": "1400948715",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/just-dance-decades-of-hits/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
