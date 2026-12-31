@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-31T01:17:54.821Z",
-  "segundos": 27,
+  "at": "2026-12-31T03:03:50.613Z",
+  "segundos": 30,
   "contagens": {
     "eshop": 20931,
-    "deals": 7035,
+    "deals": 7037,
     "scored": 2651,
     "matched": 2664,
     "detailed": 3198,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 211,
-  "metacriticRequests": 6,
+  "metacriticRequests": 33,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,18 +186,18 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000079353,
+      "title_id": 70010000115959,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 13,99",
+        "amount": "R$ 15,99",
         "currency": "BRL",
-        "raw_value": "13.99"
+        "raw_value": "15.99"
       },
       "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-12-17T17:00:00Z",
+        "start_datetime": "2026-12-10T17:00:00Z",
         "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
@@ -210,18 +210,18 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000079353,
+      "title_id": 70010000115959,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 13,99",
+        "amount": "R$ 15,99",
         "currency": "BRL",
-        "raw_value": "13.99"
+        "raw_value": "15.99"
       },
       "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-12-17T17:00:00Z",
+        "start_datetime": "2026-12-10T17:00:00Z",
         "end_datetime": "2027-01-08T07:59:59Z"
       },
       "gold_point": {
@@ -232,6 +232,259 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300462948,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Celeste",
+      "slug": "celeste",
+      "mustPlay": true,
+      "premiereYear": 2018,
+      "description": "Help Madeline survive her journey to the top of Celeste Mountain in this super-tight, hand-crafted platformer from the creators of TowerFall.",
+      "platform": "Nintendo Switch",
+      "criticScoreSummary": {
+        "url": "/game/celeste/critic-reviews/",
+        "max": 100,
+        "score": 92,
+        "normalizedScore": 92.1818,
+        "reviewCount": 37,
+        "positiveCount": 36,
+        "neutralCount": 0,
+        "negativeCount": 0,
+        "sentiment": "Universal acclaim"
+      },
+      "releaseDate": "2018-01-25",
+      "releaseDateText": "2018-01-25",
+      "production": {
+        "companies": [
+          {
+            "id": 4000054283,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Maddy Makes Games",
+            "url": "/company/maddy-makes-games/"
+          },
+          {
+            "id": 4000054283,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Maddy Makes Games",
+            "url": "/company/maddy-makes-games/"
+          },
+          {
+            "id": 4000115638,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Limited Run Games",
+            "url": "/company/limited-run-games/"
+          },
+          "… +2"
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "6-1-625848-52",
+          "filename": "6-1-625848-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 300,
+          "height": 287,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-625848-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "6-1-694533-13",
+          "filename": "6-1-694533-13.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 938,
+          "height": 1548,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/3/6-1-694533-13.jpg",
+          "mediaType": null,
+          "provider": "6"
+        }
+      ],
+      "video": {
+        "videoId": 10113796,
+        "slug": "celeste",
+        "title": "Celeste - Piano Collections - Scattered And Lost",
+        "videoTitle": "Celeste - Piano Collections - Scattered And Lost",
+        "duration": 236,
+        "providerId": null,
+        "type": null,
+        "contentType": null,
+        "contentTypeId": 0,
+        "url": null,
+        "description": null,
+        "originalAirDate": "2019-01-21T08:16:00.000+00:00",
+        "displayDatePublished": {
+          "date": "2019-01-21T08:16:00.000+00:00",
+          "timezone": null
+        },
+        "seasonNumber": null,
+        "episodeNumber": null,
+        "images": [],
+        "jwPlayerId": "IudoRg5U",
+        "manifestUrl": "https://cdn.jwplayer.com/manifests/IudoRg5U.m3u8",
+        "embedUrl": "https://cdn.jwplayer.com/players/IudoRg5U.html",
+        "posterImages": [
+          {
+            "width": 720,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/hidc7ajl-720.jpg"
+          },
+          {
+            "width": 1280,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/hidc7ajl-1280.jpg"
+          }
+        ]
+      },
+      "genres": [
+        {
+          "id": 2300460241,
+          "name": "2D Platformer"
+        }
+      ],
+      "rating": "E10+",
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe",
+        "… +1"
+      ],
+      "platforms": [
+        {
+          "id": 1500000120,
+          "name": "PlayStation 4",
+          "criticScoreSummary": {
+            "url": "/game/celeste/critic-reviews/?platform=playstation-4",
+            "max": 100,
+            "score": 91,
+            "normalizedScore": 90.8,
+            "reviewCount": 7,
+            "positiveCount": 7,
+            "neutralCount": 0,
+            "negativeCount": 0,
+            "sentiment": "Universal acclaim"
+          },
+          "relatedGameId": 1400507605,
+          "isLeadPlatform": false,
+          "releaseDate": "2018-01-25",
+          "slug": "playstation-4"
+        },
+        {
+          "id": 1500000124,
+          "name": "Nintendo Switch",
+          "criticScoreSummary": {
+            "url": "/game/celeste/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": 92,
+            "normalizedScore": 92.1818,
+            "reviewCount": 37,
+            "positiveCount": 36,
+            "neutralCount": 0,
+            "negativeCount": 0,
+            "sentiment": "Universal acclaim"
+          },
+          "relatedGameId": 1400511309,
+          "isLeadPlatform": true,
+          "releaseDate": "2018-01-25",
+          "slug": "nintendo-switch"
+        },
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/celeste/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": 88,
+            "normalizedScore": 88,
+            "reviewCount": 22,
+            "positiveCount": 17,
+            "neutralCount": 1,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400513616,
+          "isLeadPlatform": false,
+          "releaseDate": "2018-01-25",
+          "slug": "pc"
+        },
+        "… +1"
+      ],
+      "gameTaxonomy": {
+        "franchises": [
+          {
+            "id": 1100008527,
+            "name": "Celeste"
+          }
+        ],
+        "family": {
+          "id": 1200460241,
+          "name": "Celeste"
+        },
+        "title": {
+          "id": 1300462948,
+          "name": "Celeste"
+        },
+        "game": {
+          "id": 1400511309,
+          "name": "Celeste"
+        },
+        "platform": {
+          "id": 1500000124,
+          "name": "Nintendo Switch"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400511309",
+      "max": 10,
+      "score": 8.7,
+      "reviewCount": 3145,
+      "positiveCount": 2732,
+      "neutralCount": 268,
+      "negativeCount": 145,
+      "sentiment": "Generally favorable",
+      "url": "/game/celeste/user-reviews/?platform=nintendo-switch"
+    },
+    "mcUserPlatform": {
+      "id": "1400919120",
+      "max": 10,
+      "score": 9,
+      "reviewCount": 5,
+      "positiveCount": 5,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": "Universal acclaim",
+      "url": "/game/godzilla-destroy-all-monsters-melee-remastered/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
