@@ -1,22 +1,21 @@
 {
-  "at": "2026-12-31T17:01:59.997Z",
-  "segundos": 122,
+  "at": "2026-12-31T19:00:23.167Z",
+  "segundos": 31,
   "contagens": {
-    "eshop": 20938,
-    "deals": 7065,
+    "eshop": 20943,
+    "deals": 7069,
     "scored": 2666,
-    "matched": 2679,
+    "matched": 2680,
     "detailed": 3229,
     "detailedV2": 3229
   },
   "fontes": {
     "eshop": "ok",
-    "eua": "ok",
     "precos": "ok",
-    "metacritic": "ok"
+    "metacritic": "indisponível (mantidos os dados anteriores)"
   },
-  "algoliaRequests": 863,
-  "metacriticRequests": 207,
+  "algoliaRequests": 213,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -187,12 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000054630,
+      "title_id": 70010000105516,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 0,00",
+        "amount": "R$ 16,00",
         "currency": "BRL",
-        "raw_value": "0"
+        "raw_value": "16"
+      },
+      "discount_price": {
+        "amount": "R$ 12,00",
+        "currency": "BRL",
+        "raw_value": "12",
+        "start_datetime": "2026-12-31T17:00:00Z",
+        "end_datetime": "2027-01-29T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -204,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000105516,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 16,00",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "16"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 12,00",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "12",
+        "start_datetime": "2026-12-31T17:00:00Z",
+        "end_datetime": "2027-01-29T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -226,362 +232,6 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcFinderKeys": [
-      "id",
-      "totalResults",
-      "items",
-      "… +2"
-    ],
-    "mcFinderItem": {
-      "id": 1300679027,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
-      "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo",
-      "premiereYear": 2025,
-      "releaseDate": "2025-06-05",
-      "rating": "E10+",
-      "rank": 1,
-      "seoUrl": null,
-      "image": {
-        "id": null,
-        "filename": "7-1749776519.jpg",
-        "dateCreated": {
-          "date": null,
-          "timezone": null
-        },
-        "alt": null,
-        "credits": null,
-        "path": null,
-        "cropGravity": null,
-        "crop": null,
-        "caption": null,
-        "typeName": null,
-        "imageUrl": null,
-        "width": 426,
-        "height": 617,
-        "sType": null,
-        "bucketType": "catalog",
-        "bucketPath": "/provider/7/2/7-1749776519.jpg",
-        "mediaType": null,
-        "provider": null
-      },
-      "criticScoreSummary": {
-        "url": "/game/the-legend-of-zelda-tears-of-the-kingdom-nintendo/critic-reviews/",
-        "max": 100,
-        "score": 95,
-        "reviewCount": 18,
-        "positiveCount": 18,
-        "neutralCount": 0,
-        "negativeCount": 0,
-        "sentiment": "Universal acclaim"
-      },
-      "genres": [
-        {
-          "id": null,
-          "name": "Open-World Action"
-        }
-      ],
-      "numberOfSeasons": 0,
-      "season": null,
-      "network": null,
-      "platforms": [
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2"
-        }
-      ],
-      "inTheaters": false,
-      "description": "Upgrade your adventures in Hyrule on the Nintendo Switch 2 system! Jump back into the Legend of Zelda: Breath of the Wild and The Legend of Zelda: Tears of the Kingdom games, now with enhanced resolution, increased frame rates, HDR support,…",
-      "duration": 0,
-      "streamingDates": {
-        "videoClosestPastAvailableDate": null,
-        "videoClosestFutureAvailableDate": null,
-        "videoClosestPastExpiryDate": null,
-        "videoClosestFutureExpiryDate": null,
-        "videoClosestPastAvailableNetworkId": null,
-        "videoClosestFutureAvailableNetworkId": null,
-        "videoClosestPastExpiryNetworkId": null,
-        "videoClosestFutureExpiryNetworkId": null,
-        "networkStreamingDates": null
-      },
-      "userScore": {
-        "score": 8.7
-      }
-    },
-    "mcProduct": {
-      "id": 1300449803,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "Thumper",
-      "slug": "thumper",
-      "mustPlay": false,
-      "premiereYear": 2016,
-      "description": "Thumper is a rhythm violence game. It combines classic rhythm-action with breakneck speed and brutal physicality. ",
-      "platform": "PlayStation 4",
-      "criticScoreSummary": {
-        "url": "/game/thumper/critic-reviews/",
-        "max": 100,
-        "score": 84,
-        "normalizedScore": 84.0179,
-        "reviewCount": 40,
-        "positiveCount": 36,
-        "neutralCount": 4,
-        "negativeCount": 0,
-        "sentiment": "Generally favorable"
-      },
-      "releaseDate": "2016-10-10",
-      "releaseDateText": "2016-10-10",
-      "production": {
-        "companies": [
-          {
-            "id": 4000114667,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "Drool",
-            "url": "/company/drool/"
-          },
-          {
-            "id": 4000114667,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Drool",
-            "url": "/company/drool/"
-          },
-          {
-            "id": 4000115638,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Limited Run Games",
-            "url": "/company/limited-run-games/"
-          }
-        ],
-        "officialSite": null,
-        "crew": [
-          {
-            "id": 3002155538,
-            "name": "Marc Flury",
-            "roles": [
-              "Directed By"
-            ],
-            "slug": "marc-flury"
-          },
-          {
-            "id": 3011275706,
-            "name": "Brian Gibson",
-            "roles": [
-              "Directed By"
-            ],
-            "slug": "brian-gibson"
-          },
-          {
-            "id": 3002155538,
-            "name": "Marc Flury",
-            "roles": [
-              "Written By"
-            ],
-            "slug": "marc-flury"
-          },
-          "… +2"
-        ]
-      },
-      "images": [
-        {
-          "id": "6-1-589470-52",
-          "filename": "6-1-589470-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 640,
-          "height": 640,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-589470-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        },
-        {
-          "id": "6-1-675963-13",
-          "filename": "6-1-675963-13.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 1521,
-          "height": 1905,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/3/6-1-675963-13.jpg",
-          "mediaType": null,
-          "provider": "6"
-        }
-      ],
-      "video": {
-        "videoId": 10110101,
-        "slug": "thumper",
-        "title": "Thumper - Release Trailer",
-        "videoTitle": "Thumper - Release Trailer",
-        "duration": 77,
-        "providerId": null,
-        "type": null,
-        "contentType": null,
-        "contentTypeId": 0,
-        "url": null,
-        "description": null,
-        "originalAirDate": "2016-10-10T12:01:00.000+00:00",
-        "displayDatePublished": {
-          "date": "2016-10-10T12:01:00.000+00:00",
-          "timezone": null
-        },
-        "seasonNumber": null,
-        "episodeNumber": null,
-        "images": [],
-        "jwPlayerId": "BRO8BV5N",
-        "manifestUrl": "https://cdn.jwplayer.com/manifests/BRO8BV5N.m3u8",
-        "embedUrl": "https://cdn.jwplayer.com/players/BRO8BV5N.html",
-        "posterImages": [
-          {
-            "width": 720,
-            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/sRF0SVfD-720.jpg"
-          },
-          {
-            "width": 1280,
-            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/sRF0SVfD-1280.jpg"
-          }
-        ]
-      },
-      "genres": [
-        {
-          "id": 2300447756,
-          "name": "Rhythm"
-        }
-      ],
-      "rating": "E10+",
-      "countries": [
-        "North America",
-        "Japan",
-        "Europe",
-        "… +1"
-      ],
-      "platforms": [
-        {
-          "id": 1500000019,
-          "name": "PC",
-          "criticScoreSummary": {
-            "url": "/game/thumper/critic-reviews/?platform=pc",
-            "max": 100,
-            "score": 86,
-            "normalizedScore": 85.7222,
-            "reviewCount": 11,
-            "positiveCount": 9,
-            "neutralCount": 1,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
-          },
-          "relatedGameId": 1400485731,
-          "isLeadPlatform": false,
-          "releaseDate": "2016-10-10",
-          "slug": "pc"
-        },
-        {
-          "id": 1500000120,
-          "name": "PlayStation 4",
-          "criticScoreSummary": {
-            "url": "/game/thumper/critic-reviews/?platform=playstation-4",
-            "max": 100,
-            "score": 84,
-            "normalizedScore": 84.0179,
-            "reviewCount": 40,
-            "positiveCount": 36,
-            "neutralCount": 4,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
-          },
-          "relatedGameId": 1400491318,
-          "isLeadPlatform": true,
-          "releaseDate": "2016-10-10",
-          "slug": "playstation-4"
-        },
-        {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
-          "criticScoreSummary": {
-            "url": "/game/thumper/critic-reviews/?platform=nintendo-switch",
-            "max": 100,
-            "score": 85,
-            "normalizedScore": 85.4545,
-            "reviewCount": 16,
-            "positiveCount": 14,
-            "neutralCount": 1,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
-          },
-          "relatedGameId": 1400511575,
-          "isLeadPlatform": false,
-          "releaseDate": "2017-05-18",
-          "slug": "nintendo-switch"
-        },
-        "… +3"
-      ],
-      "gameTaxonomy": {
-        "franchises": [],
-        "family": {
-          "id": 1200447756,
-          "name": "Thumper"
-        },
-        "title": {
-          "id": 1300449803,
-          "name": "Thumper"
-        },
-        "game": {
-          "id": 1400491318,
-          "name": "Thumper"
-        },
-        "platform": {
-          "id": 1500000120,
-          "name": "PlayStation 4"
-        }
-      }
-    },
-    "mcUser": {
-      "id": "1400616764",
-      "max": 10,
-      "score": 7.8,
-      "reviewCount": 85,
-      "positiveCount": 60,
-      "neutralCount": 16,
-      "negativeCount": 9,
-      "sentiment": "Generally favorable",
-      "url": "/game/everhood/user-reviews/?platform=nintendo-switch"
-    },
-    "mcUserPlatform": {
-      "id": "1400576296",
-      "max": 10,
-      "score": 7.2,
-      "reviewCount": 10,
-      "positiveCount": 7,
-      "neutralCount": 1,
-      "negativeCount": 2,
-      "sentiment": "Mixed or average",
-      "url": "/game/rock-of-ages-3-make-and-break/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
@@ -589,7 +239,7 @@
     "antes": 745,
     "depois": 738,
     "eua": {
-      "conferidos": 562,
+      "conferidos": 0,
       "aVenda": 0
     },
     "dlc": 7
