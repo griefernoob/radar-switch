@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-31T22:51:39.421Z",
-  "segundos": 37,
+  "at": "2027-01-01T01:26:35.427Z",
+  "segundos": 40,
   "contagens": {
-    "eshop": 20979,
+    "eshop": 20980,
     "deals": 7101,
     "scored": 2666,
     "matched": 2680,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 213,
-  "metacriticRequests": 23,
+  "metacriticRequests": 50,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000105516,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 16,00",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "16"
+        "raw_value": "11.99"
       },
       "discount_price": {
-        "amount": "R$ 12,00",
+        "amount": "R$ 10,79",
         "currency": "BRL",
-        "raw_value": "12",
-        "start_datetime": "2026-12-31T17:00:00Z",
-        "end_datetime": "2027-01-29T07:59:59Z"
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000105516,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 16,00",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "16"
+        "raw_value": "11.99"
       },
       "discount_price": {
-        "amount": "R$ 12,00",
+        "amount": "R$ 10,79",
         "currency": "BRL",
-        "raw_value": "12",
-        "start_datetime": "2026-12-31T17:00:00Z",
-        "end_datetime": "2027-01-29T07:59:59Z"
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -234,43 +234,43 @@
       }
     },
     "mcProduct": {
-      "id": 1300606574,
+      "id": 1300776292,
       "type": "game-title",
       "typeId": 13,
-      "title": "Little Nightmares III",
-      "slug": "little-nightmares-iii",
+      "title": "RACCOIN: Chaos Max Edition",
+      "slug": "raccoin-chaos-max-edition",
       "mustPlay": false,
-      "premiereYear": 2025,
-      "description": "Embark on a new adventure in the unique world of Little Nightmares.\n\nIn Little Nightmares III, you follow the journey of Low & Alone, as they search for a path that could lead them out of the Nowhere.\n\nTrapped within the Spiral, a cluster o…",
-      "platform": "PlayStation 5",
+      "premiereYear": 2026,
+      "description": "RACCOIN is a roguelike deckbuilder where you combine special coins with powerful items to trigger wildly satisfying combos.\r\n\r\nRACCOIN: Chaos Max Edition blends the chaotic fun of classic arcade coin pushers with the element of roguelike de…",
+      "platform": "Nintendo Switch 2",
       "criticScoreSummary": {
-        "url": "/game/little-nightmares-iii/critic-reviews/",
+        "url": "/game/raccoin-chaos-max-edition/critic-reviews/",
         "max": 100,
-        "score": 71,
-        "normalizedScore": 70.6292,
-        "reviewCount": 78,
-        "positiveCount": 40,
-        "neutralCount": 35,
+        "score": 65,
+        "normalizedScore": 64.5,
+        "reviewCount": 5,
+        "positiveCount": 1,
+        "neutralCount": 4,
         "negativeCount": 0,
         "sentiment": "Mixed or average"
       },
-      "releaseDate": "2025-10-10",
-      "releaseDateText": "2025-10-10",
+      "releaseDate": "2026-11-10",
+      "releaseDateText": "2026-11-10",
       "production": {
         "companies": [
           {
-            "id": 4000018342,
+            "id": 4000250315,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Supermassive Games",
-            "url": "/company/supermassive-games/"
+            "name": "Doraccoon",
+            "url": null
           },
           {
-            "id": 4000001716,
+            "id": 4000121829,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Bandai Namco Games",
-            "url": "/company/bandai-namco-games/"
+            "name": "Playstack",
+            "url": "/company/playstack/"
           }
         ],
         "officialSite": null,
@@ -278,8 +278,8 @@
       },
       "images": [
         {
-          "id": "7-1753293853",
-          "filename": "7-1753293853.jpg",
+          "id": "6-1-1252039-59",
+          "filename": "6-1-1252039-59.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -292,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 616,
-          "height": 353,
+          "width": 720,
+          "height": 720,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1753293853.jpg",
+          "bucketPath": "/provider/6/12/6-1-1252039-59.jpg",
           "mediaType": null,
-          "provider": "7"
+          "provider": "6"
         },
         {
-          "id": "7-1753293864",
-          "filename": "7-1753293864.jpg",
+          "id": "7-1795640568",
+          "filename": "7-1795640568.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -315,168 +315,129 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 297,
-          "height": 436,
+          "width": 280,
+          "height": 421,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1753293864.jpg",
+          "bucketPath": "/provider/7/2/7-1795640568.jpg",
           "mediaType": null,
           "provider": "7"
         }
       ],
-      "video": {
-        "videoId": 9134118,
-        "slug": "little-nightmares-iii",
-        "title": "Little Nightmares III – 'You're Being Watched' Trailer",
-        "videoTitle": "Little Nightmares III – 'You're Being Watched' Trailer",
-        "duration": 104,
-        "providerId": null,
-        "type": null,
-        "contentType": null,
-        "contentTypeId": 0,
-        "url": null,
-        "description": null,
-        "originalAirDate": "2024-10-31T06:37:00.000+00:00",
-        "displayDatePublished": {
-          "date": "2024-10-31T06:37:00.000+00:00",
-          "timezone": null
-        },
-        "seasonNumber": null,
-        "episodeNumber": null,
-        "images": [],
-        "jwPlayerId": "7WlY9UKK",
-        "manifestUrl": "https://cdn.jwplayer.com/manifests/7WlY9UKK.m3u8",
-        "embedUrl": "https://cdn.jwplayer.com/players/7WlY9UKK.html",
-        "posterImages": [
-          {
-            "width": 720,
-            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/610172ai-720.jpg"
-          },
-          {
-            "width": 1280,
-            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/610172ai-1280.jpg"
-          }
-        ]
-      },
+      "video": null,
       "genres": [
         {
-          "id": 2300599972,
-          "name": "2D Platformer"
+          "id": 2300690735,
+          "name": "Arcade"
         }
       ],
-      "rating": "T",
+      "rating": "E10+",
       "countries": [
         "North America",
         "Japan",
         "Europe",
-        "… +3"
+        "… +1"
       ],
       "platforms": [
         {
           "id": 1500000128,
           "name": "PlayStation 5",
           "criticScoreSummary": {
-            "url": "/game/little-nightmares-iii/critic-reviews/?platform=playstation-5",
+            "url": "/game/raccoin-chaos-max-edition/critic-reviews/?platform=playstation-5",
             "max": 100,
-            "score": 71,
-            "normalizedScore": 70.6292,
-            "reviewCount": 78,
-            "positiveCount": 40,
-            "neutralCount": 35,
-            "negativeCount": 0,
-            "sentiment": "Mixed or average"
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
           },
-          "relatedGameId": 1400726562,
-          "isLeadPlatform": true,
-          "releaseDate": "2025-10-10",
+          "relatedGameId": 1400923917,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-11-10",
           "slug": "playstation-5"
         },
         {
           "id": 1500000129,
           "name": "Xbox Series X",
           "criticScoreSummary": {
-            "url": "/game/little-nightmares-iii/critic-reviews/?platform=xbox-series-x",
+            "url": "/game/raccoin-chaos-max-edition/critic-reviews/?platform=xbox-series-x",
             "max": 100,
-            "score": 72,
-            "normalizedScore": 72,
-            "reviewCount": 6,
-            "positiveCount": 3,
-            "neutralCount": 2,
-            "negativeCount": 0,
-            "sentiment": "Mixed or average"
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
           },
-          "relatedGameId": 1400726563,
+          "relatedGameId": 1400923918,
           "isLeadPlatform": false,
-          "releaseDate": "2025-10-10",
+          "releaseDate": "2026-11-10",
           "slug": "xbox-series-x"
         },
         {
-          "id": 1500000019,
-          "name": "PC",
+          "id": 1500000154,
+          "name": "Nintendo Switch 2",
           "criticScoreSummary": {
-            "url": "/game/little-nightmares-iii/critic-reviews/?platform=pc",
+            "url": "/game/raccoin-chaos-max-edition/critic-reviews/?platform=nintendo-switch-2",
             "max": 100,
-            "score": 69,
-            "normalizedScore": 68.5385,
-            "reviewCount": 23,
-            "positiveCount": 7,
-            "neutralCount": 14,
-            "negativeCount": 1,
+            "score": 65,
+            "normalizedScore": 64.5,
+            "reviewCount": 5,
+            "positiveCount": 1,
+            "neutralCount": 4,
+            "negativeCount": 0,
             "sentiment": "Mixed or average"
           },
-          "relatedGameId": 1400726564,
-          "isLeadPlatform": false,
-          "releaseDate": "2025-10-10",
-          "slug": "pc"
-        },
-        "… +4"
+          "relatedGameId": 1400923919,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-11-10",
+          "slug": "nintendo-switch-2"
+        }
       ],
       "gameTaxonomy": {
-        "franchises": [
-          {
-            "id": 1100006926,
-            "name": "Little Nightmares"
-          }
-        ],
+        "franchises": [],
         "family": {
-          "id": 1200599972,
-          "name": "Little Nightmares III"
+          "id": 1200690735,
+          "name": "RACCOIN: Coin Pusher Roguelike"
         },
         "title": {
-          "id": 1300606574,
-          "name": "Little Nightmares III"
+          "id": 1300776292,
+          "name": "RACCOIN: Chaos Max Edition"
         },
         "game": {
-          "id": 1400726562,
-          "name": "Little Nightmares III"
+          "id": 1400923919,
+          "name": "RACCOIN: Chaos Max Edition"
         },
         "platform": {
-          "id": 1500000128,
-          "name": "PlayStation 5"
+          "id": 1500000154,
+          "name": "Nintendo Switch 2"
         }
       }
     },
     "mcUser": {
-      "id": "1400744256",
+      "id": "1400914654",
       "max": 10,
-      "score": 8.2,
-      "reviewCount": 1502,
-      "positiveCount": 1108,
-      "neutralCount": 271,
-      "negativeCount": 123,
+      "score": 7.6,
+      "reviewCount": 12,
+      "positiveCount": 9,
+      "neutralCount": 1,
+      "negativeCount": 2,
       "sentiment": "Generally favorable",
-      "url": "/game/dragon-ball-sparking-zero/user-reviews/?platform=playstation-5"
+      "url": "/game/anomalith/user-reviews/?platform=pc"
     },
     "mcUserPlatform": {
-      "id": "1400853167",
+      "id": "1400914653",
       "max": 10,
       "score": 0,
-      "reviewCount": 1,
-      "positiveCount": 0,
+      "reviewCount": 2,
+      "positiveCount": 2,
       "neutralCount": 0,
-      "negativeCount": 1,
+      "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/dragon-ball-sparking-zero/user-reviews/?platform=nintendo-switch"
+      "url": "/game/anomalith/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
