@@ -1,11 +1,11 @@
 {
-  "at": "2027-01-01T16:57:57.381Z",
-  "segundos": 32,
+  "at": "2027-01-01T19:03:20.159Z",
+  "segundos": 28,
   "contagens": {
-    "eshop": 20975,
-    "deals": 6832,
+    "eshop": 20973,
+    "deals": 6851,
     "scored": 2666,
-    "matched": 2680,
+    "matched": 2679,
     "detailed": 3229,
     "detailedV2": 3229
   },
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 213,
-  "metacriticRequests": 90,
+  "metacriticRequests": 8,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000094248,
+      "title_id": 70010000077375,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 15,80",
+        "amount": "R$ 14,50",
         "currency": "BRL",
-        "raw_value": "15.8"
+        "raw_value": "14.5"
       },
       "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-12-14T17:00:00Z",
-        "end_datetime": "2027-01-05T07:59:59Z"
+        "start_datetime": "2026-12-21T17:00:00Z",
+        "end_datetime": "2027-01-11T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000094248,
+      "title_id": 70010000077375,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 15,80",
+        "amount": "R$ 14,50",
         "currency": "BRL",
-        "raw_value": "15.8"
+        "raw_value": "14.5"
       },
       "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-12-14T17:00:00Z",
-        "end_datetime": "2027-01-05T07:59:59Z"
+        "start_datetime": "2026-12-21T17:00:00Z",
+        "end_datetime": "2027-01-11T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -234,43 +234,43 @@
       }
     },
     "mcProduct": {
-      "id": 1300446854,
+      "id": 1300469875,
       "type": "game-title",
       "typeId": 13,
-      "title": "Ancestors: The Humankind Odyssey",
-      "slug": "ancestors-the-humankind-odyssey",
+      "title": "Suicide Guy",
+      "slug": "suicide-guy",
       "mustPlay": false,
-      "premiereYear": 2019,
-      "description": "Ancestors: The Humankind Odyssey is a third-person open world survival game from independent studio Panache Digital Games and published by Private Division. From Creative Director Patrice Désilets, experience the beauty and danger of Africa…",
-      "platform": "PC",
+      "premiereYear": 2018,
+      "description": "Suicide Guy is set in the incredible and extraordinary dreams of its protagonist. What would you do in order to save the thing you love most? Immerse yourself into his weird dreams and help him to wake up before it's too late.",
+      "platform": "Nintendo Switch",
       "criticScoreSummary": {
-        "url": "/game/ancestors-the-humankind-odyssey/critic-reviews/",
+        "url": "/game/suicide-guy/critic-reviews/",
         "max": 100,
-        "score": 64,
-        "normalizedScore": 63.8901,
-        "reviewCount": 77,
-        "positiveCount": 28,
-        "neutralCount": 37,
-        "negativeCount": 6,
+        "score": 55,
+        "normalizedScore": 55,
+        "reviewCount": 7,
+        "positiveCount": 0,
+        "neutralCount": 7,
+        "negativeCount": 0,
         "sentiment": "Mixed or average"
       },
-      "releaseDate": "2019-08-27",
-      "releaseDateText": "2019-08-27",
+      "releaseDate": "2018-05-10",
+      "releaseDateText": "2018-05-10",
       "production": {
         "companies": [
           {
-            "id": 4000109599,
+            "id": 4000102057,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Panache Digital Games",
-            "url": null
+            "name": "Chubby Pixel",
+            "url": "/company/chubby-pixel/"
           },
           {
-            "id": 4000127606,
+            "id": 4000102057,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Private Division",
-            "url": "/company/private-division/"
+            "name": "Chubby Pixel",
+            "url": "/company/chubby-pixel/"
           }
         ],
         "officialSite": null,
@@ -278,8 +278,8 @@
       },
       "images": [
         {
-          "id": "6-1-735472-52",
-          "filename": "6-1-735472-52.jpg",
+          "id": "6-1-668639-52",
+          "filename": "6-1-668639-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -292,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 1024,
-          "height": 576,
+          "width": 300,
+          "height": 287,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-735472-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-668639-52.jpg",
           "mediaType": null,
           "provider": "6"
         },
         {
-          "id": "6-1-735472-52",
-          "filename": "6-1-735472-52.jpg",
+          "id": "6-1-668639-52",
+          "filename": "6-1-668639-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -315,53 +315,20 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 1024,
-          "height": 576,
+          "width": 300,
+          "height": 287,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-735472-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-668639-52.jpg",
           "mediaType": null,
           "provider": "6"
         }
       ],
-      "video": {
-        "videoId": 10114894,
-        "slug": "ancestors-the-humankind-odyssey",
-        "title": "Ancestors: The Humankind Odyssey - Expand Trailer",
-        "videoTitle": "Ancestors: The Humankind Odyssey - Expand Trailer",
-        "duration": 169,
-        "providerId": null,
-        "type": null,
-        "contentType": null,
-        "contentTypeId": 0,
-        "url": null,
-        "description": null,
-        "originalAirDate": "2019-05-23T07:49:00.000+00:00",
-        "displayDatePublished": {
-          "date": "2019-05-23T07:49:00.000+00:00",
-          "timezone": null
-        },
-        "seasonNumber": null,
-        "episodeNumber": null,
-        "images": [],
-        "jwPlayerId": "iokchrJw",
-        "manifestUrl": "https://cdn.jwplayer.com/manifests/iokchrJw.m3u8",
-        "embedUrl": "https://cdn.jwplayer.com/players/iokchrJw.html",
-        "posterImages": [
-          {
-            "width": 720,
-            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/rwsy23b6-720.jpg"
-          },
-          {
-            "width": 1280,
-            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/rwsy23b6-1280.jpg"
-          }
-        ]
-      },
+      "video": null,
       "genres": [
         {
-          "id": 2300444812,
-          "name": "Survival"
+          "id": 2300466802,
+          "name": "Action Adventure"
         }
       ],
       "rating": "T",
@@ -373,111 +340,104 @@
       ],
       "platforms": [
         {
-          "id": 1500000120,
-          "name": "PlayStation 4",
-          "criticScoreSummary": {
-            "url": "/game/ancestors-the-humankind-odyssey/critic-reviews/?platform=playstation-4",
-            "max": 100,
-            "score": 70,
-            "normalizedScore": 70,
-            "reviewCount": 16,
-            "positiveCount": 7,
-            "neutralCount": 9,
-            "negativeCount": 0,
-            "sentiment": "Mixed or average"
-          },
-          "relatedGameId": 1400482676,
-          "isLeadPlatform": false,
-          "releaseDate": "2019-12-06",
-          "slug": "playstation-4"
-        },
-        {
           "id": 1500000019,
           "name": "PC",
           "criticScoreSummary": {
-            "url": "/game/ancestors-the-humankind-odyssey/critic-reviews/?platform=pc",
+            "url": "/game/suicide-guy/critic-reviews/?platform=pc",
             "max": 100,
-            "score": 64,
-            "normalizedScore": 63.8901,
-            "reviewCount": 77,
-            "positiveCount": 28,
-            "neutralCount": 37,
-            "negativeCount": 6,
-            "sentiment": "Mixed or average"
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": 2,
+            "positiveCount": 0,
+            "neutralCount": 1,
+            "negativeCount": 1,
+            "sentiment": null
           },
-          "relatedGameId": 1400482677,
-          "isLeadPlatform": true,
-          "releaseDate": "2019-08-27",
+          "relatedGameId": 1400518400,
+          "isLeadPlatform": false,
+          "releaseDate": "2017-07-14",
           "slug": "pc"
         },
         {
-          "id": 1500000121,
-          "name": "Xbox One",
+          "id": 1500000120,
+          "name": "PlayStation 4",
           "criticScoreSummary": {
-            "url": "/game/ancestors-the-humankind-odyssey/critic-reviews/?platform=xbox-one",
+            "url": "/game/suicide-guy/critic-reviews/?platform=playstation-4",
             "max": 100,
-            "score": 72,
-            "normalizedScore": 72.0909,
-            "reviewCount": 10,
-            "positiveCount": 3,
+            "score": 70,
+            "normalizedScore": 69.75,
+            "reviewCount": 4,
+            "positiveCount": 1,
+            "neutralCount": 3,
+            "negativeCount": 0,
+            "sentiment": "Mixed or average"
+          },
+          "relatedGameId": 1400538389,
+          "isLeadPlatform": false,
+          "releaseDate": "2018-02-22",
+          "slug": "playstation-4"
+        },
+        {
+          "id": 1500000124,
+          "name": "Nintendo Switch",
+          "criticScoreSummary": {
+            "url": "/game/suicide-guy/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": 55,
+            "normalizedScore": 55,
+            "reviewCount": 7,
+            "positiveCount": 0,
             "neutralCount": 7,
             "negativeCount": 0,
             "sentiment": "Mixed or average"
           },
-          "relatedGameId": 1400482678,
-          "isLeadPlatform": false,
-          "releaseDate": "2019-12-06",
-          "slug": "xbox-one"
-        },
-        "… +3"
+          "relatedGameId": 1400541459,
+          "isLeadPlatform": true,
+          "releaseDate": "2018-05-10",
+          "slug": "nintendo-switch"
+        }
       ],
       "gameTaxonomy": {
-        "franchises": [],
+        "franchises": [
+          {
+            "id": 1100006862,
+            "name": "Suicide Guy"
+          }
+        ],
         "family": {
-          "id": 1200444812,
-          "name": "Ancestors: The Humankind Odyssey"
+          "id": 1200466802,
+          "name": "Suicide Guy"
         },
         "title": {
-          "id": 1300446854,
-          "name": "Ancestors: The Humankind Odyssey"
+          "id": 1300469875,
+          "name": "Suicide Guy"
         },
         "game": {
-          "id": 1400482677,
-          "name": "Ancestors: The Humankind Odyssey"
+          "id": 1400541459,
+          "name": "Suicide Guy"
         },
         "platform": {
-          "id": 1500000019,
-          "name": "PC"
+          "id": 1500000124,
+          "name": "Nintendo Switch"
         }
       }
     },
     "mcUser": {
-      "id": "1400482677",
+      "id": "1400541459",
       "max": 10,
-      "score": 6,
-      "reviewCount": 330,
-      "positiveCount": 157,
-      "neutralCount": 59,
-      "negativeCount": 114,
+      "score": 5.9,
+      "reviewCount": 31,
+      "positiveCount": 12,
+      "neutralCount": 7,
+      "negativeCount": 12,
       "sentiment": "Mixed or average",
-      "url": "/game/ancestors-the-humankind-odyssey/user-reviews/?platform=pc"
-    },
-    "mcUserPlatform": {
-      "id": "1400962317",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/ancestors-the-humankind-odyssey/user-reviews/?platform=nintendo-switch-2"
+      "url": "/game/suicide-guy/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 745,
-    "depois": 738,
+    "antes": 746,
+    "depois": 739,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
