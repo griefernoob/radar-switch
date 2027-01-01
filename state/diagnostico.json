@@ -1,11 +1,11 @@
 {
-  "at": "2027-01-01T20:54:50.106Z",
-  "segundos": 62,
+  "at": "2027-01-01T22:50:25.463Z",
+  "segundos": 37,
   "contagens": {
     "eshop": 20980,
     "deals": 6855,
     "scored": 2666,
-    "matched": 2680,
+    "matched": 2679,
     "detailed": 3229,
     "detailedV2": 3229
   },
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 213,
-  "metacriticRequests": 103,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -232,213 +232,6 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcProduct": {
-      "id": 1300689196,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "Grim Trials",
-      "slug": "grim-trials",
-      "mustPlay": false,
-      "premiereYear": 2026,
-      "description": " Prove your worth. Hack and blast your way through the Grim Trials. Explore the (after)life of the Academy – a training ground for aspiring Grim Reapers. Befriend fellow Reapers, learn from your mentors, and uncover the secrets of your life…",
-      "platform": "PlayStation 5",
-      "criticScoreSummary": {
-        "url": "/game/grim-trials/critic-reviews/",
-        "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": 2,
-        "positiveCount": 1,
-        "neutralCount": 1,
-        "negativeCount": 0,
-        "sentiment": null
-      },
-      "releaseDate": "2026-08-20",
-      "releaseDateText": "2026-08-20",
-      "production": {
-        "companies": [
-          {
-            "id": 4000244410,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "Glory Jam",
-            "url": null
-          },
-          {
-            "id": 4000161750,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "Soft Source Pte Ltd",
-            "url": "/company/soft-source-pte-ltd/"
-          }
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "6-1-1248881-59",
-          "filename": "6-1-1248881-59.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 700,
-          "height": 700,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1248881-59.jpg",
-          "mediaType": null,
-          "provider": "6"
-        },
-        {
-          "id": "6-1-1248881-59",
-          "filename": "6-1-1248881-59.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 700,
-          "height": 700,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1248881-59.jpg",
-          "mediaType": null,
-          "provider": "6"
-        }
-      ],
-      "video": null,
-      "genres": [
-        {
-          "id": 2300681389,
-          "name": "Action RPG"
-        }
-      ],
-      "rating": "T",
-      "countries": [
-        "North America",
-        "Japan",
-        "Europe",
-        "… +2"
-      ],
-      "platforms": [
-        {
-          "id": 1500000019,
-          "name": "PC",
-          "criticScoreSummary": {
-            "url": "/game/grim-trials/critic-reviews/?platform=pc",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": 1,
-            "positiveCount": 1,
-            "neutralCount": 0,
-            "negativeCount": 0,
-            "sentiment": null
-          },
-          "relatedGameId": 1400842408,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-08-20",
-          "slug": "pc"
-        },
-        {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
-          "criticScoreSummary": {
-            "url": "/game/grim-trials/critic-reviews/?platform=nintendo-switch",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400921587,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-08-20",
-          "slug": "nintendo-switch"
-        },
-        {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2",
-          "criticScoreSummary": {
-            "url": "/game/grim-trials/critic-reviews/?platform=nintendo-switch-2",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400921586,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-08-20",
-          "slug": "nintendo-switch-2"
-        },
-        "… +2"
-      ],
-      "gameTaxonomy": {
-        "franchises": [],
-        "family": {
-          "id": 1200681389,
-          "name": "Grim Trials"
-        },
-        "title": {
-          "id": 1300689196,
-          "name": "Grim Trials"
-        },
-        "game": {
-          "id": 1400921585,
-          "name": "Grim Trials"
-        },
-        "platform": {
-          "id": 1500000128,
-          "name": "PlayStation 5"
-        }
-      }
-    },
-    "mcUser": {
-      "id": "1400921585",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 1,
-      "positiveCount": 0,
-      "neutralCount": 1,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/grim-trials/user-reviews/?platform=playstation-5"
-    },
-    "mcUserPlatform": {
-      "id": "1400921587",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/grim-trials/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
