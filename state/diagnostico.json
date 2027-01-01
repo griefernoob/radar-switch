@@ -1,9 +1,9 @@
 {
-  "at": "2027-01-01T07:30:29.330Z",
-  "segundos": 41,
+  "at": "2027-01-01T09:03:34.541Z",
+  "segundos": 25,
   "contagens": {
-    "eshop": 20978,
-    "deals": 7101,
+    "eshop": 20979,
+    "deals": 6817,
     "scored": 2666,
     "matched": 2680,
     "detailed": 3229,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 213,
-  "metacriticRequests": 21,
+  "metacriticRequests": 6,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -232,177 +232,6 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
-    },
-    "mcProduct": {
-      "id": 1300784258,
-      "type": "game-title",
-      "typeId": 13,
-      "title": "Distorted - The Last Patient",
-      "slug": "distorted-the-last-patient",
-      "mustPlay": false,
-      "premiereYear": 2026,
-      "description": "※本作は日本語に対応しておりません。\n病院は人を癒す場所である。しかし、この病院は決してあなたをそこから出してくれない。\n\n『Distorted: The Last Patient』では、誰も口にしようとしない、長らく閉鎖された病院を調査する任務を負う。あなたの任務は一見するとルーティンワークのようだ。毎日病院を訪れ、病棟を巡回し、報告されている現象が超常現象なのかどうかを判断する。\n\n建物は冷たく、ネオンの光に照らされた静寂に包まれている。無菌的で、整然としている。そして、…",
-      "platform": "Nintendo Switch",
-      "criticScoreSummary": {
-        "url": "/game/distorted-the-last-patient/critic-reviews/",
-        "max": 100,
-        "score": null,
-        "normalizedScore": null,
-        "reviewCount": null,
-        "positiveCount": null,
-        "neutralCount": null,
-        "negativeCount": null,
-        "sentiment": null
-      },
-      "releaseDate": "2026-12-10",
-      "releaseDateText": "2026-12-10",
-      "production": {
-        "companies": [
-          {
-            "id": 4000139987,
-            "typeId": 1,
-            "typeName": "Developer",
-            "name": "EpiXR Games",
-            "url": "/company/epixr-games/"
-          },
-          {
-            "id": 4000139987,
-            "typeId": 2,
-            "typeName": "Publisher",
-            "name": "EpiXR Games",
-            "url": "/company/epixr-games/"
-          }
-        ],
-        "officialSite": null,
-        "crew": []
-      },
-      "images": [
-        {
-          "id": "6-1-1323295-52",
-          "filename": "6-1-1323295-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "mainImage",
-          "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1323295-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        },
-        {
-          "id": "6-1-1323295-52",
-          "filename": "6-1-1323295-52.jpg",
-          "dateCreated": {
-            "date": null,
-            "timezone": null
-          },
-          "alt": null,
-          "credits": null,
-          "path": null,
-          "cropGravity": null,
-          "crop": null,
-          "caption": null,
-          "typeName": "cardImage",
-          "imageUrl": null,
-          "width": 1024,
-          "height": 1024,
-          "sType": null,
-          "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1323295-52.jpg",
-          "mediaType": null,
-          "provider": "6"
-        }
-      ],
-      "video": null,
-      "genres": [
-        {
-          "id": 2300776060,
-          "name": "First-Person Adventure"
-        }
-      ],
-      "rating": "T",
-      "countries": [
-        "North America",
-        "Japan"
-      ],
-      "platforms": [
-        {
-          "id": 1500000124,
-          "name": "Nintendo Switch",
-          "criticScoreSummary": {
-            "url": "/game/distorted-the-last-patient/critic-reviews/?platform=nintendo-switch",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400979918,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-12-10",
-          "slug": "nintendo-switch"
-        }
-      ],
-      "gameTaxonomy": {
-        "franchises": [
-          {
-            "id": 1100014742,
-            "name": "Distorted"
-          }
-        ],
-        "family": {
-          "id": 1200776060,
-          "name": "Distorted - The Last Patient"
-        },
-        "title": {
-          "id": 1300784258,
-          "name": "Distorted - The Last Patient"
-        },
-        "game": {
-          "id": 1400979918,
-          "name": "Distorted - The Last Patient"
-        },
-        "platform": {
-          "id": 1500000124,
-          "name": "Nintendo Switch"
-        }
-      }
-    },
-    "mcUser": {
-      "id": "1400979918",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/distorted-the-last-patient/user-reviews/?platform=nintendo-switch"
-    },
-    "mcUserPlatform": {
-      "id": "1400981937",
-      "max": 10,
-      "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
-      "neutralCount": 0,
-      "negativeCount": 0,
-      "sentiment": null,
-      "url": "/game/the-precinct/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
