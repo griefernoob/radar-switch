@@ -1,9 +1,9 @@
 {
-  "at": "2027-01-01T09:03:34.541Z",
-  "segundos": 25,
+  "at": "2027-01-01T10:58:56.809Z",
+  "segundos": 43,
   "contagens": {
-    "eshop": 20979,
-    "deals": 6817,
+    "eshop": 20969,
+    "deals": 6833,
     "scored": 2666,
     "matched": 2680,
     "detailed": 3229,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 213,
-  "metacriticRequests": 6,
+  "metacriticRequests": 99,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,7 +186,7 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000079353,
+      "title_id": 70010000074184,
       "sales_status": "onsale",
       "regular_price": {
         "amount": "R$ 13,99",
@@ -210,7 +210,7 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000079353,
+      "title_id": 70010000074184,
       "sales_status": "onsale",
       "regular_price": {
         "amount": "R$ 13,99",
@@ -232,6 +232,213 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300620111,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "The Relic: First Guardian",
+      "slug": "the-relic-first-guardian",
+      "mustPlay": false,
+      "premiereYear": 2026,
+      "description": "In this action RPG, you embark on a heroic adventure to save the world in the dark as the last guardian. \n\nThe once-prosperous Arsiltus was swallowed up by the void created by the destruction of the great relic and transformed into the land…",
+      "platform": "PlayStation 5",
+      "criticScoreSummary": {
+        "url": "/game/the-relic-first-guardian/critic-reviews/",
+        "max": 100,
+        "score": 51,
+        "normalizedScore": 51.1667,
+        "reviewCount": 12,
+        "positiveCount": 0,
+        "neutralCount": 6,
+        "negativeCount": 6,
+        "sentiment": "Mixed or average"
+      },
+      "releaseDate": "2026-07-31",
+      "releaseDateText": "2026-07-31",
+      "production": {
+        "companies": [
+          {
+            "id": 4000160583,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Project Cloud Games",
+            "url": null
+          },
+          {
+            "id": 4000123859,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Perp Games",
+            "url": "/company/perp-games/"
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "7-1785220140",
+          "filename": "7-1785220140.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 616,
+          "height": 353,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/7/2/7-1785220140.jpg",
+          "mediaType": null,
+          "provider": "7"
+        },
+        {
+          "id": "7-1785220152",
+          "filename": "7-1785220152.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 276,
+          "height": 429,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/7/2/7-1785220152.jpg",
+          "mediaType": null,
+          "provider": "7"
+        }
+      ],
+      "video": null,
+      "genres": [
+        {
+          "id": 2300613199,
+          "name": "Action RPG"
+        }
+      ],
+      "rating": "M",
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe",
+        "… +1"
+      ],
+      "platforms": [
+        {
+          "id": 1500000128,
+          "name": "PlayStation 5",
+          "criticScoreSummary": {
+            "url": "/game/the-relic-first-guardian/critic-reviews/?platform=playstation-5",
+            "max": 100,
+            "score": 51,
+            "normalizedScore": 51.1667,
+            "reviewCount": 12,
+            "positiveCount": 0,
+            "neutralCount": 6,
+            "negativeCount": 6,
+            "sentiment": "Mixed or average"
+          },
+          "relatedGameId": 1400745787,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-07-31",
+          "slug": "playstation-5"
+        },
+        {
+          "id": 1500000129,
+          "name": "Xbox Series X",
+          "criticScoreSummary": {
+            "url": "/game/the-relic-first-guardian/critic-reviews/?platform=xbox-series-x",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": 2,
+            "positiveCount": 0,
+            "neutralCount": 1,
+            "negativeCount": 1,
+            "sentiment": null
+          },
+          "relatedGameId": 1400745788,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-09-28",
+          "slug": "xbox-series-x"
+        },
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/the-relic-first-guardian/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": 56,
+            "normalizedScore": 55.5,
+            "reviewCount": 10,
+            "positiveCount": 1,
+            "neutralCount": 7,
+            "negativeCount": 2,
+            "sentiment": "Mixed or average"
+          },
+          "relatedGameId": 1400745789,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-07-31",
+          "slug": "pc"
+        },
+        "… +1"
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200613199,
+          "name": "The Relic: First Guardian"
+        },
+        "title": {
+          "id": 1300620111,
+          "name": "The Relic: First Guardian"
+        },
+        "game": {
+          "id": 1400745787,
+          "name": "The Relic: First Guardian"
+        },
+        "platform": {
+          "id": 1500000128,
+          "name": "PlayStation 5"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400753359",
+      "max": 10,
+      "score": 5.5,
+      "reviewCount": 26,
+      "positiveCount": 10,
+      "neutralCount": 7,
+      "negativeCount": 9,
+      "sentiment": "Mixed or average",
+      "url": "/game/outbound/user-reviews/?platform=pc"
+    },
+    "mcUserPlatform": {
+      "id": "1400885193",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/outbound/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
