@@ -1,8 +1,8 @@
 {
-  "at": "2027-01-01T03:03:07.145Z",
-  "segundos": 25,
+  "at": "2027-01-01T05:14:50.422Z",
+  "segundos": 40,
   "contagens": {
-    "eshop": 20976,
+    "eshop": 20979,
     "deals": 7101,
     "scored": 2666,
     "matched": 2679,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 213,
-  "metacriticRequests": 6,
+  "metacriticRequests": 20,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70050000079172,
+      "title_id": 70010000105516,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 16,00",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "16"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 12,00",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "12",
+        "start_datetime": "2026-12-31T17:00:00Z",
+        "end_datetime": "2027-01-29T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70050000079172,
+      "title_id": 70010000105516,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 16,00",
         "currency": "BRL",
-        "raw_value": "11.99"
+        "raw_value": "16"
       },
       "discount_price": {
-        "amount": "R$ 10,79",
+        "amount": "R$ 12,00",
         "currency": "BRL",
-        "raw_value": "10.79",
-        "start_datetime": "2026-12-17T15:00:00Z",
-        "end_datetime": "2027-01-04T14:59:59Z"
+        "raw_value": "12",
+        "start_datetime": "2026-12-31T17:00:00Z",
+        "end_datetime": "2027-01-29T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -232,12 +232,204 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300779722,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Big Hops Together",
+      "slug": "big-hops-together",
+      "mustPlay": false,
+      "premiereYear": 2026,
+      "description": " Tongue-swing, free climb, and build your own paths in a fresh 3D platformer! Plant veggie bounce pads, tightropes, and hookshots to find a way home through huge Desert, Ocean, and Mountain worlds. Collect bugs, upgrade your backpack, and m…",
+      "platform": "Nintendo Switch 2",
+      "criticScoreSummary": {
+        "url": "/game/big-hops-together/critic-reviews/",
+        "max": 100,
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": null,
+        "positiveCount": null,
+        "neutralCount": null,
+        "negativeCount": null,
+        "sentiment": null
+      },
+      "releaseDate": "2026-12-24",
+      "releaseDateText": "2026-12-24",
+      "production": {
+        "companies": [
+          {
+            "id": 4000132252,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Luckshot Games",
+            "url": null
+          },
+          {
+            "id": 4000132252,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Luckshot Games",
+            "url": null
+          }
+        ],
+        "officialSite": null,
+        "crew": [
+          {
+            "id": 3017692204,
+            "name": "Chris Wade",
+            "roles": [
+              "Directed By"
+            ],
+            "slug": "chris-wade"
+          },
+          {
+            "id": 3004416636,
+            "name": "Lizz Lunney",
+            "roles": [
+              "Written By"
+            ],
+            "slug": "lizz-lunney"
+          },
+          {
+            "id": 3017692204,
+            "name": "Chris Wade",
+            "roles": [
+              "Written By"
+            ],
+            "slug": "chris-wade"
+          },
+          "… +13"
+        ]
+      },
+      "images": [
+        {
+          "id": "6-1-1314393-52",
+          "filename": "6-1-1314393-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 1920,
+          "height": 1080,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-1314393-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "6-1-1314393-52",
+          "filename": "6-1-1314393-52.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 1920,
+          "height": 1080,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-1314393-52.jpg",
+          "mediaType": null,
+          "provider": "6"
+        }
+      ],
+      "video": null,
+      "genres": [
+        {
+          "id": 2300540836,
+          "name": "3D Platformer"
+        }
+      ],
+      "rating": null,
+      "countries": [
+        "North America",
+        "Japan"
+      ],
+      "platforms": [
+        {
+          "id": 1500000154,
+          "name": "Nintendo Switch 2",
+          "criticScoreSummary": {
+            "url": "/game/big-hops-together/critic-reviews/?platform=nintendo-switch-2",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400973084,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-12-24",
+          "slug": "nintendo-switch-2"
+        }
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200540836,
+          "name": "Big Hops"
+        },
+        "title": {
+          "id": 1300779722,
+          "name": "Big Hops Together"
+        },
+        "game": {
+          "id": 1400973084,
+          "name": "Big Hops Together"
+        },
+        "platform": {
+          "id": 1500000154,
+          "name": "Nintendo Switch 2"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400973084",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/big-hops-together/user-reviews/?platform=nintendo-switch-2"
+    },
+    "mcUserPlatform": {
+      "id": "1400914651",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 1,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 1,
+      "sentiment": null,
+      "url": "/game/sombras-negative-frames/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 745,
-    "depois": 738,
+    "antes": 746,
+    "depois": 739,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
