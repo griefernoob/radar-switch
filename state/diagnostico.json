@@ -1,11 +1,11 @@
 {
-  "at": "2027-01-01T22:50:25.463Z",
-  "segundos": 37,
+  "at": "2027-01-02T01:17:39.518Z",
+  "segundos": 30,
   "contagens": {
     "eshop": 20980,
-    "deals": 6855,
+    "deals": 6849,
     "scored": 2666,
-    "matched": 2679,
+    "matched": 2680,
     "detailed": 3229,
     "detailedV2": 3229
   },
