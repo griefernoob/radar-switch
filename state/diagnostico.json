@@ -1,9 +1,9 @@
 {
-  "at": "2027-01-02T02:59:11.912Z",
-  "segundos": 36,
+  "at": "2027-01-02T04:59:20.068Z",
+  "segundos": 34,
   "contagens": {
-    "eshop": 20974,
-    "deals": 6849,
+    "eshop": 20975,
+    "deals": 6850,
     "scored": 2666,
     "matched": 2679,
     "detailed": 3229,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 213,
-  "metacriticRequests": 11,
+  "metacriticRequests": 20,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000077375,
+      "title_id": 70010000105516,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 14,50",
+        "amount": "R$ 16,00",
         "currency": "BRL",
-        "raw_value": "14.5"
+        "raw_value": "16"
       },
       "discount_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 12,00",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-21T17:00:00Z",
-        "end_datetime": "2027-01-11T07:59:59Z"
+        "raw_value": "12",
+        "start_datetime": "2026-12-31T17:00:00Z",
+        "end_datetime": "2027-01-29T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000077375,
+      "title_id": 70010000105516,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 14,50",
+        "amount": "R$ 16,00",
         "currency": "BRL",
-        "raw_value": "14.5"
+        "raw_value": "16"
       },
       "discount_price": {
-        "amount": "R$ 11,99",
+        "amount": "R$ 12,00",
         "currency": "BRL",
-        "raw_value": "11.99",
-        "start_datetime": "2026-12-21T17:00:00Z",
-        "end_datetime": "2027-01-11T07:59:59Z"
+        "raw_value": "12",
+        "start_datetime": "2026-12-31T17:00:00Z",
+        "end_datetime": "2027-01-29T07:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -234,43 +234,43 @@
       }
     },
     "mcProduct": {
-      "id": 1300679452,
+      "id": 1300776607,
       "type": "game-title",
       "typeId": 13,
-      "title": "Mouse Work",
-      "slug": "mouse-work",
+      "title": "Puppet of Pain",
+      "slug": "puppet-of-pain",
       "mustPlay": false,
       "premiereYear": 2026,
-      "description": "Quit mousin' around and get yourselves down to the job centre! Team up with friends or go it alone, facing a range of mini game challenges using the Switch 2 mouse controls. Each job features a unique and inventive mechanic making full use …",
-      "platform": "Nintendo Switch 2",
+      "description": "Aim, shoot, throw, explode and laugh! Hit the silly puppet target with crazy weapons and funny reactions!\r\n\r\nWelcome to the craziest carnival shooting gallery ever! Puppet of Pain is a hilarious action game where a hanging puppet swings in …",
+      "platform": "Nintendo Switch",
       "criticScoreSummary": {
-        "url": "/game/mouse-work/critic-reviews/",
+        "url": "/game/puppet-of-pain/critic-reviews/",
         "max": 100,
-        "score": 81,
-        "normalizedScore": 80.875,
-        "reviewCount": 8,
-        "positiveCount": 8,
-        "neutralCount": 0,
-        "negativeCount": 0,
-        "sentiment": "Generally favorable"
+        "score": null,
+        "normalizedScore": null,
+        "reviewCount": null,
+        "positiveCount": null,
+        "neutralCount": null,
+        "negativeCount": null,
+        "sentiment": null
       },
-      "releaseDate": "2026-12-07",
-      "releaseDateText": "2026-12-07",
+      "releaseDate": "2026-11-05",
+      "releaseDateText": "2026-11-05",
       "production": {
         "companies": [
           {
-            "id": 4000087950,
+            "id": 4000116838,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Nitrome",
-            "url": "/company/nitrome/"
+            "name": "HGames-ArtWorks",
+            "url": null
           },
           {
-            "id": 4000003370,
+            "id": 4000116838,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "PM Studios Inc.",
-            "url": "/company/pm-studios-inc/"
+            "name": "HGames-ArtWorks",
+            "url": null
           }
         ],
         "officialSite": null,
@@ -278,8 +278,8 @@
       },
       "images": [
         {
-          "id": "6-1-1110481-59",
-          "filename": "6-1-1110481-59.jpg",
+          "id": "6-1-1308351-52",
+          "filename": "6-1-1308351-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -292,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 520,
-          "height": 520,
+          "width": 1024,
+          "height": 1024,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1110481-59.jpg",
+          "bucketPath": "/provider/6/12/6-1-1308351-52.jpg",
           "mediaType": null,
           "provider": "6"
         },
         {
-          "id": "7-1796885330",
-          "filename": "7-1796885330.jpg",
+          "id": "6-1-1308351-52",
+          "filename": "6-1-1308351-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -315,23 +315,23 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 385,
-          "height": 562,
+          "width": 1024,
+          "height": 1024,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/7/2/7-1796885330.jpg",
+          "bucketPath": "/provider/6/12/6-1-1308351-52.jpg",
           "mediaType": null,
-          "provider": "7"
+          "provider": "6"
         }
       ],
       "video": null,
       "genres": [
         {
-          "id": 2300671693,
-          "name": "Party"
+          "id": 2300768437,
+          "name": "Action"
         }
       ],
-      "rating": "E",
+      "rating": "E10+",
       "countries": [
         "North America",
         "Japan",
@@ -339,72 +339,72 @@
       ],
       "platforms": [
         {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2",
+          "id": 1500000124,
+          "name": "Nintendo Switch",
           "criticScoreSummary": {
-            "url": "/game/mouse-work/critic-reviews/?platform=nintendo-switch-2",
+            "url": "/game/puppet-of-pain/critic-reviews/?platform=nintendo-switch",
             "max": 100,
-            "score": 81,
-            "normalizedScore": 80.875,
-            "reviewCount": 8,
-            "positiveCount": 8,
-            "neutralCount": 0,
-            "negativeCount": 0,
-            "sentiment": "Generally favorable"
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
           },
-          "relatedGameId": 1400829137,
+          "relatedGameId": 1400968464,
           "isLeadPlatform": true,
-          "releaseDate": "2026-12-07",
-          "slug": "nintendo-switch-2"
+          "releaseDate": "2026-11-05",
+          "slug": "nintendo-switch"
         }
       ],
       "gameTaxonomy": {
         "franchises": [],
         "family": {
-          "id": 1200671693,
-          "name": "Mouse Work"
+          "id": 1200768437,
+          "name": "Puppet of Pain"
         },
         "title": {
-          "id": 1300679452,
-          "name": "Mouse Work"
+          "id": 1300776607,
+          "name": "Puppet of Pain"
         },
         "game": {
-          "id": 1400829137,
-          "name": "Mouse Work"
+          "id": 1400968464,
+          "name": "Puppet of Pain"
         },
         "platform": {
-          "id": 1500000154,
-          "name": "Nintendo Switch 2"
+          "id": 1500000124,
+          "name": "Nintendo Switch"
         }
       }
     },
     "mcUser": {
-      "id": "1400829137",
+      "id": "1400918785",
       "max": 10,
       "score": 7.8,
-      "reviewCount": 11,
-      "positiveCount": 6,
-      "neutralCount": 4,
-      "negativeCount": 1,
+      "reviewCount": 52,
+      "positiveCount": 37,
+      "neutralCount": 9,
+      "negativeCount": 6,
       "sentiment": "Generally favorable",
-      "url": "/game/mouse-work/user-reviews/?platform=nintendo-switch-2"
+      "url": "/game/sonic-pico-park/user-reviews/?platform=playstation-5"
     },
     "mcUserPlatform": {
-      "id": "1400961534",
+      "id": "1400949497",
       "max": 10,
       "score": 0,
-      "reviewCount": 0,
-      "positiveCount": 0,
+      "reviewCount": 2,
+      "positiveCount": 2,
       "neutralCount": 0,
       "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/harold-halibut/user-reviews/?platform=nintendo-switch-2"
+      "url": "/game/sonic-pico-park/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 745,
-    "depois": 738,
+    "antes": 746,
+    "depois": 739,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
