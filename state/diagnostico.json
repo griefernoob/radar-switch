@@ -1,9 +1,9 @@
 {
-  "at": "2027-01-02T07:15:04.505Z",
-  "segundos": 46,
+  "at": "2027-01-02T08:57:07.615Z",
+  "segundos": 28,
   "contagens": {
-    "eshop": 20978,
-    "deals": 6849,
+    "eshop": 20979,
+    "deals": 6493,
     "scored": 2666,
     "matched": 2680,
     "detailed": 3229,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 213,
-  "metacriticRequests": 20,
+  "metacriticRequests": 33,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,19 +186,19 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000105516,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 16,00",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "16"
+        "raw_value": "11.99"
       },
       "discount_price": {
-        "amount": "R$ 12,00",
+        "amount": "R$ 10,79",
         "currency": "BRL",
-        "raw_value": "12",
-        "start_datetime": "2026-12-31T17:00:00Z",
-        "end_datetime": "2027-01-29T07:59:59Z"
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -210,19 +210,19 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000105516,
+      "title_id": 70050000079172,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 16,00",
+        "amount": "R$ 11,99",
         "currency": "BRL",
-        "raw_value": "16"
+        "raw_value": "11.99"
       },
       "discount_price": {
-        "amount": "R$ 12,00",
+        "amount": "R$ 10,79",
         "currency": "BRL",
-        "raw_value": "12",
-        "start_datetime": "2026-12-31T17:00:00Z",
-        "end_datetime": "2027-01-29T07:59:59Z"
+        "raw_value": "10.79",
+        "start_datetime": "2026-12-17T15:00:00Z",
+        "end_datetime": "2027-01-04T14:59:59Z"
       },
       "gold_point": {
         "basic_gift_gp": "0",
@@ -234,42 +234,42 @@
       }
     },
     "mcProduct": {
-      "id": 1300738613,
+      "id": 1300735628,
       "type": "game-title",
       "typeId": 13,
-      "title": "SOMBRAS: negative frames",
-      "slug": "sombras-negative-frames",
+      "title": "Archery King",
+      "slug": "archery-king",
       "mustPlay": false,
       "premiereYear": 2026,
-      "description": "Shiomi Alterio, a Japanese-Spanish photography student, lives with her father in a quaint Japanese town after her parents’ recent divorce, far from the life in Europe she was forced to leave behind.\r\n\r\nOne night, Shiomi is engulfed by a dar…",
-      "platform": "PC",
+      "description": "Become the ultimate ruler of the range in Archery King — a fantasy archery game where precision, focus, and timing lead to victory. Travel through beautiful forest paths, ancient ruins, and medieval-inspired training grounds as you take on …",
+      "platform": "PlayStation 5",
       "criticScoreSummary": {
-        "url": "/game/sombras-negative-frames/critic-reviews/",
+        "url": "/game/archery-king/critic-reviews/",
         "max": 100,
         "score": null,
         "normalizedScore": null,
-        "reviewCount": 2,
-        "positiveCount": 0,
-        "neutralCount": 2,
-        "negativeCount": 0,
+        "reviewCount": null,
+        "positiveCount": null,
+        "neutralCount": null,
+        "negativeCount": null,
         "sentiment": null
       },
-      "releaseDate": "2026-12-03",
-      "releaseDateText": "2026-12-03",
+      "releaseDate": "2026-05-02",
+      "releaseDateText": "2026-05-02",
       "production": {
         "companies": [
           {
-            "id": 4000173773,
+            "id": 4000163359,
             "typeId": 1,
             "typeName": "Developer",
-            "name": "Maboroshi Artworks",
+            "name": "Gametry",
             "url": null
           },
           {
-            "id": 4000192103,
+            "id": 4000163359,
             "typeId": 2,
             "typeName": "Publisher",
-            "name": "Entalto Publishing",
+            "name": "Gametry",
             "url": null
           }
         ],
@@ -278,8 +278,8 @@
       },
       "images": [
         {
-          "id": "6-1-1238876-52",
-          "filename": "6-1-1238876-52.jpg",
+          "id": "6-1-1232895-52",
+          "filename": "6-1-1232895-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -292,17 +292,17 @@
           "caption": null,
           "typeName": "mainImage",
           "imageUrl": null,
-          "width": 460,
-          "height": 215,
+          "width": 1024,
+          "height": 1024,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1238876-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-1232895-52.jpg",
           "mediaType": null,
           "provider": "6"
         },
         {
-          "id": "6-1-1238876-52",
-          "filename": "6-1-1238876-52.jpg",
+          "id": "6-1-1232895-52",
+          "filename": "6-1-1232895-52.jpg",
           "dateCreated": {
             "date": null,
             "timezone": null
@@ -315,11 +315,11 @@
           "caption": null,
           "typeName": "cardImage",
           "imageUrl": null,
-          "width": 460,
-          "height": 215,
+          "width": 1024,
+          "height": 1024,
           "sType": null,
           "bucketType": "catalog",
-          "bucketPath": "/provider/6/12/6-1-1238876-52.jpg",
+          "bucketPath": "/provider/6/12/6-1-1232895-52.jpg",
           "mediaType": null,
           "provider": "6"
         }
@@ -327,11 +327,11 @@
       "video": null,
       "genres": [
         {
-          "id": 2300730569,
-          "name": "First-Person Adventure"
+          "id": 2300727592,
+          "name": "Individual Sports"
         }
       ],
-      "rating": null,
+      "rating": "E",
       "countries": [
         "North America",
         "Japan",
@@ -340,48 +340,10 @@
       ],
       "platforms": [
         {
-          "id": 1500000019,
-          "name": "PC",
-          "criticScoreSummary": {
-            "url": "/game/sombras-negative-frames/critic-reviews/?platform=pc",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": 2,
-            "positiveCount": 0,
-            "neutralCount": 2,
-            "negativeCount": 0,
-            "sentiment": null
-          },
-          "relatedGameId": 1400914481,
-          "isLeadPlatform": true,
-          "releaseDate": "2026-12-03",
-          "slug": "pc"
-        },
-        {
-          "id": 1500000129,
-          "name": "Xbox Series X",
-          "criticScoreSummary": {
-            "url": "/game/sombras-negative-frames/critic-reviews/?platform=xbox-series-x",
-            "max": 100,
-            "score": null,
-            "normalizedScore": null,
-            "reviewCount": null,
-            "positiveCount": null,
-            "neutralCount": null,
-            "negativeCount": null,
-            "sentiment": null
-          },
-          "relatedGameId": 1400914650,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-12-03",
-          "slug": "xbox-series-x"
-        },
-        {
           "id": 1500000128,
           "name": "PlayStation 5",
           "criticScoreSummary": {
-            "url": "/game/sombras-negative-frames/critic-reviews/?platform=playstation-5",
+            "url": "/game/archery-king/critic-reviews/?platform=playstation-5",
             "max": 100,
             "score": null,
             "normalizedScore": null,
@@ -391,54 +353,91 @@
             "negativeCount": null,
             "sentiment": null
           },
-          "relatedGameId": 1400914649,
-          "isLeadPlatform": false,
-          "releaseDate": "2026-12-03",
+          "relatedGameId": 1400910129,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-05-02",
           "slug": "playstation-5"
         },
-        "… +1"
+        {
+          "id": 1500000120,
+          "name": "PlayStation 4",
+          "criticScoreSummary": {
+            "url": "/game/archery-king/critic-reviews/?platform=playstation-4",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400910181,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-05-02",
+          "slug": "playstation-4"
+        },
+        {
+          "id": 1500000124,
+          "name": "Nintendo Switch",
+          "criticScoreSummary": {
+            "url": "/game/archery-king/critic-reviews/?platform=nintendo-switch",
+            "max": 100,
+            "score": null,
+            "normalizedScore": null,
+            "reviewCount": null,
+            "positiveCount": null,
+            "neutralCount": null,
+            "negativeCount": null,
+            "sentiment": null
+          },
+          "relatedGameId": 1400919427,
+          "isLeadPlatform": false,
+          "releaseDate": "2026-06-13",
+          "slug": "nintendo-switch"
+        }
       ],
       "gameTaxonomy": {
         "franchises": [],
         "family": {
-          "id": 1200730569,
-          "name": "SOMBRAS: negative frames"
+          "id": 1200727592,
+          "name": "Archery King"
         },
         "title": {
-          "id": 1300738613,
-          "name": "SOMBRAS: negative frames"
+          "id": 1300735628,
+          "name": "Archery King"
         },
         "game": {
-          "id": 1400914481,
-          "name": "SOMBRAS: negative frames"
+          "id": 1400910129,
+          "name": "Archery King"
         },
         "platform": {
-          "id": 1500000019,
-          "name": "PC"
+          "id": 1500000128,
+          "name": "PlayStation 5"
         }
       }
     },
     "mcUser": {
-      "id": "1400914481",
-      "max": 10,
-      "score": 3.3,
-      "reviewCount": 4,
-      "positiveCount": 0,
-      "neutralCount": 2,
-      "negativeCount": 2,
-      "sentiment": "Generally unfavorable",
-      "url": "/game/sombras-negative-frames/user-reviews/?platform=pc"
-    },
-    "mcUserPlatform": {
-      "id": "1400914651",
+      "id": "1400910129",
       "max": 10,
       "score": 0,
-      "reviewCount": 1,
+      "reviewCount": 0,
       "positiveCount": 0,
       "neutralCount": 0,
-      "negativeCount": 1,
+      "negativeCount": 0,
       "sentiment": null,
-      "url": "/game/sombras-negative-frames/user-reviews/?platform=nintendo-switch-2"
+      "url": "/game/archery-king/user-reviews/?platform=playstation-5"
+    },
+    "mcUserPlatform": {
+      "id": "1400919427",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/archery-king/user-reviews/?platform=nintendo-switch"
     }
   },
   "warnings": [],
