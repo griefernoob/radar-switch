@@ -1,9 +1,9 @@
 {
-  "at": "2027-01-02T13:03:24.699Z",
-  "segundos": 27,
+  "at": "2027-01-02T14:50:35.925Z",
+  "segundos": 32,
   "contagens": {
-    "eshop": 20977,
-    "deals": 6538,
+    "eshop": 20982,
+    "deals": 6542,
     "scored": 2666,
     "matched": 2679,
     "detailed": 3229,
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 213,
-  "metacriticRequests": 6,
+  "metacriticRequests": 18,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -186,18 +186,18 @@
       "deals": []
     },
     "priceApi": {
-      "title_id": 70010000077375,
+      "title_id": 70010000073684,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 14,50",
+        "amount": "R$ 15,00",
         "currency": "BRL",
-        "raw_value": "14.5"
+        "raw_value": "15"
       },
       "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-12-21T17:00:00Z",
+        "start_datetime": "2026-12-21T08:00:00Z",
         "end_datetime": "2027-01-11T07:59:59Z"
       },
       "gold_point": {
@@ -210,18 +210,18 @@
       }
     },
     "priceApiOnSale": {
-      "title_id": 70010000077375,
+      "title_id": 70010000073684,
       "sales_status": "onsale",
       "regular_price": {
-        "amount": "R$ 14,50",
+        "amount": "R$ 15,00",
         "currency": "BRL",
-        "raw_value": "14.5"
+        "raw_value": "15"
       },
       "discount_price": {
         "amount": "R$ 11,99",
         "currency": "BRL",
         "raw_value": "11.99",
-        "start_datetime": "2026-12-21T17:00:00Z",
+        "start_datetime": "2026-12-21T08:00:00Z",
         "end_datetime": "2027-01-11T07:59:59Z"
       },
       "gold_point": {
@@ -232,12 +232,259 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300597505,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Metaphor: ReFantazio",
+      "slug": "metaphor-refantazio",
+      "mustPlay": true,
+      "premiereYear": 2024,
+      "description": "From the creative minds behind Persona 3, 4, and 5 comes Metaphor: ReFantazio, a unique fantasy world, where your protagonist will journey alongside his fairy companion, Gallica, to lift the curse from the kingdom’s lost prince. Control you…",
+      "platform": "PlayStation 5",
+      "criticScoreSummary": {
+        "url": "/game/metaphor-refantazio/critic-reviews/",
+        "max": 100,
+        "score": 94,
+        "normalizedScore": 93.8871,
+        "reviewCount": 59,
+        "positiveCount": 54,
+        "neutralCount": 0,
+        "negativeCount": 0,
+        "sentiment": "Universal acclaim"
+      },
+      "releaseDate": "2024-10-11",
+      "releaseDateText": "2024-10-11",
+      "production": {
+        "companies": [
+          {
+            "id": 4000146318,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Studio Zero",
+            "url": null
+          },
+          {
+            "id": 4000000008,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Sega",
+            "url": "/company/sega/"
+          },
+          {
+            "id": 4000000651,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "Atlus",
+            "url": "/company/atlus/"
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "7-1728093628",
+          "filename": "7-1728093628.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 407,
+          "height": 188,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/7/2/7-1728093628.jpg",
+          "mediaType": null,
+          "provider": "7"
+        },
+        {
+          "id": "7-1727501371",
+          "filename": "7-1727501371.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 252,
+          "height": 381,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/7/2/7-1727501371.jpg",
+          "mediaType": null,
+          "provider": "7"
+        }
+      ],
+      "video": {
+        "videoId": 9128563,
+        "slug": "metaphor-refantazio",
+        "title": "Metaphor: ReFantazio — Launch Trailer | “Burn the Witch” Radiohead Cover (Mark Evans & Mel Guerison)",
+        "videoTitle": "Metaphor: ReFantazio — Launch Trailer | “Burn the Witch” Radiohead Cover (Mark Evans & Mel Guerison)",
+        "duration": 113,
+        "providerId": null,
+        "type": null,
+        "contentType": null,
+        "contentTypeId": 0,
+        "url": null,
+        "description": null,
+        "originalAirDate": "2024-10-09T09:12:00.000+00:00",
+        "displayDatePublished": {
+          "date": "2024-10-09T09:12:00.000+00:00",
+          "timezone": null
+        },
+        "seasonNumber": null,
+        "episodeNumber": null,
+        "images": [],
+        "jwPlayerId": "djuPbrlp",
+        "manifestUrl": "https://cdn.jwplayer.com/manifests/djuPbrlp.m3u8",
+        "embedUrl": "https://cdn.jwplayer.com/players/djuPbrlp.html",
+        "posterImages": [
+          {
+            "width": 720,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/y30g54s4-720.jpg"
+          },
+          {
+            "width": 1280,
+            "url": "https://assets-jpcust.jwpsrv.com/thumbnails/y30g54s4-1280.jpg"
+          }
+        ]
+      },
+      "genres": [
+        {
+          "id": 2300590950,
+          "name": "JRPG"
+        }
+      ],
+      "rating": "T",
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe",
+        "… +2"
+      ],
+      "platforms": [
+        {
+          "id": 1500000129,
+          "name": "Xbox Series X",
+          "criticScoreSummary": {
+            "url": "/game/metaphor-refantazio/critic-reviews/?platform=xbox-series-x",
+            "max": 100,
+            "score": 92,
+            "normalizedScore": 91.675,
+            "reviewCount": 38,
+            "positiveCount": 35,
+            "neutralCount": 1,
+            "negativeCount": 0,
+            "sentiment": "Universal acclaim"
+          },
+          "relatedGameId": 1400714456,
+          "isLeadPlatform": false,
+          "releaseDate": "2024-10-11",
+          "slug": "xbox-series-x"
+        },
+        {
+          "id": 1500000019,
+          "name": "PC",
+          "criticScoreSummary": {
+            "url": "/game/metaphor-refantazio/critic-reviews/?platform=pc",
+            "max": 100,
+            "score": 92,
+            "normalizedScore": 91.5556,
+            "reviewCount": 39,
+            "positiveCount": 37,
+            "neutralCount": 1,
+            "negativeCount": 0,
+            "sentiment": "Universal acclaim"
+          },
+          "relatedGameId": 1400714457,
+          "isLeadPlatform": false,
+          "releaseDate": "2024-10-11",
+          "slug": "pc"
+        },
+        {
+          "id": 1500000128,
+          "name": "PlayStation 5",
+          "criticScoreSummary": {
+            "url": "/game/metaphor-refantazio/critic-reviews/?platform=playstation-5",
+            "max": 100,
+            "score": 94,
+            "normalizedScore": 93.8871,
+            "reviewCount": 59,
+            "positiveCount": 54,
+            "neutralCount": 0,
+            "negativeCount": 0,
+            "sentiment": "Universal acclaim"
+          },
+          "relatedGameId": 1400714968,
+          "isLeadPlatform": true,
+          "releaseDate": "2024-10-11",
+          "slug": "playstation-5"
+        },
+        "… +2"
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200590950,
+          "name": "Metaphor: ReFantazio"
+        },
+        "title": {
+          "id": 1300597505,
+          "name": "Metaphor: ReFantazio"
+        },
+        "game": {
+          "id": 1400714968,
+          "name": "Metaphor: ReFantazio"
+        },
+        "platform": {
+          "id": 1500000128,
+          "name": "PlayStation 5"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400714968",
+      "max": 10,
+      "score": 8.4,
+      "reviewCount": 3242,
+      "positiveCount": 2629,
+      "neutralCount": 335,
+      "negativeCount": 278,
+      "sentiment": "Generally favorable",
+      "url": "/game/metaphor-refantazio/user-reviews/?platform=playstation-5"
+    },
+    "mcUserPlatform": {
+      "id": "1400919619",
+      "max": 10,
+      "score": 9.2,
+      "reviewCount": 9,
+      "positiveCount": 8,
+      "neutralCount": 1,
+      "negativeCount": 0,
+      "sentiment": "Universal acclaim",
+      "url": "/game/metaphor-refantazio/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
   "semProduto": {
-    "antes": 746,
-    "depois": 739,
+    "antes": 745,
+    "depois": 738,
     "eua": {
       "conferidos": 0,
       "aVenda": 0
