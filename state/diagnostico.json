@@ -1,11 +1,11 @@
 {
-  "at": "2027-01-02T01:17:39.518Z",
-  "segundos": 30,
+  "at": "2027-01-02T02:59:11.912Z",
+  "segundos": 36,
   "contagens": {
-    "eshop": 20980,
+    "eshop": 20974,
     "deals": 6849,
     "scored": 2666,
-    "matched": 2680,
+    "matched": 2679,
     "detailed": 3229,
     "detailedV2": 3229
   },
@@ -15,7 +15,7 @@
     "metacritic": "indisponível (mantidos os dados anteriores)"
   },
   "algoliaRequests": 213,
-  "metacriticRequests": 6,
+  "metacriticRequests": 11,
   "blocked": 0,
   "samples": {
     "algoliaHit": {
@@ -232,6 +232,173 @@
         "gift_gp": "0",
         "gift_rate": "0"
       }
+    },
+    "mcProduct": {
+      "id": 1300679452,
+      "type": "game-title",
+      "typeId": 13,
+      "title": "Mouse Work",
+      "slug": "mouse-work",
+      "mustPlay": false,
+      "premiereYear": 2026,
+      "description": "Quit mousin' around and get yourselves down to the job centre! Team up with friends or go it alone, facing a range of mini game challenges using the Switch 2 mouse controls. Each job features a unique and inventive mechanic making full use …",
+      "platform": "Nintendo Switch 2",
+      "criticScoreSummary": {
+        "url": "/game/mouse-work/critic-reviews/",
+        "max": 100,
+        "score": 81,
+        "normalizedScore": 80.875,
+        "reviewCount": 8,
+        "positiveCount": 8,
+        "neutralCount": 0,
+        "negativeCount": 0,
+        "sentiment": "Generally favorable"
+      },
+      "releaseDate": "2026-12-07",
+      "releaseDateText": "2026-12-07",
+      "production": {
+        "companies": [
+          {
+            "id": 4000087950,
+            "typeId": 1,
+            "typeName": "Developer",
+            "name": "Nitrome",
+            "url": "/company/nitrome/"
+          },
+          {
+            "id": 4000003370,
+            "typeId": 2,
+            "typeName": "Publisher",
+            "name": "PM Studios Inc.",
+            "url": "/company/pm-studios-inc/"
+          }
+        ],
+        "officialSite": null,
+        "crew": []
+      },
+      "images": [
+        {
+          "id": "6-1-1110481-59",
+          "filename": "6-1-1110481-59.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "mainImage",
+          "imageUrl": null,
+          "width": 520,
+          "height": 520,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/6/12/6-1-1110481-59.jpg",
+          "mediaType": null,
+          "provider": "6"
+        },
+        {
+          "id": "7-1796885330",
+          "filename": "7-1796885330.jpg",
+          "dateCreated": {
+            "date": null,
+            "timezone": null
+          },
+          "alt": null,
+          "credits": null,
+          "path": null,
+          "cropGravity": null,
+          "crop": null,
+          "caption": null,
+          "typeName": "cardImage",
+          "imageUrl": null,
+          "width": 385,
+          "height": 562,
+          "sType": null,
+          "bucketType": "catalog",
+          "bucketPath": "/provider/7/2/7-1796885330.jpg",
+          "mediaType": null,
+          "provider": "7"
+        }
+      ],
+      "video": null,
+      "genres": [
+        {
+          "id": 2300671693,
+          "name": "Party"
+        }
+      ],
+      "rating": "E",
+      "countries": [
+        "North America",
+        "Japan",
+        "Europe"
+      ],
+      "platforms": [
+        {
+          "id": 1500000154,
+          "name": "Nintendo Switch 2",
+          "criticScoreSummary": {
+            "url": "/game/mouse-work/critic-reviews/?platform=nintendo-switch-2",
+            "max": 100,
+            "score": 81,
+            "normalizedScore": 80.875,
+            "reviewCount": 8,
+            "positiveCount": 8,
+            "neutralCount": 0,
+            "negativeCount": 0,
+            "sentiment": "Generally favorable"
+          },
+          "relatedGameId": 1400829137,
+          "isLeadPlatform": true,
+          "releaseDate": "2026-12-07",
+          "slug": "nintendo-switch-2"
+        }
+      ],
+      "gameTaxonomy": {
+        "franchises": [],
+        "family": {
+          "id": 1200671693,
+          "name": "Mouse Work"
+        },
+        "title": {
+          "id": 1300679452,
+          "name": "Mouse Work"
+        },
+        "game": {
+          "id": 1400829137,
+          "name": "Mouse Work"
+        },
+        "platform": {
+          "id": 1500000154,
+          "name": "Nintendo Switch 2"
+        }
+      }
+    },
+    "mcUser": {
+      "id": "1400829137",
+      "max": 10,
+      "score": 7.8,
+      "reviewCount": 11,
+      "positiveCount": 6,
+      "neutralCount": 4,
+      "negativeCount": 1,
+      "sentiment": "Generally favorable",
+      "url": "/game/mouse-work/user-reviews/?platform=nintendo-switch-2"
+    },
+    "mcUserPlatform": {
+      "id": "1400961534",
+      "max": 10,
+      "score": 0,
+      "reviewCount": 0,
+      "positiveCount": 0,
+      "neutralCount": 0,
+      "negativeCount": 0,
+      "sentiment": null,
+      "url": "/game/harold-halibut/user-reviews/?platform=nintendo-switch-2"
     }
   },
   "warnings": [],
